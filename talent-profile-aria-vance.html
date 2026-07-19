@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Elite Talent Profile | Aria Vance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0) 100%);
+        }
+        .elite-border {
+            border: 1px solid #D4AF37;
+        }
+        .glow-emerald {
+            box-shadow: 0 0 15px rgba(80, 200, 120, 0.3);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(212, 175, 55, 0.2);
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                "tertiary-fixed": "#ffdad5",
+                "prestige-gold": "#D4AF37",
+                "surface-container": "#1f1f1f",
+                "on-secondary-container": "#342800",
+                "primary-fixed": "#83fba5",
+                "tertiary-fixed-dim": "#ffb4a9",
+                "outline": "#879487",
+                "surface-tint": "#66dd8b",
+                "on-tertiary-fixed": "#3f0302",
+                "on-secondary-fixed": "#241a00",
+                "on-error": "#690005",
+                "surface-dim": "#131313",
+                "surface-variant": "#353535",
+                "inverse-on-surface": "#303030",
+                "error": "#ffb4ab",
+                "error-container": "#93000a",
+                "on-tertiary": "#5d1811",
+                "inverse-surface": "#e2e2e2",
+                "on-primary-container": "#005025",
+                "on-surface-variant": "#bdcabc",
+                "on-secondary-fixed-variant": "#574500",
+                "surface": "#131313",
+                "on-tertiary-fixed-variant": "#7b2e25",
+                "on-secondary": "#3c2f00",
+                "tertiary": "#ffbeb5",
+                "inverse-primary": "#006d36",
+                "outline-variant": "#3e4a3f",
+                "surface-bright": "#393939",
+                "on-error-container": "#ffdad6",
+                "primary": "#6ee591",
+                "surface-glass": "rgba(255, 255, 255, 0.05)",
+                "on-primary-fixed-variant": "#005227",
+                "emerald-glow": "#50C878",
+                "border-glass": "rgba(255, 255, 255, 0.12)",
+                "tertiary-container": "#ff9587",
+                "primary-container": "#50c878",
+                "primary-fixed-dim": "#66dd8b",
+                "secondary-fixed": "#ffe088",
+                "secondary-container": "#af8d11",
+                "surface-container-highest": "#353535",
+                "secondary": "#e9c349",
+                "on-primary-fixed": "#00210c",
+                "surface-container-lowest": "#0e0e0e",
+                "on-background": "#e2e2e2",
+                "secondary-fixed-dim": "#e9c349",
+                "on-primary": "#003919",
+                "background": "#131313",
+                "text-muted": "#617798",
+                "on-tertiary-container": "#782b23",
+                "surface-container-low": "#1b1b1b",
+                "on-surface": "#e2e2e2"
+              },
+              "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+              },
+              "spacing": {
+                "stack-lg": "48px",
+                "margin-x": "64px",
+                "stack-md": "24px",
+                "base": "8px",
+                "gutter": "32px",
+                "container-max": "1280px"
+              },
+              "fontFamily": {
+                "body-lg": ["Inter"],
+                "title-lg": ["Inter"],
+                "headline-md": ["Playfair Display"],
+                "headline-lg": ["Playfair Display"],
+                "label-sm": ["Inter"],
+                "body-md": ["Inter"],
+                "display-lg": ["Playfair Display"]
+              },
+              "fontSize": {
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="bg-background">
+<!-- SideNavBar Shell -->
+<aside class="fixed left-0 top-0 h-full w-64 backdrop-blur-xl bg-surface-glass border-r border-glass shadow-2xl flex flex-col py-base z-50">
+<div class="px-6 mb-10">
+<h1 class="font-headline-md text-headline-md font-bold text-prestige-gold">Hire Remotely Elite</h1>
+<p class="text-on-surface-variant font-label-sm text-[10px] tracking-widest uppercase">Executive Portal</p>
+</div>
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<div class="px-6 pt-4 mt-auto">
+<button class="w-full bg-emerald-glow text-background font-bold py-3 rounded-lg flex items-center justify-center gap-2 glow-emerald transition-transform active:scale-95">
+<span class="material-symbols-outlined">add</span>
+<span>Post a Role</span>
+</button>
+</div>
+<div class="mt-8 border-t border-glass pt-4 space-y-1">
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:text-emerald-glow transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-body-md">Support</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:text-emerald-glow transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-body-md">Sign Out</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 backdrop-blur-lg bg-surface-glass border-b border-glass shadow-sm flex justify-between items-center px-gutter z-40">
+<div class="flex items-center bg-surface-container-low px-4 py-1.5 rounded-full border border-glass w-96">
+<span class="material-symbols-outlined text-on-surface-variant text-body-md">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-on-surface font-body-md placeholder-on-surface-variant w-full" placeholder="Search elite talent..." type="text"/>
+</div>
+<div class="flex items-center gap-6">
+<button class="bg-prestige-gold/10 text-prestige-gold border border-prestige-gold px-4 py-1.5 rounded font-label-sm hover:bg-prestige-gold hover:text-black transition-all">
+                    Upgrade to Elite
+                </button>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined cursor-pointer hover:text-emerald-glow transition-colors">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-emerald-glow transition-colors">chat_bubble</span>
+</div>
+<div class="flex items-center gap-3 border-l border-glass pl-6">
+<div class="text-right">
+<p class="font-label-sm text-on-surface">Alex Stratton</p>
+<p class="text-[10px] text-on-surface-variant uppercase">Senior Recruiter</p>
+</div>
+<img class="w-10 h-10 rounded-full border border-glass" data-alt="A professional headshot of a senior tech recruiter in their 40s, wearing a charcoal grey suit, smiling confidently. The lighting is soft and corporate, with a blurred high-end office background in a dark obsidian and emerald color palette, reflecting a luxurious and executive atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPfkp17ZG-UDmGA2NVK3oZIwqeiywuHJw-o_Ccoy7rLv_o_ySyFogBG3kp0saY0kvYcCFo8BVxLmjxYHhiv0_DgoVyC5bzVmw0hVM3S2K1KHtSMN8Brx_LcSzJorgb9i7yXF4wEAd6h1FirOq4kj6j6nNjT4HW-VVZTA6H5syYSNJ31uXv216cc6gbpt82pOYfjFBeEFypSdpquwYMXSzO-JjBgYXWxD0lvMRFrnhFs8Qvi-hR67Y"/>
+</div>
+</div>
+</header>
+<!-- Content Canvas -->
+<section class="pt-24 px-gutter pb-12 max-w-container-max mx-auto">
+<!-- Breadcrumbs -->
+<div class="flex items-center gap-2 mb-8 text-on-surface-variant font-label-sm">
+<span>Talent Pool</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>Principal ML Architects</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-emerald-glow">Aria Vance</span>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Profile Header Card -->
+<div class="col-span-12 lg:col-span-8 glass-card p-8 rounded-2xl elite-border">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="relative group">
+<div class="absolute inset-0 bg-emerald-glow/20 rounded-2xl blur-xl group-hover:blur-2xl transition-all"></div>
+<img class="relative w-48 h-48 md:w-56 md:h-56 rounded-2xl object-cover border border-prestige-gold/50 shadow-2xl" data-alt="A striking portrait of Aria Vance, a woman in her late 30s with a sharp, intelligent gaze. She wears a tailored black minimalist blazer. The lighting is high-contrast, dramatic, and elegant, accentuating her features against a deep obsidian background with subtle emerald glass reflections. The mood is sophisticated and authoritative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5iO7oEJlU-G02yz0yczoNgRZnUv6i9eKKhF62_eqDwQ2B9Hz-eOMvxnJ56428OsNgWX-VhoEJddCJNQBrbq-lMraKcpkwAI7B8-rtU9wXftbO5QWrdeZcWqogIJNbklER1aZNFYy1_JqcbhC71nbxEY3KcWdL1-XVFp0QUjzGyaIEn8gdrw-q5lMisCuUgBaR-0LbvRX0HRrMD7Kv3GLar5PufAFOViixJys0edP-5KRBcx4SA_Q"/>
+<div class="absolute -bottom-3 -right-3 bg-prestige-gold text-black px-4 py-1 rounded-full font-label-sm flex items-center gap-1 shadow-lg">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                VERIFIED ELITE
+                            </div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface leading-tight mb-2">Aria Vance</h2>
+<p class="font-title-lg text-title-lg text-emerald-glow flex items-center gap-2">
+                                        Principal ML Architect
+                                        <span class="w-1.5 h-1.5 rounded-full bg-prestige-gold"></span>
+<span class="text-on-surface-variant font-body-md">Ex-Google, Ex-Anthropic</span>
+</p>
+</div>
+<div class="flex gap-3">
+<button class="p-3 rounded-lg glass-card hover:bg-surface-bright/20 transition-all text-on-surface">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+<button class="p-3 rounded-lg glass-card hover:bg-surface-bright/20 transition-all text-on-surface">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+<div class="mt-8 flex flex-wrap gap-3">
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full font-label-sm">PyTorch</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full font-label-sm">Distributed Systems</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full font-label-sm">Kubernetes</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full font-label-sm">Rust</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full font-label-sm">Generative AI</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full font-label-sm">CUDA</span>
+</div>
+<div class="mt-8 grid grid-cols-3 gap-6 pt-8 border-t border-glass">
+<div>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-widest mb-1">Availability</p>
+<p class="font-title-lg text-emerald-glow font-bold">Immediate</p>
+</div>
+<div>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-widest mb-1">Timezone</p>
+<p class="font-title-lg text-on-surface">UTC -5 (EST)</p>
+</div>
+<div>
+<p class="font-label-sm text-on-surface-variant uppercase tracking-widest mb-1">Experience</p>
+<p class="font-title-lg text-on-surface">12+ Years</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Match Score Card -->
+<div class="col-span-12 lg:col-span-4 glass-card p-8 rounded-2xl flex flex-col items-center justify-center text-center relative">
+<div class="absolute inset-0 pointer-events-none opacity-20">
+
+</div>
+<div class="relative z-10">
+<p class="font-label-sm text-on-surface-variant uppercase tracking-widest mb-4">Elite Match Score</p>
+<div class="relative inline-block">
+<svg class="w-40 h-40 transform -rotate-90">
+<circle class="text-surface-container-highest" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-emerald-glow" cx="80" cy="80" fill="transparent" r="70" stroke="currentColor" stroke-dasharray="440" stroke-dashoffset="8.8" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-5xl font-bold text-on-surface">98%</span>
+<span class="text-emerald-glow font-label-sm">Precision</span>
+</div>
+</div>
+<p class="mt-6 font-body-md text-on-surface-variant px-4">
+                            Exceptional alignment with your current <strong>Senior Infrastructure</strong> requirements and team culture.
+                        </p>
+<button class="mt-8 w-full bg-prestige-gold text-black font-bold py-3 rounded-lg transition-transform active:scale-95 shadow-xl">
+                            Request Interview
+                        </button>
+</div>
+</div>
+<!-- Video Introduction Section -->
+<div class="col-span-12 lg:col-span-5 glass-card rounded-2xl overflow-hidden group">
+<div class="relative h-full min-h-[350px]">
+<img class="w-full h-full object-cover" data-alt="A screenshot of a high-quality video introduction. Aria Vance is seen in a modern home office with a minimalist desk and soft warm lighting. She looks directly at the camera with a warm, professional expression. The background has soft bokeh and emerald accents. A transparent play button is centered in the frame." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqNeuc3VPoLuuooRUjwaWoM2MeclMjfB3CqpKJ00qjDreQCahnzuCQQCePn3a5QZPHm6zSZcjSaz4cTbQ9Hhj9v3ajrN9iK1wT8bkV3AS30TZ5kXHsid8sZYvUNGT15D8QqrhqhIrIPWxwOdYmUqmibxuxPMi8fylwngsR37Hf-5hn7BiwCcWL_E79N_oNSTAwD9RjIh_5BzJGeRrUZRG5ciifl7ITmWr4orNhV9SHDOe7hGvH0RY"/>
+<div class="absolute inset-0 bg-black/40 flex items-center justify-center group-hover:bg-black/30 transition-all">
+<button class="w-20 h-20 bg-emerald-glow text-black rounded-full flex items-center justify-center pl-1 glow-emerald transition-transform hover:scale-110">
+<span class="material-symbols-outlined text-[40px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+<div class="absolute bottom-6 left-6 right-6 flex justify-between items-end">
+<div>
+<h3 class="font-title-lg text-on-surface">Executive Intro</h3>
+<p class="text-on-surface-variant font-label-sm">2:14 Minutes • HD</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Elite Vetting Breakdown -->
+<div class="col-span-12 lg:col-span-7 glass-card p-8 rounded-2xl">
+<div class="flex items-center justify-between mb-8">
+<h3 class="font-headline-md text-title-lg text-on-surface flex items-center gap-3">
+<span class="material-symbols-outlined text-prestige-gold">verified_user</span>
+                            Elite Vetting Breakdown
+                        </h3>
+<span class="text-on-surface-variant font-label-sm">Last Updated: Oct 2024</span>
+</div>
+<div class="space-y-8">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-body-md text-on-surface">Technical Proficiency</span>
+<span class="font-label-sm text-emerald-glow">100/100</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow w-full"></div>
+</div>
+<p class="mt-2 text-on-surface-variant font-label-sm">Mastery in distributed systems and large-scale model deployment verified via peer code review.</p>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-body-md text-on-surface">Leadership &amp; Architecture</span>
+<span class="font-label-sm text-emerald-glow">96/100</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow w-[96%]"></div>
+</div>
+<p class="mt-2 text-on-surface-variant font-label-sm">Proven track record leading teams of 20+ and defining global infrastructure standards at FAANG.</p>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-body-md text-on-surface">Communication &amp; Soft Skills</span>
+<span class="font-label-sm text-emerald-glow">94/100</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow w-[94%]"></div>
+</div>
+<p class="mt-2 text-on-surface-variant font-label-sm">Fluent in executive-level strategic planning and cross-functional technical communication.</p>
+</div>
+</div>
+</div>
+<!-- Experience Timeline -->
+<div class="col-span-12 glass-card p-8 rounded-2xl">
+<h3 class="font-headline-md text-title-lg text-on-surface mb-8">Professional Trajectory</h3>
+<div class="relative overflow-x-auto pb-6 custom-scrollbar">
+<div class="flex gap-8 min-w-[1000px]">
+<!-- Job 1 -->
+<div class="flex-1 border-l-2 border-emerald-glow pl-6 py-2">
+<p class="text-emerald-glow font-label-sm mb-1">2022 — Present</p>
+<h4 class="font-title-lg text-on-surface mb-1">Principal ML Architect</h4>
+<p class="text-prestige-gold font-body-md mb-4">Anthropic</p>
+<ul class="text-on-surface-variant space-y-2 font-body-md">
+<li class="flex gap-2">
+<span class="text-emerald-glow">•</span>
+                                        Leading infrastructure for LLM scaling and efficiency.
+                                    </li>
+<li class="flex gap-2">
+<span class="text-emerald-glow">•</span>
+                                        Reduced inference latency by 40% across all models.
+                                    </li>
+</ul>
+</div>
+<!-- Job 2 -->
+<div class="flex-1 border-l-2 border-glass pl-6 py-2">
+<p class="text-on-surface-variant font-label-sm mb-1">2018 — 2022</p>
+<h4 class="font-title-lg text-on-surface mb-1">Senior Staff Engineer</h4>
+<p class="text-on-surface-variant font-body-md mb-4">Google DeepMind</p>
+<ul class="text-on-surface-variant space-y-2 font-body-md">
+<li class="flex gap-2">
+<span class="text-on-surface-variant">•</span>
+                                        Architected the data pipeline for multi-modal foundational models.
+                                    </li>
+<li class="flex gap-2">
+<span class="text-on-surface-variant">•</span>
+                                        Managed a fleet of 10k+ TPUs for massive parallel training.
+                                    </li>
+</ul>
+</div>
+<!-- Job 3 -->
+<div class="flex-1 border-l-2 border-glass pl-6 py-2">
+<p class="text-on-surface-variant font-label-sm mb-1">2015 — 2018</p>
+<h4 class="font-title-lg text-on-surface mb-1">Infrastructure Lead</h4>
+<p class="text-on-surface-variant font-body-md mb-4">Meta (FAIR)</p>
+<ul class="text-on-surface-variant space-y-2 font-body-md">
+<li class="flex gap-2">
+<span class="text-on-surface-variant">•</span>
+                                        Core contributor to early PyTorch distributed library.
+                                    </li>
+<li class="flex gap-2">
+<span class="text-on-surface-variant">•</span>
+                                        Scaled computer vision training from 1 to 1000 nodes.
+                                    </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Shell -->
+<footer class="mt-12 border-t border-glass bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto py-stack-md px-margin-x flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-3">
+<span class="font-title-lg text-title-lg text-emerald-glow font-bold">Hire Remotely Elite</span>
+<span class="text-on-surface-variant">|</span>
+<p class="text-on-surface-variant font-label-sm">© 2024 Hire Remotely Elite. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Elite Standards</a>
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</main>
+<script>
+        // Micro-interaction for hover states
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>

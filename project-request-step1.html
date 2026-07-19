@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hire Remotely Elite | New Project Request</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-glow {
+            box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.1);
+        }
+        .emerald-shadow {
+            box-shadow: 0 0 20px -5px rgba(80, 200, 120, 0.3);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        input:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(80, 200, 120, 0.2);
+        }
+        .step-transition {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "prestige-gold": "#D4AF37",
+                        "surface-glass": "rgba(255, 255, 255, 0.05)",
+                        "emerald-glow": "#50C878",
+                        "border-glass": "rgba(255, 255, 255, 0.12)",
+                        "background": "#131313",
+                        "surface-container": "#1f1f1f",
+                        "on-surface": "#e2e2e2",
+                        "on-surface-variant": "#bdcabc",
+                        "primary-container": "#50c878"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "label-sm": ["Inter"],
+                        "title-lg": ["Inter"]
+                    },
+                    "spacing": {
+                        "stack-lg": "48px",
+                        "margin-x": "64px",
+                        "stack-md": "24px",
+                        "base": "8px",
+                        "gutter": "32px",
+                        "container-max": "1280px"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 h-full w-64 backdrop-blur-xl bg-surface-glass border-r border-glass shadow-2xl flex flex-col py-base z-50">
+<div class="px-6 py-8">
+<h1 class="font-headline-md text-headline-md font-bold text-prestige-gold leading-tight">Hire Remotely Elite</h1>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant/60 mt-1">Executive Portal</p>
+</div>
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<div class="mt-auto px-4 py-6 border-t border-glass">
+<button class="w-full bg-emerald-glow text-black font-bold py-3 rounded-lg flex items-center justify-center gap-2 emerald-shadow active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                Post a Role
+            </button>
+<div class="mt-6 space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 text-on-surface-variant text-sm hover:text-prestige-gold transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+                    Support
+                </a>
+<a class="flex items-center gap-3 px-4 py-2 text-on-surface-variant text-sm hover:text-red-400 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+                    Sign Out
+                </a>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen relative overflow-y-auto hide-scrollbar">
+<!-- Background Animation -->
+<!-- Top App Bar -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 backdrop-blur-lg bg-surface-glass border-b border-glass z-40 flex justify-between items-center px-gutter">
+<div class="flex items-center gap-4">
+<span class="text-on-surface-variant font-label-sm uppercase tracking-widest">New Project Request</span>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-on-surface-variant hover:text-emerald-glow transition-opacity relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute -top-1 -right-1 w-2 h-2 bg-emerald-glow rounded-full"></span>
+</button>
+<button class="text-on-surface-variant hover:text-emerald-glow transition-opacity">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</button>
+<div class="h-8 w-[1px] bg-glass"></div>
+<button class="text-prestige-gold font-bold text-sm border border-prestige-gold/30 px-4 py-1.5 rounded-full hover:bg-prestige-gold/10 transition-all">
+                    Upgrade to Elite
+                </button>
+<img class="w-10 h-10 rounded-full border border-glass object-cover" data-alt="Professional headshot of a senior executive in a dark tailored suit, high-end studio lighting, minimalist dark background, 8k resolution, luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwHH9IAuijx04sDwIG_3GkNNQFkbLtduELOdXBqiPojXAKoBDd3neAdqaAGXCS9bzufMy61eSQulXo308udZ8rX4iUhWY9c-7GsNElWEry1tt0AGJbeM4i6ca-yhqTB7sgp-EMTp4BDM_oFAmEMwqNsx2YVSW_CtTj4ke_hkGcXE1JeP18W2j3J6CzOf--zwl_uT9KDVcZD4qiq60OMVFs1QHLL_G-TuLqSJTdxW2C27mcC1BfaKM"/>
+</div>
+</header>
+<!-- Flow Canvas -->
+<div class="max-w-4xl mx-auto pt-32 pb-stack-lg px-gutter relative z-10">
+<!-- Progress Stepper -->
+<div class="mb-12 flex justify-between items-center relative">
+<div class="absolute top-1/2 left-0 w-full h-[2px] bg-glass -translate-y-1/2"></div>
+<div class="absolute top-1/2 left-0 w-1/3 h-[2px] bg-emerald-glow -translate-y-1/2 transition-all duration-700" id="progress-line"></div>
+<!-- Step 1 -->
+<div class="relative flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-emerald-glow text-black flex items-center justify-center font-bold z-10 emerald-shadow transition-colors" id="step-node-1">1</div>
+<span class="text-xs font-bold text-emerald-glow tracking-widest uppercase">Scope</span>
+</div>
+<!-- Step 2 -->
+<div class="relative flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container border border-glass text-on-surface-variant flex items-center justify-center font-bold z-10 transition-colors" id="step-node-2">2</div>
+<span class="text-xs font-bold text-on-surface-variant/40 tracking-widest uppercase">Investment</span>
+</div>
+<!-- Step 3 -->
+<div class="relative flex flex-col items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container border border-glass text-on-surface-variant flex items-center justify-center font-bold z-10 transition-colors" id="step-node-3">3</div>
+<span class="text-xs font-bold text-on-surface-variant/40 tracking-widest uppercase">Culture</span>
+</div>
+</div>
+<!-- Form Container (Step 1) -->
+<div class="step-transition opacity-100 translate-x-0" id="step-1">
+<div class="bg-surface-glass backdrop-blur-xl border border-glass p-10 rounded-2xl glass-glow">
+<h2 class="font-headline-md text-headline-md mb-2">Project Scope</h2>
+<p class="text-on-surface-variant mb-10">Define the core requirements for your next elite hire.</p>
+<div class="space-y-8">
+<!-- Role Title -->
+<div class="space-y-3 focus-within:emerald-shadow">
+<label class="text-sm font-bold text-prestige-gold tracking-wide uppercase text-on-surface">Proposed Role Title</label>
+<input class="w-full bg-[#111125] border border-glass p-4 rounded-xl text-on-surface placeholder:text-on-surface-variant/30 focus:border-emerald-glow transition-all" placeholder="e.g. Senior VP of Engineering" type="text"/><div class="flex items-center justify-between mt-2 px-1"><span class="text-[10px] font-bold text-red-400 opacity-0 transition-opacity">Please enter a valid role title</span><span class="material-symbols-outlined text-emerald-glow text-sm opacity-0 transition-opacity">check_circle</span></div>
+</div>
+<!-- AI Assisted Search Bar -->
+<div class="space-y-3 relative focus-within:emerald-shadow">
+<label class="text-sm font-bold text-prestige-gold tracking-wide uppercase flex items-center justify-between text-on-surface">
+                                Required Tech Stack
+                                <span class="text-[10px] text-emerald-glow/60 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="auto_awesome">auto_awesome</span>
+                                    AI ENHANCED SEARCH
+                                </span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant/50" data-icon="search">search</span>
+<input class="w-full bg-[#111125] border border-glass pl-12 pr-4 py-4 rounded-xl text-on-surface placeholder:text-on-surface-variant/30 focus:border-emerald-glow transition-all" id="skill-search" placeholder="Search technologies (e.g. Rust, Kubernetes, React)..." type="text"/>
+</div>
+<!-- Suggested Chips -->
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-4 py-1.5 rounded-full bg-emerald-glow/10 text-emerald-glow text-xs font-bold border border-emerald-glow/20 flex items-center gap-2 cursor-pointer hover:bg-emerald-glow/20 transition-colors">
+                                    Python <span class="material-symbols-outlined text-sm" data-icon="close">close</span>
+</span>
+<span class="px-4 py-1.5 rounded-full bg-emerald-glow/10 text-emerald-glow text-xs font-bold border border-emerald-glow/20 flex items-center gap-2 cursor-pointer hover:bg-emerald-glow/20 transition-colors">
+                                    AWS <span class="material-symbols-outlined text-sm" data-icon="close">close</span>
+</span>
+<span class="px-4 py-1.5 rounded-full bg-emerald-glow/5 text-on-surface-variant/60 text-xs font-bold border border-glass flex items-center gap-2 cursor-default">
+                                    Next.js
+                                </span>
+</div><div class="flex items-center justify-between mt-2 px-1"><span class="text-[10px] font-bold text-red-400 opacity-0 transition-opacity">Select at least one technology</span><span class="material-symbols-outlined text-emerald-glow text-sm opacity-100">check_circle</span></div>
+</div>
+<!-- Duration Selector -->
+<div class="space-y-3">
+<label class="text-sm font-bold text-prestige-gold tracking-wide uppercase text-on-surface">Engagement Duration</label>
+<div class="grid grid-cols-3 gap-4">
+<button class="p-4 rounded-xl border border-emerald-glow bg-emerald-glow/5 text-emerald-glow font-bold text-center active:scale-95 transition-all hover:scale-[1.02]">3-6 Months</button>
+<button class="p-4 rounded-xl border border-glass bg-transparent text-on-surface-variant font-bold text-center hover:border-emerald-glow/50 active:scale-95 transition-all hover:scale-[1.02]">6-12 Months</button>
+<button class="p-4 rounded-xl border border-glass bg-transparent text-on-surface-variant font-bold text-center hover:border-emerald-glow/50 active:scale-95 transition-all hover:scale-[1.02]">Long-term (1y+)</button>
+</div><div class="flex justify-end mt-2 px-1"><span class="material-symbols-outlined text-emerald-glow text-sm opacity-100">check_circle</span></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Form Container (Step 2 - Hidden by Default) -->
+<div class="step-transition opacity-0 translate-x-12 hidden" id="step-2">
+<div class="bg-surface-glass backdrop-blur-xl border border-glass p-10 rounded-2xl glass-glow">
+<h2 class="font-headline-md text-headline-md mb-2">Budget &amp; Seniority</h2>
+<p class="text-on-surface-variant mb-10">Select the investment level for your specialized talent needs.</p>
+<div class="space-y-8">
+<!-- Salary Range Slider -->
+<div class="space-y-6">
+<div class="flex justify-between items-end">
+<label class="text-sm font-bold text-prestige-gold tracking-wide uppercase">Annual Salary Range (USD)</label>
+<span class="text-emerald-glow font-bold font-title-lg">$160k - $240k+</span>
+</div>
+<div class="relative h-2 bg-glass rounded-full">
+<div class="absolute left-1/4 right-0 h-full bg-emerald-glow rounded-full"></div>
+<div class="absolute left-1/4 top-1/2 -translate-y-1/2 -translate-x-1/2 w-6 h-6 bg-white rounded-full shadow-lg cursor-pointer"></div>
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-6 h-6 bg-white rounded-full shadow-lg cursor-pointer"></div>
+</div>
+</div>
+<!-- Experience Level -->
+<div class="space-y-3">
+<label class="text-sm font-bold text-prestige-gold tracking-wide uppercase">Required Experience Level</label>
+<div class="grid grid-cols-1 gap-4">
+<label class="flex items-center gap-4 p-5 rounded-xl border border-glass bg-surface-container/30 cursor-pointer hover:bg-surface-container/50 transition-all group">
+<input class="w-5 h-5 text-emerald-glow focus:ring-emerald-glow bg-transparent border-glass" name="exp" type="radio"/>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">Executive Specialist</span>
+<span class="px-2 py-0.5 rounded text-[10px] bg-prestige-gold/20 text-prestige-gold font-bold">TOP 1% ONLY</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-1">12+ years experience, proven leadership, architectural mastery.</p>
+</div>
+</label>
+<label class="flex items-center gap-4 p-5 rounded-xl border border-emerald-glow bg-emerald-glow/5 cursor-pointer transition-all">
+<input checked="" class="w-5 h-5 text-emerald-glow focus:ring-emerald-glow bg-transparent border-glass" name="exp" type="radio"/>
+<div class="flex-1">
+<div class="flex items-center justify-between">
+<span class="font-bold text-on-surface">Senior Elite</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-1">7-12 years experience, deep technical focus, independent output.</p>
+</div>
+</label>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Form Container (Step 3 - Hidden by Default) -->
+<div class="step-transition opacity-0 translate-x-12 hidden" id="step-3">
+<div class="bg-surface-glass backdrop-blur-xl border border-glass p-10 rounded-2xl glass-glow">
+<h2 class="font-headline-md text-headline-md mb-2">Cultural Alignment</h2>
+<p class="text-on-surface-variant mb-10">Ensure seamless integration into your existing organizational structure.</p>
+<div class="space-y-8">
+<!-- Timezone -->
+<div class="space-y-3">
+<label class="text-sm font-bold text-prestige-gold tracking-wide uppercase">Required Overlap</label>
+<div class="flex items-center gap-4 p-4 bg-[#111125] border border-glass rounded-xl">
+<span class="material-symbols-outlined text-emerald-glow" data-icon="schedule">schedule</span>
+<div class="flex-1">
+<select class="bg-transparent border-none w-full text-on-surface focus:ring-0">
+<option>At least 4 hours (EST/PST Core)</option>
+<option>Full synchronous overlap (8 hours)</option>
+<option>Asynchronous focus (0-2 hours)</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Team Size -->
+<div class="space-y-3">
+<label class="text-sm font-bold text-prestige-gold tracking-wide uppercase">Internal Team Size</label>
+<div class="flex gap-4">
+<button class="flex-1 py-3 border border-glass rounded-lg hover:border-emerald-glow text-sm font-medium transition-all">1-10</button>
+<button class="flex-1 py-3 border border-emerald-glow bg-emerald-glow/5 text-emerald-glow rounded-lg text-sm font-bold transition-all">11-50</button>
+<button class="flex-1 py-3 border border-glass rounded-lg hover:border-emerald-glow text-sm font-medium transition-all">50-200</button>
+<button class="flex-1 py-3 border border-glass rounded-lg hover:border-emerald-glow text-sm font-medium transition-all">200+</button>
+</div>
+</div>
+<!-- Visual Card for Summary -->
+<div class="p-6 rounded-xl bg-gradient-to-br from-emerald-glow/5 to-transparent border border-emerald-glow/10 flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-emerald-glow/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-emerald-glow" data-icon="info">info</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Elite Matching Active</h4>
+<p class="text-xs text-on-surface-variant mt-1 leading-relaxed">Our AI is currently pre-screening a pool of 4,200+ vetted candidates based on your preliminary inputs. Completing this flow will initiate the manual executive review.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer Controls -->
+<div class="mt-8 flex justify-between items-center">
+<button class="px-8 py-4 text-on-surface-variant font-bold hover:text-white transition-colors invisible" id="prev-btn">
+                    Back
+                </button>
+<div class="flex gap-4">
+<button class="bg-emerald-glow text-black font-bold px-12 py-4 rounded-xl emerald-shadow hover:scale-105 active:scale-95 transition-all" id="next-btn" onclick="nextStep()">
+                        Continue to Investment
+                    </button>
+<button class="hidden bg-emerald-glow text-black font-bold px-12 py-4 rounded-xl emerald-shadow hover:scale-105 active:scale-95 transition-all" id="submit-btn">
+                        Review &amp; Post Role
+                    </button>
+</div>
+</div>
+</div>
+<!-- Decorative Accents -->
+<div class="fixed bottom-0 right-0 p-gutter pointer-events-none opacity-20">
+<span class="font-headline-lg text-headline-lg text-prestige-gold select-none">ELITE</span>
+</div>
+</main>
+<script>
+        let currentStep = 1;
+        const totalSteps = 3;
+
+        const nextStep = () => {
+            if (currentStep < totalSteps) {
+                // Transition current step out
+                const currentEl = document.getElementById(`step-${currentStep}`);
+                currentEl.classList.add('opacity-0', '-translate-x-12');
+                setTimeout(() => {
+                    currentEl.classList.add('hidden');
+                    
+                    // Transition next step in
+                    currentStep++;
+                    const nextEl = document.getElementById(`step-${currentStep}`);
+                    nextEl.classList.remove('hidden');
+                    setTimeout(() => {
+                        nextEl.classList.remove('opacity-0', 'translate-x-12');
+                        nextEl.classList.add('opacity-100', 'translate-x-0');
+                    }, 50);
+
+                    updateProgress();
+                }, 400);
+            }
+        };
+
+        const prevStep = () => {
+            if (currentStep > 1) {
+                const currentEl = document.getElementById(`step-${currentStep}`);
+                currentEl.classList.add('opacity-0', 'translate-x-12');
+                setTimeout(() => {
+                    currentEl.classList.add('hidden');
+                    
+                    currentStep--;
+                    const nextEl = document.getElementById(`step-${currentStep}`);
+                    nextEl.classList.remove('hidden');
+                    setTimeout(() => {
+                        nextEl.classList.remove('opacity-0', '-translate-x-12');
+                        nextEl.classList.add('opacity-100', 'translate-x-0');
+                    }, 50);
+
+                    updateProgress();
+                }, 400);
+            }
+        };
+
+        const updateProgress = () => {
+            // Update Progress Line
+            const line = document.getElementById('progress-line');
+            const widths = ['0%', '33%', '66%', '100%'];
+            line.style.width = widths[currentStep];
+
+            // Update Nodes
+            for (let i = 1; i <= totalSteps; i++) {
+                const node = document.getElementById(`step-node-${i}`);
+                const label = node.nextElementSibling;
+                if (i < currentStep) {
+                    node.classList.remove('bg-surface-container', 'border-glass', 'text-on-surface-variant', 'bg-emerald-glow', 'text-black', 'emerald-shadow');
+                    node.classList.add('bg-emerald-glow', 'text-black');
+                    node.innerHTML = '<span class="material-symbols-outlined text-sm">check</span>';
+                    label.classList.remove('text-on-surface-variant/40');
+                    label.classList.add('text-emerald-glow');
+                } else if (i === currentStep) {
+                    node.classList.remove('bg-surface-container', 'border-glass', 'text-on-surface-variant');
+                    node.classList.add('bg-emerald-glow', 'text-black', 'emerald-shadow');
+                    node.innerHTML = i;
+                    label.classList.remove('text-on-surface-variant/40');
+                    label.classList.add('text-emerald-glow');
+                } else {
+                    node.classList.add('bg-surface-container', 'border-glass', 'text-on-surface-variant');
+                    node.classList.remove('bg-emerald-glow', 'text-black', 'emerald-shadow');
+                    node.innerHTML = i;
+                    label.classList.add('text-on-surface-variant/40');
+                    label.classList.remove('text-emerald-glow');
+                }
+            }
+
+            // Update Buttons
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const submitBtn = document.getElementById('submit-btn');
+
+            if (currentStep === 1) {
+                prevBtn.classList.add('invisible');
+                nextBtn.innerText = 'Continue to Investment';
+            } else {
+                prevBtn.classList.remove('invisible');
+                prevBtn.onclick = prevStep;
+            }
+
+            if (currentStep === 2) {
+                nextBtn.innerText = 'Continue to Culture';
+            }
+
+            if (currentStep === 3) {
+                nextBtn.classList.add('hidden');
+                submitBtn.classList.remove('hidden');
+            } else {
+                nextBtn.classList.remove('hidden');
+                submitBtn.classList.add('hidden');
+            }
+        };
+
+        // Micro-interaction: AI search focus effect
+        const skillSearch = document.getElementById('skill-search');
+        skillSearch.addEventListener('focus', () => {
+           skillSearch.parentElement.classList.add('emerald-shadow');
+        });
+        skillSearch.addEventListener('blur', () => {
+           skillSearch.parentElement.classList.remove('emerald-shadow');
+        });
+    </script>
+</body></html>

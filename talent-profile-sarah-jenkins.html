@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0) 100%);
+        }
+        .elite-border {
+            border: 1px solid #D4AF37;
+        }
+        .text-glow-emerald {
+            text-shadow: 0 0 15px rgba(80, 200, 120, 0.4);
+        }
+        .bg-obsidian {
+            background-color: #000000;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0e0e0e;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353535;
+            border-radius: 10px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#2a2a2a",
+                        "on-tertiary-fixed": "#3f0302",
+                        "on-primary-container": "#005025",
+                        "secondary-container": "#af8d11",
+                        "primary-fixed-dim": "#66dd8b",
+                        "on-tertiary": "#5d1811",
+                        "on-primary": "#003919",
+                        "surface-bright": "#393939",
+                        "on-secondary-container": "#342800",
+                        "on-surface": "#e2e2e2",
+                        "primary": "#6ee591",
+                        "tertiary": "#ffbeb5",
+                        "on-tertiary-fixed-variant": "#7b2e25",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-surface-variant": "#bdcabc",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#ffdad5",
+                        "surface": "#131313",
+                        "secondary-fixed": "#ffe088",
+                        "on-secondary-fixed": "#241a00",
+                        "outline-variant": "#3e4a3f",
+                        "prestige-gold": "#D4AF37",
+                        "surface-variant": "#353535",
+                        "border-glass": "rgba(255, 255, 255, 0.12)",
+                        "background": "#131313",
+                        "on-background": "#e2e2e2",
+                        "on-secondary": "#3c2f00",
+                        "text-muted": "#617798",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "surface-tint": "#66dd8b",
+                        "primary-fixed": "#83fba5",
+                        "primary-container": "#50c878",
+                        "surface-container-low": "#1b1b1b",
+                        "on-primary-fixed": "#00210c",
+                        "on-error": "#690005",
+                        "inverse-on-surface": "#303030",
+                        "surface-container": "#1f1f1f",
+                        "on-primary-fixed-variant": "#005227",
+                        "surface-container-highest": "#353535",
+                        "inverse-primary": "#006d36",
+                        "surface-dim": "#131313",
+                        "error": "#ffb4ab",
+                        "surface-glass": "rgba(255, 255, 255, 0.05)",
+                        "surface-container-lowest": "#0e0e0e",
+                        "emerald-glow": "#50C878",
+                        "tertiary-container": "#ff9587",
+                        "on-tertiary-container": "#782b23",
+                        "secondary-fixed-dim": "#e9c349",
+                        "outline": "#879487",
+                        "on-error-container": "#ffdad6",
+                        "inverse-surface": "#e2e2e2",
+                        "secondary": "#e9c349"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-x": "64px",
+                        "stack-lg": "48px",
+                        "gutter": "32px",
+                        "container-max": "1280px",
+                        "stack-md": "24px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="bg-obsidian text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 right-0 w-full md:w-[calc(100%-16rem)] h-16 bg-surface-glass backdrop-blur-lg border-b border-glass shadow-sm flex justify-between items-center px-gutter z-40 transition-all duration-300">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-emerald-glow md:hidden">menu</span>
+<div class="hidden md:flex bg-surface-container-low px-4 py-1.5 rounded-full border border-glass items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-sm w-64 text-on-surface" placeholder="Search talent pool..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-stack-md">
+<div class="hidden lg:flex gap-6">
+<a class="text-label-sm font-label-sm text-emerald-glow font-bold" href="#">Elite Talent</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant hover:text-emerald-glow transition-opacity" href="#">Job Openings</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="relative p-2 text-on-surface-variant hover:text-emerald-glow transition-all active:scale-95 duration-150">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-emerald-glow rounded-full"></span>
+</button>
+<button class="bg-emerald-glow text-obsidian px-4 py-2 rounded-lg font-bold text-label-sm active:scale-95 duration-150">
+                    Upgrade to Elite
+                </button>
+</div>
+</div>
+</header>
+<!-- Side Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="md:ml-64 pt-16 min-h-screen">
+<div class="max-w-container-max mx-auto px-6 md:px-margin-x py-stack-lg">
+<!-- Breadcrumb -->
+<div class="flex items-center gap-2 mb-stack-md text-on-surface-variant text-label-sm">
+<span>Talent Pool</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>Software Engineering</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-emerald-glow">Sarah Jenkins</span>
+</div>
+<!-- Profile Hero Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Portrait & Identity -->
+<div class="lg:col-span-5">
+<div class="glass-card elite-border rounded-xl p-base">
+<div class="relative aspect-square rounded-lg overflow-hidden group">
+<img alt="Sarah Jenkins" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF-WWCRjLm-dqG3mqM5otvZ95Lh_gyNjtdSGrhqH_p8Nx_ou0ZIb3wQwEH-jCiTnFDv0R4GUti1Ni_9iA9uz5k0YqhvTleOLA63u7cw7Z5fS_5qtNkPE_CmbWLKnNFF4fY7RIqP7-cQaBz3SNnJYFK2V4mNTdbHpGQPSeL7L5ObJWGOH9DmCrDrWJJzqzlNKoOrsKEFBOhlDVLhCSVcSnKYCxKE4nQtJGnQzfpvJyJq_10CRzriFs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 flex justify-between items-end">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-white leading-none">Sarah Jenkins</h2>
+<p class="font-title-lg text-title-lg text-emerald-glow mt-2">Principal Software Engineer</p>
+</div>
+<div class="bg-prestige-gold/90 text-obsidian px-3 py-1 rounded-full text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                    ELITE
+                                </div>
+</div>
+</div>
+</div>
+<!-- Quick Contact & Socials -->
+<div class="flex gap-4 mt-gutter">
+<button class="flex-1 bg-emerald-glow text-obsidian py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(80,200,120,0.3)] transition-all">
+<span class="material-symbols-outlined">mail</span>
+                            Request Introduction
+                        </button>
+<button class="w-16 h-16 glass-card rounded-xl flex items-center justify-center text-on-surface-variant hover:text-prestige-gold transition-colors">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+</div>
+</div>
+<!-- Right Column: Professional Dossier -->
+<div class="lg:col-span-7 flex flex-col gap-gutter">
+<!-- High-Level Stats Bento -->
+<div class="grid grid-cols-2 gap-gutter">
+<div class="glass-card rounded-xl p-8 flex flex-col justify-center text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2">Systems Architecture</span>
+<div class="relative inline-flex items-center justify-center">
+<svg class="w-24 h-24 transform -rotate-90">
+<circle class="text-surface-container-highest" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-emerald-glow" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="0" stroke-width="4"></circle>
+</svg>
+<span class="absolute font-headline-md text-headline-md text-white">100</span>
+</div>
+<p class="font-label-sm text-label-sm text-emerald-glow mt-4">Master Level</p>
+</div>
+<div class="glass-card rounded-xl p-8 flex flex-col justify-center text-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2">Scalability Expert</span>
+<div class="relative inline-flex items-center justify-center">
+<svg class="w-24 h-24 transform -rotate-90">
+<circle class="text-surface-container-highest" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-width="4"></circle>
+<circle class="text-emerald-glow" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="5" stroke-width="4"></circle>
+</svg>
+<span class="absolute font-headline-md text-headline-md text-white">98</span>
+</div>
+<p class="font-label-sm text-label-sm text-emerald-glow mt-4">Top 1% Global</p>
+</div>
+</div>
+<!-- Experience & Pedigree -->
+<div class="glass-card rounded-xl p-8 flex-1">
+<h3 class="font-title-lg text-title-lg text-prestige-gold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">work_history</span>
+                            Career Pedigree
+                        </h3>
+<div class="space-y-8">
+<div class="relative pl-8 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-glass">
+<div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-emerald-glow"></div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-title-lg text-title-lg text-white">Principal Engineer</h4>
+<p class="text-emerald-glow font-body-md">ex-Netflix</p>
+</div>
+<span class="text-label-sm text-on-surface-variant">2019 — 2023</span>
+</div>
+<p class="mt-3 text-on-surface-variant leading-relaxed">Led the architectural overhaul of the global content delivery engine. Optimized throughput by 40% using advanced distributed cache strategies.</p>
+</div>
+<div class="relative pl-8 before:absolute before:left-0 before:top-2 before:bottom-0 before:w-px before:bg-glass">
+<div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-surface-variant"></div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-title-lg text-title-lg text-white">Staff Engineer</h4>
+<p class="text-emerald-glow font-body-md">ex-Stripe</p>
+</div>
+<span class="text-label-sm text-on-surface-variant">2016 — 2019</span>
+</div>
+<p class="mt-3 text-on-surface-variant leading-relaxed">Core contributor to the payment processing infrastructure. Spearheaded the transition to a globally distributed microservices mesh.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Detailed Specialties & Tech Stack -->
+<div class="mt-gutter grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Specialty Card -->
+<div class="md:col-span-2 glass-card rounded-xl p-8">
+<h3 class="font-title-lg text-title-lg text-prestige-gold mb-6">Executive Summary</h3>
+<p class="text-body-lg text-on-surface leading-relaxed">
+                        Sarah is a visionary technologist specializing in <span class="text-emerald-glow font-bold">high-throughput distributed systems</span> and massive-scale cloud infrastructure. With a background at elite Tier-1 tech organizations, she brings a unique blend of deep technical rigor and strategic leadership. Her expertise lies in building resilient, self-healing systems that handle millions of requests per second with sub-millisecond latency.
+                    </p>
+<div class="mt-8 flex flex-wrap gap-3">
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full text-label-sm">Kubernetes</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full text-label-sm">Go / Rust</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full text-label-sm">Apache Kafka</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full text-label-sm">Distributed SQL</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full text-label-sm">AWS / GCP</span>
+<span class="bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 px-4 py-1.5 rounded-full text-label-sm">Observability &amp; SRE</span>
+</div>
+</div>
+<!-- Verified Stats Card -->
+<div class="glass-card rounded-xl p-8 flex flex-col">
+<h3 class="font-title-lg text-title-lg text-prestige-gold mb-6">Vetted Credentials</h3>
+<div class="space-y-6 flex-1">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-prestige-gold">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<h5 class="text-white font-bold">Problem Solving</h5>
+<p class="text-label-sm text-on-surface-variant">Exceptional (99th Percentile)</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-prestige-gold">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<h5 class="text-white font-bold">Tech Leadership</h5>
+<p class="text-label-sm text-on-surface-variant">L7 Principal Grade</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-prestige-gold">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<div>
+<h5 class="text-white font-bold">Security Compliance</h5>
+<p class="text-label-sm text-on-surface-variant">FINRA &amp; HIPAA Expert</p>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-glass">
+<p class="text-label-sm text-on-surface-variant italic">"Sarah possesses that rare 'zero-to-one' capability paired with the maturity of an 'infinity-plus-one' scaler." — Senior VP, Netflix</p>
+</div>
+</div>
+</div>
+<!-- Footer Section -->
+<footer class="mt-stack-lg border-t border-glass pt-stack-md flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-8">
+<span class="font-title-lg text-title-lg text-emerald-glow font-bold">Hire Remotely Elite</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024. All rights reserved.</p>
+</div>
+<div class="flex gap-stack-md">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Elite Standards</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Contact</a>
+</div>
+</footer>
+</div>
+</main>
+<!-- Micro-interaction Scripts -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Parallax effect for cards
+            const cards = document.querySelectorAll('.glass-card');
+            cards.forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    card.style.setProperty('--mouse-x', `${x}px`);
+                    card.style.setProperty('--mouse-y', `${y}px`);
+                });
+            });
+
+            // Smooth header appearance
+            const header = document.querySelector('header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    header.classList.add('shadow-xl', 'bg-obsidian/80');
+                } else {
+                    header.classList.remove('shadow-xl', 'bg-obsidian/80');
+                }
+            });
+        });
+    </script>
+</body></html>

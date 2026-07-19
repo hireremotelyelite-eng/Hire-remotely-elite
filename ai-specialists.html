@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Specialists | Hire Remotely Elite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+        }
+        .elite-border {
+            border: 1px solid #D4AF37;
+        }
+        .text-glow-emerald {
+            text-shadow: 0 0 10px rgba(80, 200, 120, 0.5);
+        }
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 32px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "prestige-gold": "#D4AF37",
+                        "emerald-glow": "#50C878",
+                        "surface-glass": "rgba(255, 255, 255, 0.05)",
+                        "border-glass": "rgba(255, 255, 255, 0.12)",
+                        "background": "#131313",
+                        "on-surface": "#e2e2e2",
+                        "on-surface-variant": "#bdcabc",
+                        "primary-container": "#50c878"
+                    },
+                    "spacing": {
+                        "stack-lg": "48px",
+                        "margin-x": "64px",
+                        "stack-md": "24px",
+                        "base": "8px",
+                        "gutter": "32px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-sm": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<header class="fixed top-0 right-0 w-full md:w-[calc(100%-16rem)] h-16 backdrop-blur-lg bg-surface-glass border-b border-glass z-40 flex justify-between items-center px-gutter shadow-sm">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-md w-64 text-on-surface" placeholder="Search elite AI talent..." type="text"/>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-emerald-glow font-bold text-label-sm border border-emerald-glow/30 px-4 py-1.5 rounded-full hover:bg-emerald-glow/10 transition-all">Upgrade to Elite</button>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined cursor-pointer hover:text-emerald-glow">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-emerald-glow">chat_bubble</span>
+<div class="w-8 h-8 rounded-full bg-cover bg-center border border-glass" data-alt="A professional studio portrait of a high-level executive with a confident expression. The lighting is dramatic and moody, emphasizing a premium and exclusive aesthetic. The background is a dark, out-of-focus high-end office environment with subtle emerald green highlights that match a luxury dark mode UI." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBcd30Dw96GLfM-L4HOr8DhyTF90_W_pdwZzKt_8v0nJkJT4Qa5Mm2O2sS-bCQImyY7D6hVaJnmBRZolSC6a3zuxX-PAMfN14IjrL2n8u-P3m2gfXBubqv_pSx19KhgT3sEhJGj6PD2FuA2kIBJvaXC-8KFzczSB4NC_ouJ2kKffy6yYfoMKI7ViJvFwF31p1-k1KIQ93gPW6A4PYkjxiv1XmXRRnBaeiN6pxm4asT5bRuvwQZ4lxA')"></div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-24 pb-12 md:ml-64 px-8 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-16 relative">
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-emerald-glow/10 blur-[120px] rounded-full"></div>
+<h2 class="font-headline-lg text-headline-lg text-white mb-4">AI Specialists <span class="text-prestige-gold">Archetypes</span></h2>
+<p class="text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                Connect with the world's top 1% of AI researchers and engineers. Our vetting process identifies masters of transformer architectures, low-latency computer vision, and high-scale inference systems.
+            </p>
+</section>
+<!-- Archetype 1: NLP Engineering -->
+<div class="mb-stack-lg">
+<div class="flex items-center gap-4 mb-8">
+<div class="h-px flex-1 bg-gradient-to-r from-emerald-glow/50 to-transparent"></div>
+<h3 class="font-headline-md text-emerald-glow uppercase tracking-widest text-sm font-bold">NLP Engineering</h3>
+<div class="h-px w-24 bg-emerald-glow/50"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Description -->
+<div class="lg:col-span-7 glass-card p-10 rounded-2xl">
+<h4 class="font-title-lg text-white mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-glow">psychology</span>
+                        Large Language Models & Transformers
+                    </h4>
+<p class="text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        Beyond prompt engineering, our NLP specialists design and fine-tune massive transformer-based architectures. They specialize in multi-modal LLMs, context-window optimization, and RAG (Retrieval-Augmented Generation) infrastructure for enterprise-grade intelligence.
+                    </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">Custom LLM Fine-Tuning</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">Quantization & Pruning</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">Semantic Search Architectures</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">Chain-of-Thought Logic</span>
+</div>
+</div>
+</div>
+<!-- Profile Card -->
+<div class="lg:col-span-5 glass-card elite-border p-8 rounded-2xl flex flex-col items-center text-center">
+<div class="relative mb-6">
+<div class="w-32 h-32 rounded-full border-2 border-prestige-gold p-1 shadow-[0_0_30px_rgba(212,175,55,0.2)]">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="A close-up portrait of a brilliant AI engineer with an intellectual and focused gaze. The environment is a sophisticated laboratory setting with soft, ambient green lighting that reflects the emerald theme of the UI. The composition is sleek and professional, suggesting high status and expertise in neural networks and NLP." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCuWr89AEq7dQ5yebyd3i3nJ83q_yq2ErT-mhwzSEDQ8-Q37g8OUj17xEuLB6Jo--QiTqAfekhxizJjhvr04gT0s2H3KW0-NklFKCQCxwhZBx5HHPN0qWhxYGBAD0L_Imklq-rerr6rCQ1oIz9pqM55RedqZcuqXf9vtEfRMpKu1iBBiPmqi9gTTUezmLlZ1_USyJci9_AS6ZT9AOlttOIXEXLUi17wu2-kuX0EDjLsXe-8j01BSM0')"></div>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-prestige-gold text-black text-[10px] font-bold px-2 py-1 rounded shadow-lg">VERIFIED ELITE</div>
+</div>
+<h5 class="font-title-lg text-white">Dr. Aris Thorne</h5>
+<p class="text-emerald-glow font-label-sm mb-4">Senior NLP Architect, Ex-DeepMind</p>
+<div class="flex flex-wrap justify-center gap-2 mb-6">
+<span class="bg-emerald-glow/10 text-emerald-glow px-3 py-1 rounded-full text-[11px] font-bold">PyTorch</span>
+<span class="bg-emerald-glow/10 text-emerald-glow px-3 py-1 rounded-full text-[11px] font-bold">HuggingFace</span>
+<span class="bg-emerald-glow/10 text-emerald-glow px-3 py-1 rounded-full text-[11px] font-bold">BERT/GPT</span>
+</div>
+<button class="w-full border border-prestige-gold text-prestige-gold py-3 rounded-lg font-bold hover:bg-prestige-gold hover:text-black transition-all">Request Portfolio</button>
+</div>
+</div>
+</div>
+<!-- Archetype 2: Computer Vision -->
+<div class="mb-stack-lg">
+<div class="flex items-center gap-4 mb-8">
+<div class="h-px flex-1 bg-gradient-to-r from-emerald-glow/50 to-transparent"></div>
+<h3 class="font-headline-md text-emerald-glow uppercase tracking-widest text-sm font-bold">Computer Vision</h3>
+<div class="h-px w-24 bg-emerald-glow/50"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Profile Card (Asymmetric Layout) -->
+<div class="lg:col-span-5 glass-card elite-border p-8 rounded-2xl flex flex-col items-center text-center order-2 lg:order-1">
+<div class="relative mb-6">
+<div class="w-32 h-32 rounded-full border-2 border-prestige-gold p-1 shadow-[0_0_30px_rgba(212,175,55,0.2)]">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="A portrait of a visionary Computer Vision specialist looking slightly away from the camera. The background features blurred high-tech monitors showing real-time object tracking and heatmaps. The lighting is cool-toned with sharp emerald green highlights on the face, creating a modern and technologically advanced aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAnH59Ksn0zFszZy-yMLVFvospcZ_c9SblsB2dI0XUbRE1x8Z7fe8tz7xFRBtdInXFB4V35jt4NuqZocjlayFtjNqhbdAH194hiCNkr6zLLZgYhwYx0pWMAYIIXxm3NBSWhmMxRr3n6Va_QZqsYpDBI0BUAP4vOMoR0Le43Xsx8CmdZGrBuqyJWROIlngMXu1pG_XXRPC-j1f_EtdLwxk4JB8qodg2nvh0FjwzMmTxKkXP2wt-_MAM')"></div>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-prestige-gold text-black text-[10px] font-bold px-2 py-1 rounded shadow-lg">VERIFIED ELITE</div>
+</div>
+<h5 class="font-title-lg text-white">Elena Vance</h5>
+<p class="text-emerald-glow font-label-sm mb-4">Edge AI Lead, Former Waymo</p>
+<div class="flex flex-wrap justify-center gap-2 mb-6">
+<span class="bg-emerald-glow/10 text-emerald-glow px-3 py-1 rounded-full text-[11px] font-bold">TensorRT</span>
+<span class="bg-emerald-glow/10 text-emerald-glow px-3 py-1 rounded-full text-[11px] font-bold">OpenCV</span>
+<span class="bg-emerald-glow/10 text-emerald-glow px-3 py-1 rounded-full text-[11px] font-bold">YOLOv8</span>
+</div>
+<button class="w-full border border-prestige-gold text-prestige-gold py-3 rounded-lg font-bold hover:bg-prestige-gold hover:text-black transition-all">Request Portfolio</button>
+</div>
+<!-- Description -->
+<div class="lg:col-span-7 glass-card p-10 rounded-2xl order-1 lg:order-2">
+<h4 class="font-title-lg text-white mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-glow">visibility</span>
+                        Real-time Tracking & Edge AI
+                    </h4>
+<p class="text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        Masters of the visual domain, these experts deploy models that see and understand the physical world in real-time. We curate talent with deep expertise in robotic perception, medical imaging, and optimizing heavy neural networks for low-power edge devices like NVIDIA Jetson and mobile chipsets.
+                    </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">3D Scene Reconstruction</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">Object Re-Identification</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">LiDAR & Sensor Fusion</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">FPGA Optimization</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Archetype 3: MLOps Architects -->
+<div class="mb-stack-lg">
+<div class="flex items-center gap-4 mb-8">
+<div class="h-px flex-1 bg-gradient-to-r from-emerald-glow/50 to-transparent"></div>
+<h3 class="font-headline-md text-emerald-glow uppercase tracking-widest text-sm font-bold">MLOps Architects</h3>
+<div class="h-px w-24 bg-emerald-glow/50"></div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Description -->
+<div class="lg:col-span-7 glass-card p-10 rounded-2xl">
+<h4 class="font-title-lg text-white mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-glow">settings_input_component</span>
+                        Scalable Inference & Monitoring
+                    </h4>
+<p class="text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        MLOps is where theory meets reality. Our architects build the robust pipelines that allow AI models to perform at scale. From automated CI/CD for model weights to real-time drift detection and ultra-low latency inference serving, they ensure your AI is production-ready 24/7.
+                    </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">Kubernetes & Kubeflow</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">Feature Store Deployment</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">Model Drift Monitoring</span>
+</div>
+<div class="flex items-center gap-3 bg-white/5 p-3 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold text-sm">check_circle</span>
+<span class="text-label-sm">Triton Inference Server</span>
+</div>
+</div>
+</div>
+<!-- Profile Card -->
+<div class="lg:col-span-5 glass-card elite-border p-8 rounded-2xl flex flex-col items-center text-center">
+<div class="relative mb-6">
+<div class="w-32 h-32 rounded-full border-2 border-prestige-gold p-1 shadow-[0_0_30px_rgba(212,175,55,0.2)]">
+<div class="w-full h-full rounded-full bg-cover bg-center" data-alt="A portrait of a highly organized and technical MLOps Architect in a modern, dark-themed server room. The lighting is dominated by deep blacks and vibrant emerald green indicators from server racks. The person has a serious, capable expression, wearing premium professional attire that fits the luxury concierge service brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB1OaKXbj9u03D2jmuPXEeam4CdmPHYZPaRihW9SC_PR7pBqNpdGc3Pc2DAlOszrJoWw7TUOnCzNjb72JfQbsDUrbiN7Ao1hrs3TTc0PStcTOCZ4X0hL5DY82arcvxS_19-IMvgWPN4qVSxYJM2_avG-HbFK-6jPJyqmB_4sGQBeCSHQw7I9UrTitzWA_li5f4MwiUYpKMY3y4rFfkhNb4f8be0IuZi523LB1uZMatVZF4L0k2SCtE')"></div>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-prestige-gold text-black text-[10px] font-bold px-2 py-1 rounded shadow-lg">VERIFIED ELITE</div>
+</div>
+<h5 class="font-title-lg text-white">Soren Bakker</h5>
+<p class="text-emerald-glow font-label-sm mb-4">ML Infrastructure Lead, Ex-Meta</p>
+<div class="flex flex-wrap justify-center gap-2 mb-6">
+<span class="bg-emerald-glow/10 text-emerald-glow px-3 py-1 rounded-full text-[11px] font-bold">AWS SageMaker</span>
+<span class="bg-emerald-glow/10 text-emerald-glow px-3 py-1 rounded-full text-[11px] font-bold">Terraform</span>
+<span class="bg-emerald-glow/10 text-emerald-glow px-3 py-1 rounded-full text-[11px] font-bold">Docker</span>
+</div>
+<button class="w-full border border-prestige-gold text-prestige-gold py-3 rounded-lg font-bold hover:bg-prestige-gold hover:text-black transition-all">Request Portfolio</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="md:ml-64 bg-surface-container-lowest border-t border-glass py-stack-md">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center px-margin-x">
+<div class="flex flex-col mb-4 md:mb-0">
+<span class="font-title-lg text-title-lg text-emerald-glow">Hire Remotely Elite</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-60">© 2024 Hire Remotely Elite. All rights reserved.</p>
+</div>
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors opacity-80 hover:opacity-100" href="#">Elite Standards</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors opacity-80 hover:opacity-100" href="#">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction: Hover glow effect for elite cards
+        const cards = document.querySelectorAll('.elite-border');
+        cards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>

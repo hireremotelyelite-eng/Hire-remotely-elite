@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Boston AI Corridor | Hire Remotely Elite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-glow {
+            box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.1);
+        }
+        .emerald-text-shadow {
+            text-shadow: 0 0 12px rgba(80, 200, 120, 0.4);
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0e0e0e;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f1f1f;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2a2a2a;
+        }
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 0.8; }
+            50% { opacity: 1; }
+        }
+        .animate-pulse-soft {
+            animation: pulse-soft 3s infinite ease-in-out;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#e2e2e2",
+                      "primary-fixed": "#83fba5",
+                      "inverse-on-surface": "#303030",
+                      "background": "#131313",
+                      "on-tertiary": "#5d1811",
+                      "emerald-glow": "#50C878",
+                      "surface-container-lowest": "#0e0e0e",
+                      "surface-glass": "rgba(255, 255, 255, 0.05)",
+                      "on-primary-fixed": "#00210c",
+                      "tertiary": "#ffbeb5",
+                      "secondary-container": "#af8d11",
+                      "on-secondary": "#3c2f00",
+                      "on-primary-container": "#005025",
+                      "surface": "#131313",
+                      "inverse-surface": "#e2e2e2",
+                      "inverse-primary": "#006d36",
+                      "tertiary-container": "#ff9587",
+                      "surface-container-high": "#2a2a2a",
+                      "on-error": "#690005",
+                      "on-secondary-fixed": "#241a00",
+                      "surface-dim": "#131313",
+                      "primary": "#6ee591",
+                      "surface-tint": "#66dd8b",
+                      "primary-container": "#50c878",
+                      "secondary": "#e9c349",
+                      "on-background": "#e2e2e2",
+                      "surface-container-highest": "#353535",
+                      "surface-bright": "#393939",
+                      "error-container": "#93000a",
+                      "on-primary": "#003919",
+                      "surface-variant": "#353535",
+                      "on-secondary-fixed-variant": "#574500",
+                      "secondary-fixed": "#ffe088",
+                      "surface-container-low": "#1b1b1b",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-tertiary-container": "#782b23",
+                      "prestige-gold": "#D4AF37",
+                      "on-primary-fixed-variant": "#005227",
+                      "on-surface-variant": "#bdcabc",
+                      "outline-variant": "#3e4a3f",
+                      "tertiary-fixed": "#ffdad5",
+                      "on-secondary-container": "#342800",
+                      "surface-container": "#1f1f1f",
+                      "error": "#ffb4ab",
+                      "on-tertiary-fixed": "#3f0302",
+                      "on-tertiary-fixed-variant": "#7b2e25",
+                      "outline": "#879487",
+                      "on-error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#ffb4a9",
+                      "text-muted": "#617798",
+                      "border-glass": "rgba(255, 255, 255, 0.12)",
+                      "primary-fixed-dim": "#66dd8b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-x": "64px",
+                      "container-max": "1280px",
+                      "base": "8px",
+                      "gutter": "32px",
+                      "stack-md": "24px",
+                      "stack-lg": "48px"
+              },
+              "fontFamily": {
+                      "display-lg": ["Playfair Display"],
+                      "headline-md": ["Playfair Display"],
+                      "title-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "headline-lg": ["Playfair Display"],
+                      "body-md": ["Inter"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Sidebar Navigation -->
+<aside class="fixed left-0 top-0 h-full w-64 backdrop-blur-xl bg-surface-glass border-r border-glass shadow-2xl flex flex-col py-base z-50">
+<div class="px-6 py-8">
+<h1 class="font-headline-md text-headline-md font-bold text-prestige-gold leading-tight">Hire Remotely Elite</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-70">Executive Portal</p>
+</div>
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<div class="px-4 py-4 mb-4">
+<button class="w-full py-3 bg-emerald-glow text-background font-bold rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.3)] transition-all active:scale-95">
+                Post a Role
+            </button>
+</div>
+<div class="mt-auto border-t border-glass pt-4 px-2">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:text-emerald-glow transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-label-sm text-label-sm">Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:text-emerald-glow transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-sm text-label-sm">Sign Out</span>
+</a>
+</div>
+</aside>
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] h-16 backdrop-blur-lg bg-surface-glass border-b border-glass shadow-sm flex justify-between items-center px-gutter z-40">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-96">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm">search</span>
+<input class="w-full bg-surface-container-lowest border border-glass rounded-full py-1.5 pl-10 pr-4 text-label-sm focus:outline-none focus:border-emerald-glow transition-all" placeholder="Search elite talent..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-emerald-glow font-bold text-label-sm border border-emerald-glow/30 px-4 py-1.5 rounded-full hover:bg-emerald-glow/10 transition-all">
+                Upgrade to Elite
+            </button>
+<div class="flex gap-4">
+<button class="text-on-surface-variant hover:text-emerald-glow active:scale-95 transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-emerald-glow active:scale-95 transition-all">
+<span class="material-symbols-outlined">chat_bubble</span>
+</button>
+</div>
+<div class="flex items-center gap-3 pl-4 border-l border-glass">
+<img class="w-8 h-8 rounded-full border border-emerald-glow/50 object-cover" data-alt="A professional studio portrait of a high-level corporate executive in a dark tailored suit, with soft dramatic lighting against a deep charcoal background, conveying prestige, confidence, and authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvuAMJN7hDVUx5PtMoTLTQqDS8CRZPCi7GLfuJ0VQWmD9qI-K6pcaSZNlCtr1u2pyMhliu8_EsHl1BQe6tc0wHwfbcPH79u1Mk6I2OvgKMS5LsG6WtwZEMGTBtpMUhtov0Gp047APg4NP1E2nTCL5UmmD2588rj7ZMTUD6YHcthbXWQYyk_ur1gZBWIvCpqMX0qHTrWMq2-ajwqYj5nHOnOLkpSNi9T6YafcmhuxmOuO9uAjS2Dyg"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-64 pt-16 min-h-screen">
+<!-- Hero Section with Background Shader -->
+<section class="relative h-[500px] flex items-center px-margin-x overflow-hidden">
+
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent z-10"></div>
+<div class="relative z-20 max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-emerald-glow/10 border border-emerald-glow/30 rounded-full mb-6">
+<span class="flex h-2 w-2 rounded-full bg-emerald-glow animate-pulse"></span>
+<span class="text-emerald-glow font-label-sm text-[10px] tracking-widest uppercase">Global Innovation Hub</span>
+</div>
+<h2 class="font-display-lg text-display-lg text-on-surface leading-none mb-6">
+                    Boston: The Vanguard of <span class="text-emerald-glow emerald-text-shadow">Artificial Intelligence</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    A critical concentration of the world's most advanced intellectual capital. From the labs of MIT and Harvard to the Kendall Square corridor, this is the epicenter of the next neural revolution.
+                </p>
+<div class="mt-10 flex gap-12">
+<div>
+<div class="text-prestige-gold font-headline-md text-headline-md">99th</div>
+<p class="font-label-sm text-label-sm opacity-60">Talent Percentile</p>
+</div>
+<div>
+<div class="text-prestige-gold font-headline-md text-headline-md">1.2k+</div>
+<p class="font-label-sm text-label-sm opacity-60">Active PhD Researchers</p>
+</div>
+<div>
+<div class="text-prestige-gold font-headline-md text-headline-md">Top 3</div>
+<p class="font-label-sm text-label-sm opacity-60">Global Patent Hub</p>
+</div>
+</div>
+</div>
+<!-- Boston Map/Data Viz Placeholder -->
+<div class="absolute right-margin-x top-1/2 -translate-y-1/2 w-[450px] h-[350px] glass-glow bg-surface-glass border border-glass rounded-2xl hidden lg:block overflow-hidden">
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-full h-full opacity-40 grayscale contrast-125" data-location="Boston" style="">
+<img class="w-full h-full object-cover" data-alt="A sophisticated data visualization map of the Boston and Cambridge area, rendered in deep obsidian and emerald glowing lines. The map highlights neural pathways of technology corridors, research institutions like MIT and Harvard, and dense clusters of AI startups with pulsing light nodes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqbP5zc7R-LEkZ-dPpQhEmrecWO9365I7YUnDDBc0EtJEfE6CfWfOStvPOqtRFXwTGEE1OCT17vTriM1kPYau6aBt8t_dXjJ4jttGZvpz7FP1bhqHjIb2ETLdfIez1X-gDCMCLBlX2ZIg2ioHpAlSS84priNZSBWxDYWSAYiKU5Szg9SzbCI9wJf4VmtrGFfyL9iuo24X-xLNBPxzxxY3UkeziVfyES25fQ8qD2ppNZNqZUvB-Qfc"/>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 right-4 p-4 bg-background/60 backdrop-blur-md rounded-xl border border-glass">
+<h4 class="font-title-lg text-title-lg text-on-surface mb-1">AI Concentration Index</h4>
+<div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-emerald-glow h-full w-[94%]" style="box-shadow: 0 0 10px rgba(80,200,120,0.5)"></div>
+</div>
+<div class="flex justify-between mt-2 font-label-sm text-label-sm opacity-70">
+<span>Cambridge</span>
+<span>Boston Proper</span>
+</div>
+</div>
+</div></section>
+<!-- Bento Grid: Core Specializations -->
+<section class="px-margin-x py-stack-lg bg-surface-container-lowest">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface">Regional Dominance</h3>
+<p class="text-on-surface-variant font-body-md mt-2">Specialized hubs defining the future of autonomy and synthesis.</p>
+</div>
+<button class="text-prestige-gold flex items-center gap-2 font-label-sm hover:underline">
+                    Download Corridor Analysis <span class="material-symbols-outlined">download</span>
+</button>
+</div>
+<div class="grid grid-cols-12 gap-6">
+<!-- LLM Research -->
+<div class="col-span-12 md:col-span-7 h-80 relative rounded-3xl overflow-hidden glass-glow bg-surface-glass border border-glass group">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<div class="absolute inset-0 z-0 opacity-20 group-hover:opacity-40 transition-opacity">
+
+</div>
+<div class="absolute bottom-0 left-0 p-8 z-20">
+<h4 class="font-headline-md text-headline-md text-on-surface mb-2">LLM &amp; Generative Synthesis</h4>
+<p class="text-on-surface-variant max-w-md">Global leaders in transformer architecture and large-scale model reasoning from MIT CSAIL.</p>
+<div class="flex gap-2 mt-4">
+<span class="px-3 py-1 bg-emerald-glow/10 border border-emerald-glow/30 rounded-full text-[10px] text-emerald-glow">NLP ARCHITECTURE</span>
+<span class="px-3 py-1 bg-emerald-glow/10 border border-emerald-glow/30 rounded-full text-[10px] text-emerald-glow">REASONING AGENTS</span>
+</div>
+</div>
+</div>
+<!-- Biotech AI -->
+<div class="col-span-12 md:col-span-5 h-80 relative rounded-3xl overflow-hidden bg-surface-container border border-glass group">
+<div class="p-8 h-full flex flex-col">
+<span class="material-symbols-outlined text-prestige-gold text-4xl mb-4">biotech</span>
+<h4 class="font-title-lg text-title-lg text-on-surface mb-2">Biotech &amp; Genomic AI</h4>
+<p class="text-on-surface-variant">The intersection of Broad Institute research and predictive medicine. Revolutionizing protein folding and drug discovery.</p>
+<div class="mt-auto pt-6 flex items-center justify-between border-t border-glass">
+<span class="text-2xl font-bold text-prestige-gold">42%</span>
+<span class="text-label-sm opacity-60">Global Investment Share</span>
+</div>
+</div>
+</div>
+<!-- Autonomous Systems -->
+<div class="col-span-12 md:col-span-4 h-80 rounded-3xl bg-surface-container border border-glass p-8 flex flex-col">
+<span class="material-symbols-outlined text-emerald-glow text-4xl mb-4">precision_manufacturing</span>
+<h4 class="font-title-lg text-title-lg text-on-surface mb-2">Autonomous Systems</h4>
+<p class="text-on-surface-variant font-body-md">Precision robotics and autonomous navigation for hazardous environments and deep-sea exploration.</p>
+</div>
+<!-- Patent Density Visual -->
+<div class="col-span-12 md:col-span-8 h-80 relative rounded-3xl overflow-hidden glass-glow bg-surface-glass border border-prestige-gold/30">
+<div class="absolute inset-0 bg-[#111125] opacity-50"></div>
+<div class="relative z-10 p-8 grid grid-cols-2 h-full gap-8">
+<div>
+<h4 class="font-title-lg text-title-lg text-prestige-gold mb-4">Patent Density Report</h4>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between text-label-sm mb-1">
+<span>Boston Corridor</span>
+<span>89.4 per 1k</span>
+</div>
+<div class="w-full bg-background h-1.5 rounded-full"><div class="bg-prestige-gold h-full w-[89%]"></div></div>
+</div>
+<div>
+<div class="flex justify-between text-label-sm mb-1">
+<span>Silicon Valley</span>
+<span>82.1 per 1k</span>
+</div>
+<div class="w-full bg-background h-1.5 rounded-full"><div class="bg-surface-variant h-full w-[82%]"></div></div>
+</div>
+<div>
+<div class="flex justify-between text-label-sm mb-1">
+<span>Shenzhen</span>
+<span>74.8 per 1k</span>
+</div>
+<div class="w-full bg-background h-1.5 rounded-full"><div class="bg-surface-variant h-full w-[74%]"></div></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-center">
+<div class="text-center">
+<div class="text-5xl font-bold text-on-surface">#1</div>
+<p class="text-label-sm opacity-60 mt-2">Technical Proficiency<br/>Index 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Talent Spotlight: Dr. Elias Thorne -->
+<section class="px-margin-x py-stack-lg relative">
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+
+</div>
+<div class="relative z-10">
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-12">Talent Spotlight</h3>
+<div class="glass-glow bg-surface-glass border border-prestige-gold rounded-[40px] p-10 flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/3 aspect-square relative">
+<div class="absolute -inset-2 bg-prestige-gold/20 blur-2xl rounded-full"></div>
+<img class="relative z-10 w-full h-full object-cover rounded-3xl border-2 border-prestige-gold" data-alt="A portrait of a male AI researcher in his early 40s with a sharp, intellectual gaze and professional attire. He is standing in a high-tech glass laboratory with digital blueprints floating on transparent screens in the background. The lighting is cold, surgical emerald mixed with warm gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0d5beODcJBNgjH4tcjcVXsExPRRMGna8iAqKdYcTaGPlNX7z4BenIez3h8tJgyIuNgu8Os4eNUJMcX4egbCHt9vmcmrbbLPpXi4GNAo1Jn399jCLTpfbR5TYCsbcLgJwjWrOoBhiH2LM1k_n7kXLBolXoTmFh77Pr_CkrJpsGqgSUSvuPgxKKPZWxuKo0X-1WcTP3Lo9YHDITn48qEpv8ljInBciF97ufVg2-_KlDYagBb1anSKw"/>
+<div class="absolute bottom-4 right-4 z-20 px-4 py-2 bg-prestige-gold text-background font-bold rounded-lg text-label-sm shadow-xl">
+                            VERIFIED ELITE
+                        </div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-display-lg text-4xl text-on-surface">Dr. Elias Thorne</h4>
+<p class="text-prestige-gold font-body-md font-semibold tracking-wide mt-1">Senior AI Researcher &amp; Lead Architect</p>
+</div>
+<div class="text-right">
+<div class="text-emerald-glow text-3xl font-bold">99.9%</div>
+<p class="text-label-sm opacity-60">Architectural Core Score</p>
+</div>
+</div>
+<div class="mt-8 grid grid-cols-2 gap-6 border-y border-glass py-8">
+<div>
+<p class="text-label-sm opacity-50 uppercase tracking-widest mb-2">Education</p>
+<p class="text-on-surface font-title-lg">PhD, MIT CSAIL</p>
+</div>
+<div>
+<p class="text-label-sm opacity-50 uppercase tracking-widest mb-2">Focus</p>
+<p class="text-on-surface font-title-lg">Neural Reasoning</p>
+</div>
+</div>
+<p class="mt-8 text-on-surface-variant font-body-lg italic leading-relaxed">
+                            "The Boston corridor isn't just about compute power; it's about the proximity of divergent intelligences. When you have a molecular biologist and a transformer architect sharing a coffee in Kendall Square, the resulting synthesis is where the real breakthroughs happen."
+                        </p>
+<div class="mt-10 flex gap-4">
+<button class="px-8 py-3 bg-emerald-glow text-background font-bold rounded-full hover:shadow-[0_0_20px_rgba(80,200,120,0.4)] transition-all">
+                                Request Interview
+                            </button>
+<button class="px-8 py-3 border border-prestige-gold text-prestige-gold font-bold rounded-full hover:bg-prestige-gold/10 transition-all">
+                                View Portfolio
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="px-margin-x py-stack-lg border-t border-glass">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="text-center">
+<div class="text-emerald-glow font-display-lg text-5xl mb-2">142</div>
+<p class="text-on-surface font-title-lg">AI Unicorns</p>
+<p class="text-label-sm opacity-60 mt-1">HQ'd in Greater Boston</p>
+</div>
+<div class="text-center">
+<div class="text-emerald-glow font-display-lg text-5xl mb-2">$8.4B</div>
+<p class="text-on-surface font-title-lg">VC Inflow</p>
+<p class="text-label-sm opacity-60 mt-1">Specific to AI/DeepTech (2023)</p>
+</div>
+<div class="text-center">
+<div class="text-emerald-glow font-display-lg text-5xl mb-2">11</div>
+<p class="text-on-surface font-title-lg">Research Labs</p>
+<p class="text-label-sm opacity-60 mt-1">Tier-1 Institutional Entities</p>
+</div>
+<div class="text-center">
+<div class="text-emerald-glow font-display-lg text-5xl mb-2">99%</div>
+<p class="text-on-surface font-title-lg">PhD Density</p>
+<p class="text-label-sm opacity-60 mt-1">In Core Leadership Roles</p>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-glass py-stack-md mt-12">
+<div class="max-w-container-max mx-auto px-margin-x flex flex-col md:flex-row justify-between items-center gap-8">
+<div>
+<span class="font-title-lg text-title-lg text-emerald-glow font-bold">Hire Remotely Elite</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-2 opacity-60">© 2024 Hire Remotely Elite. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Elite Standards</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</main>
+<script>
+        // Simple micro-interaction for cards
+        document.querySelectorAll('.glass-glow').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+
+        // Entrance animations logic
+        window.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-8');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section > div').forEach(el => {
+                el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+                observer.observe(el);
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Executive Workspace | Hire Remotely Elite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-panel::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0) 100%);
+        }
+        .emerald-glow-text {
+            text-shadow: 0 0 15px rgba(80, 200, 120, 0.4);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0, 0, 0, 0.2);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(80, 200, 120, 0.3);
+            border-radius: 10px;
+        }
+        @keyframes subtle-pulse {
+            0%, 100% { opacity: 0.8; }
+            50% { opacity: 1; transform: scale(1.05); }
+        }
+        .status-dot-active {
+            animation: subtle-pulse 2s infinite ease-in-out;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#e2e2e2",
+                    "surface": "#131313",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-primary": "#003919",
+                    "on-tertiary-container": "#782b23",
+                    "outline": "#879487",
+                    "background": "#131313",
+                    "surface-container-low": "#1b1b1b",
+                    "on-primary-container": "#005025",
+                    "emerald-glow": "#50C878",
+                    "inverse-primary": "#006d36",
+                    "border-glass": "rgba(255, 255, 255, 0.12)",
+                    "surface-tint": "#66dd8b",
+                    "primary-fixed": "#83fba5",
+                    "outline-variant": "#3e4a3f",
+                    "error": "#ffb4ab",
+                    "secondary-fixed-dim": "#e9c349",
+                    "tertiary-fixed-dim": "#ffb4a9",
+                    "on-tertiary-fixed": "#3f0302",
+                    "tertiary": "#ffbeb5",
+                    "primary-container": "#50c878",
+                    "on-secondary": "#3c2f00",
+                    "on-secondary-container": "#342800",
+                    "on-secondary-fixed-variant": "#574500",
+                    "on-primary-fixed-variant": "#005227",
+                    "error-container": "#93000a",
+                    "on-tertiary": "#5d1811",
+                    "surface-container-highest": "#353535",
+                    "on-tertiary-fixed-variant": "#7b2e25",
+                    "on-primary-fixed": "#00210c",
+                    "on-secondary-fixed": "#241a00",
+                    "inverse-on-surface": "#303030",
+                    "on-background": "#e2e2e2",
+                    "text-muted": "#617798",
+                    "surface-glass": "rgba(255, 255, 255, 0.05)",
+                    "surface-variant": "#353535",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary-container": "#af8d11",
+                    "surface-container": "#1f1f1f",
+                    "tertiary-container": "#ff9587",
+                    "secondary": "#e9c349",
+                    "on-surface-variant": "#bdcabc",
+                    "on-error": "#690005",
+                    "surface-bright": "#393939",
+                    "primary-fixed-dim": "#66dd8b",
+                    "on-error-container": "#ffdad6",
+                    "tertiary-fixed": "#ffdad5",
+                    "primary": "#6ee591",
+                    "secondary-fixed": "#ffe088",
+                    "prestige-gold": "#D4AF37",
+                    "surface-dim": "#131313",
+                    "on-surface": "#e2e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1280px",
+                    "stack-md": "24px",
+                    "gutter": "32px",
+                    "stack-lg": "48px",
+                    "margin-x": "64px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "title-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-hidden">
+<div class="flex h-screen overflow-hidden relative z-10">
+<!-- Sidebar Navigation (Preserved from COMPONENTS_20) -->
+<aside class="w-64 glass-panel border-r border-glass flex flex-col h-full backdrop-blur-xl shrink-0">
+<div class="p-8">
+<h1 class="font-headline-md text-headline-md font-bold text-prestige-gold tracking-tight">Hire Remotely Elite</h1>
+<p class="font-label-sm text-label-sm text-emerald-glow mt-1 uppercase tracking-widest">Executive Portal</p>
+</div>
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<div class="px-4 py-6 border-t border-glass space-y-4">
+<button class="w-full bg-emerald-glow text-surface py-2 rounded font-bold font-body-md hover:brightness-110 transition-all">Post a Role</button>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 text-on-surface-variant hover:text-emerald-glow transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="help">help</span>
+<span class="font-label-sm">Support</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 text-on-surface-variant hover:text-emerald-glow transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="logout">logout</span>
+<span class="font-label-sm">Sign Out</span>
+</a>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-surface-bright/5">
+<img alt="Executive avatar" class="w-10 h-10 rounded-full object-cover border border-emerald-glow/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBig9WjsRA-UyvRgc0eTW_SXI0ohh1U8_X37-nGxvRLKmm5dhNGtr9uVYnJGOAjtDUATR5Un86FEL60BiZxU3R5G-mSm8cUiHSkZ3OIfZWUYKpQQ07__sfsllCsJAzM4cLSpO5RTPtCjq4670bhL4egKKLzJEC1wWnbCNfcvUV5a31aaW_6yH4B_Z659RCclWXTX7PTdPt1QKblhcRfrXWaeOut2zOlGMJfZLLGSr1LhzydpU_fD1s"/>
+<div class="overflow-hidden">
+<p class="text-on-surface font-semibold text-sm truncate">Julian Sterling</p>
+<p class="text-text-muted text-xs truncate">CPO</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Workspace -->
+<main class="flex-1 flex flex-col overflow-y-auto custom-scrollbar">
+<!-- Top Bar (Preserved from COMPONENTS_20) -->
+<header class="h-16 flex justify-between items-center px-gutter border-b border-glass backdrop-blur-lg sticky top-0 z-20 bg-surface/80">
+<div class="flex-1 max-w-md">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant" data-icon="search">search</span>
+<input class="w-full bg-surface-bright/10 border-none rounded-full pl-10 pr-4 py-2 text-label-sm focus:ring-1 focus:ring-emerald-glow/50 placeholder:text-on-surface-variant/50" placeholder="Search elite network..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex gap-4 items-center">
+<button class="text-on-surface-variant hover:text-emerald-glow transition-all relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-emerald-glow rounded-full"></span>
+</button>
+<button class="text-on-surface-variant hover:text-emerald-glow transition-all">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+</button>
+</div>
+<button class="bg-emerald-glow text-surface px-6 py-2 rounded-full font-bold text-label-sm hover:shadow-[0_0_20px_rgba(80,200,120,0.4)] transition-all active:scale-95">
+                    Upgrade to Elite
+                </button>
+</div>
+</header>
+<div class="p-6 space-y-6">
+<header class="flex justify-between items-center mb-2">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Executive Workspace</h2>
+<p class="text-on-surface-variant">Strategic Talent Insights &amp; ROI Dashboard</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-2 glass-panel px-4 py-2 rounded-lg border-emerald-glow/20">
+<span class="material-symbols-outlined text-emerald-glow" data-icon="savings">savings</span>
+<div>
+<p class="text-[10px] text-on-surface-variant uppercase font-bold leading-none">Total Remote Savings</p>
+<p class="text-title-lg font-bold text-emerald-glow">$242.5k <span class="text-xs font-normal text-on-surface-variant">/ yr</span></p>
+</div>
+</div>
+</div>
+</header>
+<!-- Refined Analytics: Talent ROI & Efficiency -->
+<div class="grid grid-cols-12 gap-6 h-[400px]">
+<!-- Hiring Velocity: 6 Month Detailed Graph -->
+<div class="col-span-8 glass-panel p-6 rounded-2xl flex flex-col">
+<div class="flex justify-between items-start mb-6">
+<div>
+<h3 class="font-title-lg text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-glow" data-icon="bolt">bolt</span>
+                                Hiring Velocity (Last 6 Months)
+                            </h3>
+<p class="text-label-sm text-text-muted">Mean Time-to-Hire: 14.2 Days (Industry Avg: 45 Days)</p>
+</div>
+<div class="flex gap-2">
+<span class="bg-emerald-glow/10 text-emerald-glow text-[10px] px-2 py-1 rounded border border-emerald-glow/20">+18% vs Prev Half</span>
+</div>
+</div>
+<div class="flex-1 relative flex items-end justify-between px-2 pb-8">
+<!-- Simulated Line Graph Path with CSS -->
+<svg class="absolute inset-0 w-full h-full p-6 pb-12" preserveaspectratio="none" viewbox="0 0 100 100">
+<path d="M 0 80 Q 15 75 20 60 T 40 50 T 60 70 T 80 30 T 100 10" fill="none" stroke="#50C878" stroke-dasharray="2 2" stroke-width="0.5"></path>
+<path d="M 0 85 Q 15 80 20 65 T 40 55 T 60 75 T 80 35 T 100 15" fill="none" stroke="#50C878" stroke-width="2"></path>
+<defs>
+<lineargradient id="gradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#50C878" stop-opacity="0.3"></stop>
+<stop offset="100%" stop-color="#50C878" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path d="M 0 85 Q 15 80 20 65 T 40 55 T 60 75 T 80 35 T 100 15 V 100 H 0 Z" fill="url(#gradient)"></path>
+<!-- Data Points -->
+<circle cx="0" cy="85" fill="#50C878" r="1.5"></circle>
+<circle cx="20" cy="65" fill="#50C878" r="1.5"></circle>
+<circle cx="40" cy="55" fill="#50C878" r="1.5"></circle>
+<circle cx="60" cy="75" fill="#50C878" r="1.5"></circle>
+<circle cx="80" cy="35" fill="#50C878" r="1.5"></circle>
+<circle cx="100" cy="15" fill="#50C878" r="1.5"></circle>
+</svg>
+<!-- Labels -->
+<div class="absolute bottom-2 left-0 right-0 flex justify-between px-6 text-[10px] text-text-muted">
+<span>JAN</span><span>FEB</span><span>MAR</span><span>APR</span><span>MAY</span><span>JUN</span>
+</div>
+</div>
+</div>
+<!-- Skill Distribution & ROI Stats -->
+<div class="col-span-4 flex flex-col gap-6">
+<div class="glass-panel p-5 rounded-2xl flex-1 flex flex-col">
+<h3 class="font-label-sm uppercase tracking-widest text-text-muted mb-4">Skill Distribution</h3>
+<div class="flex-1 flex flex-col justify-center gap-4">
+<!-- Skill Breakdown Rings/Bars -->
+<div class="space-y-1">
+<div class="flex justify-between text-[11px]">
+<span>AI / Machine Learning</span>
+<span class="text-emerald-glow">42%</span>
+</div>
+<div class="w-full bg-white/5 h-1.5 rounded-full overflow-hidden">
+<div class="bg-emerald-glow h-full rounded-full" style="width: 42%"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-[11px]">
+<span>Engineering (Full Stack)</span>
+<span class="text-emerald-glow">35%</span>
+</div>
+<div class="w-full bg-white/5 h-1.5 rounded-full overflow-hidden">
+<div class="bg-emerald-glow h-full rounded-full" style="width: 35%"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-[11px]">
+<span>Product &amp; Design</span>
+<span class="text-emerald-glow">23%</span>
+</div>
+<div class="w-full bg-white/5 h-1.5 rounded-full overflow-hidden">
+<div class="bg-emerald-glow h-full rounded-full" style="width: 23%"></div>
+</div>
+</div>
+</div>
+<div class="pt-4 mt-2 border-t border-glass">
+<p class="text-[10px] text-center text-on-surface-variant italic">"Targeting high-growth engineering roles for Q3"</p>
+</div>
+</div>
+<div class="glass-panel p-5 rounded-2xl bg-emerald-glow/5 border-emerald-glow/20">
+<h3 class="font-label-sm uppercase tracking-widest text-prestige-gold mb-3">Cost Savings Metric</h3>
+<div class="flex items-center justify-between">
+<div>
+<p class="text-xs text-on-surface-variant">Elite Remote vs. Local HQ</p>
+<p class="text-2xl font-bold text-emerald-glow tracking-tight">-38.4% <span class="text-xs font-normal opacity-70">Efficiency</span></p>
+</div>
+<span class="material-symbols-outlined text-prestige-gold text-3xl" data-icon="account_balance">account_balance</span>
+</div>
+<p class="text-[10px] mt-2 text-text-muted leading-tight">Projected annual savings of $1.2M based on current 12-person squad scaling.</p>
+</div>
+</div>
+</div>
+<!-- Active Talent Section -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Active Talent Overview -->
+<div class="col-span-8 space-y-4">
+<div class="flex justify-between items-center">
+<h3 class="font-headline-md text-title-lg">Active Talent Overview</h3>
+<div class="flex gap-2">
+<span class="bg-emerald-glow/10 text-emerald-glow text-label-sm px-3 py-1 rounded-full border border-emerald-glow/20">8 Active</span>
+<span class="bg-prestige-gold/10 text-prestige-gold text-label-sm px-3 py-1 rounded-full border border-prestige-gold/20">3 In-Pipeline</span>
+</div>
+</div>
+<!-- Talent Card List -->
+<div class="space-y-3">
+<div class="glass-panel p-4 rounded-xl flex items-center gap-6 group hover:border-emerald-glow/40 transition-colors">
+<div class="w-14 h-14 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Senior software engineer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR7Q4seowxhuHk1D2s40eo1w-5OD33Zyw6QGPf5XSYhvq4lvmztKpa7WKjQm2Gd6r0pbtw8rTHMmZuwArokJFcGc0hn8tgvmO2OwkzITvFQZQWFXWsSRAAnGTkcMNj0HQChUNA0sDsnqBLLLYWxAeZH6FmaPmVH6i8K4HT_Ok_Z6_9cZ9wJsCllgcslwnAxqhM_G9RdXux4zV3-XQBZ2DgwpWq8Vwoo6mRhSxbg98nrhNgnxYF2vE"/>
+</div>
+<div class="flex-1">
+<h4 class="font-title-lg text-body-lg">Marcus Chen</h4>
+<p class="text-label-sm text-text-muted">Lead Cloud Architect</p>
+</div>
+<div class="flex flex-col items-end gap-1">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-glow status-dot-active"></span>
+<span class="font-label-sm text-emerald-glow uppercase font-bold">Active Engagement</span>
+</div>
+<p class="text-label-sm text-on-surface-variant">Project Nebula • Efficiency: 98%</p>
+</div>
+<div class="flex gap-2 pl-4 border-l border-glass">
+<button class="w-10 h-10 flex items-center justify-center rounded-full glass-panel hover:bg-emerald-glow hover:text-surface transition-all">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full glass-panel hover:bg-prestige-gold hover:text-surface transition-all">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<div class="glass-panel p-4 rounded-xl flex items-center gap-6 group hover:border-prestige-gold/40 transition-colors">
+<div class="w-14 h-14 rounded-lg overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Data scientist" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2LsdZ20TT6NwnTmsMg7ksDV-zq6EnpTLtM4eRgehDHEDKfjKMsaoOjO0_i_YPfqxCTNcCzlWaKCBexmevO4c2RbiyVCG5wJclfwquod2n7xbd8rW3h3KkPucev9p01az6Qy8ta7f9bMIZ_wL6ir5ae5b-tPPI-SsD--ROsS8O45grpt_HE6IFNwmA9QlNbqVHtgdFuFqjFPUG8JOgoeVJ8EFSvbftv3gUhnd8CcBIv08Nd6YzYI8"/>
+</div>
+<div class="flex-1">
+<h4 class="font-title-lg text-body-lg">Elena Rodriguez</h4>
+<p class="text-label-sm text-text-muted">Senior AI Ethicist</p>
+</div>
+<div class="flex flex-col items-end gap-1">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-prestige-gold"></span>
+<span class="font-label-sm text-prestige-gold uppercase font-bold">Onboarding Phase</span>
+</div>
+<p class="text-label-sm text-on-surface-variant">Step 3 of 5: Final Vetting</p>
+</div>
+<div class="flex gap-2 pl-4 border-l border-glass">
+<button class="w-10 h-10 flex items-center justify-center rounded-full glass-panel hover:bg-emerald-glow hover:text-surface transition-all">
+<span class="material-symbols-outlined" data-icon="assignment_ind">assignment_ind</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-full glass-panel hover:bg-prestige-gold hover:text-surface transition-all">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Elite AI Recommendations -->
+<div class="col-span-4 space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="font-title-lg text-emerald-glow flex items-center gap-2">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+                            Elite AI Matches
+                        </h3>
+</div>
+<div class="glass-panel p-6 rounded-2xl space-y-6 relative border-emerald-glow/20">
+<div class="absolute top-0 right-0 p-4">
+<span class="text-[10px] font-bold text-emerald-glow bg-emerald-glow/10 px-2 py-0.5 rounded border border-emerald-glow/30">98% MATCH SCORE</span>
+</div>
+<div class="flex flex-col items-center text-center">
+<div class="w-24 h-24 rounded-full border-2 border-emerald-glow p-1 mb-4">
+<img class="w-full h-full object-cover rounded-full" data-alt="Aria Vance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyXZbE5L3_CxDpTTTjnf52J9lHKTh1aigNrIeZJDFWnFpyBzg7clHXGtJcac8fiPMRodNEM6CPZvM6i3XFMg7vHvQCQDMVp785JhVcB_Q4WqgBfUeMBFHF6cc7dyXGu8pUk6EeduV8132xXjlv2H1s8FFHjanktGNhjDoQTNg1b691GGrckMzo01aem1Wq5Q3oy7RO8166ykFJY4JkTheJMUwYOVeN58T3RBAigsFkjeGWvDmzGi8"/>
+</div>
+<h4 class="font-headline-md text-title-lg">Aria Vance</h4>
+<p class="text-label-sm text-prestige-gold">Verified Elite Expert</p>
+</div>
+<div class="space-y-3">
+<p class="text-label-sm text-on-surface-variant leading-relaxed italic">"Expertise in global logistics scaling and hyper-growth architectures. Recommended for your 'Project Nebula' expansion."</p>
+<div class="flex flex-wrap gap-2 justify-center">
+<span class="text-[10px] bg-white/5 border border-glass px-2 py-1 rounded">Kubernetes</span>
+<span class="text-[10px] bg-white/5 border border-glass px-2 py-1 rounded">Rust</span>
+<span class="text-[10px] bg-emerald-glow/10 border border-emerald-glow/20 text-emerald-glow px-2 py-1 rounded">FAANG Alum</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-3 pt-4">
+<button class="border border-glass py-2 rounded-lg font-bold text-label-sm hover:bg-white/5 transition-all">Reject</button>
+<button class="bg-emerald-glow text-surface py-2 rounded-lg font-bold text-label-sm hover:brightness-110 transition-all">Request Interview</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Preserved Footer from COMPONENTS_20 -->
+<footer class="w-full py-stack-md border-t border-glass bg-surface-container-lowest mt-auto">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center px-margin-x gap-4">
+<div class="flex items-center gap-2">
+<span class="font-title-lg text-title-lg text-emerald-glow font-bold">Hire Remotely Elite</span>
+<span class="text-prestige-gold opacity-50">|</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-80">© 2024. All rights reserved.</p>
+</div>
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors opacity-80 hover:opacity-100" href="#">Elite Standards</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors opacity-80 hover:opacity-100" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</main>
+</div>
+<script>
+    document.querySelectorAll('.glass-panel').forEach(card => {
+        card.addEventListener('mousemove', e => {
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            card.style.setProperty('--mouse-x', `${x}px`);
+            card.style.setProperty('--mouse-y', `${y}px`);
+        });
+    });
+    
+    window.addEventListener('DOMContentLoaded', () => {
+        const panels = document.querySelectorAll('.glass-panel');
+        panels.forEach((p, i) => {
+            p.style.opacity = '0';
+            p.style.transform = 'translateY(10px)';
+            setTimeout(() => {
+                p.style.transition = 'all 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
+                p.style.opacity = '1';
+                p.style.transform = 'translateY(0)';
+            }, 100 * i);
+        });
+    });
+</script>
+</body></html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Europe Talent | Hire Remotely Elite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0) 100%);
+        }
+        .emerald-glow-text {
+            text-shadow: 0 0 15px rgba(80, 200, 120, 0.4);
+        }
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 32px;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-variant": "#353535",
+                "on-secondary-fixed": "#241a00",
+                "text-muted": "#617798",
+                "on-surface-variant": "#bdcabc",
+                "prestige-gold": "#D4AF37",
+                "surface-glass": "rgba(255, 255, 255, 0.05)",
+                "background": "#131313",
+                "secondary-container": "#af8d11",
+                "surface": "#131313",
+                "on-secondary-fixed-variant": "#574500",
+                "secondary": "#e9c349",
+                "surface-tint": "#66dd8b",
+                "on-surface": "#e2e2e2",
+                "border-glass": "rgba(255, 255, 255, 0.12)",
+                "tertiary-container": "#ff9587",
+                "on-primary": "#003919",
+                "surface-container-lowest": "#0e0e0e",
+                "surface-container-low": "#1b1b1b",
+                "primary-fixed-dim": "#66dd8b",
+                "on-secondary-container": "#342800",
+                "tertiary-fixed": "#ffdad5",
+                "on-primary-fixed": "#00210c",
+                "on-tertiary-fixed-variant": "#7b2e25",
+                "surface-container": "#1f1f1f",
+                "surface-dim": "#131313",
+                "on-background": "#e2e2e2",
+                "primary-container": "#50c878",
+                "on-tertiary": "#5d1811",
+                "inverse-surface": "#e2e2e2",
+                "error": "#ffb4ab",
+                "primary-fixed": "#83fba5",
+                "on-primary-fixed-variant": "#005227",
+                "on-tertiary-fixed": "#3f0302",
+                "tertiary": "#ffbeb5",
+                "tertiary-fixed-dim": "#ffb4a9",
+                "inverse-on-surface": "#303030",
+                "inverse-primary": "#006d36",
+                "outline": "#879487",
+                "secondary-fixed": "#ffe088",
+                "on-tertiary-container": "#782b23",
+                "on-secondary": "#3c2f00",
+                "error-container": "#93000a",
+                "secondary-fixed-dim": "#e9c349",
+                "on-primary-container": "#005025",
+                "surface-bright": "#393939",
+                "on-error-container": "#ffdad6",
+                "primary": "#6ee591",
+                "on-error": "#690005",
+                "surface-container-high": "#2a2a2a",
+                "outline-variant": "#3e4a3f",
+                "emerald-glow": "#50C878",
+                "surface-container-highest": "#353535"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "stack-md": "24px",
+                "margin-x": "64px",
+                "stack-lg": "48px",
+                "gutter": "32px",
+                "container-max": "1280px",
+                "base": "8px"
+            },
+            "fontFamily": {
+                "title-lg": ["Inter"],
+                "headline-md": ["Playfair Display"],
+                "label-sm": ["Inter"],
+                "display-lg": ["Playfair Display"],
+                "headline-lg": ["Playfair Display"],
+                "body-md": ["Inter"],
+                "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="antialiased selection:bg-emerald-glow selection:text-black">
+<!-- TopNavBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface-glass backdrop-blur-xl border-b border-glass shadow-2xl">
+<div class="flex justify-between items-center w-full px-margin-x h-20 max-w-container-max mx-auto">
+<div class="font-display-lg text-title-lg font-bold text-emerald-glow tracking-tight">
+                Hire Remotely Elite
+            </div>
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden lg:block text-prestige-gold font-bold py-2 px-4 border border-prestige-gold hover:bg-prestige-gold hover:text-black transition-all font-label-sm text-label-sm">Apply as Freelancer</button>
+<button class="bg-emerald-glow text-black font-bold py-2 px-6 hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 font-label-sm text-label-sm">Hire Talent</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden px-margin-x">
+
+<div class="max-w-container-max mx-auto w-full relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div class="space-y-stack-md">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-surface-glass border border-emerald-glow/30 rounded-full">
+<span class="w-2 h-2 rounded-full bg-emerald-glow animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-emerald-glow uppercase tracking-widest">Premium European Pipeline</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-white leading-none">
+                        Elite Engineering <br/>
+<span class="text-emerald-glow emerald-glow-text">Forged in Europe</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Bridge the gap between vision and execution with senior engineers from the world's most rigorous technical institutions. Strategy-led talent sourcing across Berlin, London, and Warsaw.
+                    </p>
+<div class="flex gap-4 pt-4">
+<button class="bg-emerald-glow text-black px-8 py-4 font-bold text-title-lg hover:scale-105 transition-transform">Explore Hubs</button>
+<button class="border border-glass bg-surface-glass text-white px-8 py-4 font-bold text-title-lg hover:bg-surface-container-high transition-colors">Book a Strategy Call</button>
+</div>
+</div>
+<div class="hidden lg:block relative h-[600px]">
+<div class="absolute inset-0 glass-card rounded-2xl rotate-3 translate-x-12 translate-y-6 opacity-30"></div>
+<div class="absolute inset-0 glass-card rounded-2xl -rotate-2 bg-cover bg-center" data-alt="A high-end, cinematic photograph of a modern glass skyscraper in Berlin reflecting a sunset, symbolizing the sophisticated and professional engineering landscape of Europe. The image features deep blacks, dark blues, and vibrant emerald accents that align with a premium, luxury recruitment brand aesthetic. The lighting is dramatic, high-contrast, and exudes a sense of exclusivity and high performance." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA8mKRTtzyaBVd8EWce0HEDpZr9NcWJo_WX5fCov3-HE1ijDgozMidzRTn1Y5hraPSjNUkLlm53xjA8XqrWknMwYvdbS4t5XRyofN2OaDUNOKm2VNfyuTixMSMH8FDxibHDjUuyZYdA_-bU2CgptWYzXPgIf3vtDV2ktE3jetFcpLjyn6Wd8jcScnVnicjg8zKWY5TDE-DoVat6LRsGM34kqmS0CahVYBXA3x_lmNC3cgALEWrDDg8')">
+</div>
+<div class="absolute bottom-10 -left-10 glass-card p-6 rounded-xl border-l-4 border-emerald-glow animate-bounce shadow-2xl">
+<p class="text-emerald-glow font-bold font-title-lg">Top 1% Only</p>
+<p class="text-on-surface-variant font-label-sm text-label-sm">Vetted through MIT-standard protocols</p>
+</div>
+</div>
+</div>
+</section>
+<!-- The European Edge -->
+<section class="py-stack-lg px-margin-x max-w-container-max mx-auto">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-white">The European Advantage</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Why the world's leading enterprises look to Europe for sustainable, high-growth engineering excellence.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="glass-card p-stack-md rounded-xl group hover:border-emerald-glow transition-all duration-500">
+<div class="w-12 h-12 flex items-center justify-center bg-emerald-glow/10 text-emerald-glow rounded-lg mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-white mb-3">Academic Pedigree</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Access talent from the TU9 in Germany and Warsaw University of Technology—institutions known for theoretical depth and practical rigor.</p>
+</div>
+<div class="glass-card p-stack-md rounded-xl group hover:border-emerald-glow transition-all duration-500">
+<div class="w-12 h-12 flex items-center justify-center bg-emerald-glow/10 text-emerald-glow rounded-lg mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">public</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-white mb-3">Cultural Alignment</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Overlap with Eastern and Western business hours. High English proficiency and a shared 'product-first' development mindset.</p>
+</div>
+<div class="glass-card p-stack-md rounded-xl group hover:border-emerald-glow transition-all duration-500">
+<div class="w-12 h-12 flex items-center justify-center bg-emerald-glow/10 text-emerald-glow rounded-lg mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-white mb-3">IP Security</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Operating under GDPR and robust EU intellectual property laws, ensuring your most sensitive code remains protected and compliant.</p>
+</div>
+</div>
+</section>
+<!-- Regional Excellence Hubs (Bento) -->
+<section class="py-stack-lg px-margin-x max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-white mb-12">Innovation Hubs</h2>
+<div class="bento-grid">
+<!-- Berlin -->
+<div class="col-span-12 md:col-span-8 glass-card rounded-2xl relative min-h-[400px] flex flex-col justify-end p-stack-md group">
+<div class="absolute inset-0 opacity-40 group-hover:opacity-60 transition-opacity bg-cover bg-center" data-alt="A cinematic, low-angle shot of the Berlin skyline at dusk, focusing on the sleek glass architecture of the Brandenburg Gate and surrounding tech buildings. The color palette is dominated by deep obsidians and electric emerald greens, capturing the energy of a world-class engineering hub. The lighting creates a high-end, premium atmosphere suitable for elite recruitment branding." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCwYxYJx1IiYpXoQiLw9bU2tuvBpibPXnxYYrAwhvj2gVUGs-kWb8ENpuK1qGbN1VyBPRfcb2jJjHAfHkZNMXGkp5eDswar2tYwQxNluUzl81yMpFRAIAJgCwGkkGyg1lNBtXFRjRZafuWsLF_XUjaI-yIkFOhvlVFxcqoh-aIvoTNvgMSmK1_nHH9EoTUcdOrNavfOvO3g-9k446oDB25WVsf74tOt3DxSX3WNVU1hoIrdafn9BPI')"></div>
+<div class="relative z-10">
+<span class="text-emerald-glow font-bold uppercase tracking-widest text-label-sm mb-2 block">Engineering Powerhouse</span>
+<h3 class="font-headline-md text-headline-md text-white mb-2">Berlin Excellence</h3>
+<p class="text-on-surface-variant font-body-md max-w-md">Home to Europe's most mature startup ecosystem. Specializing in Deep Tech, Automotive Software, and AI Infrastructure.</p>
+<div class="mt-4 flex gap-2">
+<span class="bg-surface-glass border border-glass px-3 py-1 rounded-full text-label-sm text-emerald-glow">Distributed Systems</span>
+<span class="bg-surface-glass border border-glass px-3 py-1 rounded-full text-label-sm text-emerald-glow">AI/ML</span>
+</div>
+</div>
+</div>
+<!-- London -->
+<div class="col-span-12 md:col-span-4 glass-card rounded-2xl flex flex-col p-stack-md group border-prestige-gold/30">
+<div class="w-full h-48 rounded-xl bg-cover bg-center mb-6" data-alt="A sharp, sophisticated image of London's Canary Wharf financial district at night. Glowing office windows create a pattern of golden and white light against the dark obsidian sky. The mood is professional, elite, and focused on financial technology and product management. Emerald highlights are subtly integrated into the reflections on the water, maintaining the brand color palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAg-7T25A6h6vALrwTVowzAS_Nk490fCvXZElffefZMjMJC4ibbor_a-9RRTh77mdRPEhYZkcFRysZr7XL_6m2-yg5zxVVCHL9sbRXVx8gXxaiyBuBWutXCiFdjOTm9Ti7O-uoeHf3z9CAWQxZ7dVEA9TwhhC6b1grgH_fpW6V66Z5SZV1cuGPbxpvI4TQgL1jYjOE770syCNC8aJcBeGAY6qTQE0C1bXLsdmdlXzwN0Ob6J6YKVRQ')"></div>
+<span class="text-prestige-gold font-bold uppercase tracking-widest text-label-sm mb-2 block">FinTech &amp; Product</span>
+<h3 class="font-title-lg text-title-lg text-white mb-2">London Elite</h3>
+<p class="text-on-surface-variant font-body-md">The global standard for FinTech innovation and world-class product management talent.</p>
+</div>
+<!-- Warsaw -->
+<div class="col-span-12 md:col-span-4 glass-card rounded-2xl flex flex-col p-stack-md group">
+<span class="text-emerald-glow font-bold uppercase tracking-widest text-label-sm mb-2 block">Backend Mastery</span>
+<h3 class="font-title-lg text-title-lg text-white mb-2">Warsaw Hub</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Consistently ranking in the global top 3 for coding proficiency. The destination for high-load backend engineering.</p>
+<div class="mt-auto h-40 rounded-xl bg-cover bg-center" data-alt="A modern, high-tech interior of a workspace in Warsaw, featuring minimalist design and advanced workstations. Soft, diffused emerald lighting glows from under the desks and along the walls, creating an atmosphere of focus and backend excellence. The image is clean, sharp, and reflects the high technical education standards of the region." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDCJap7Uo5rZ2sf2eIYMNpRh56KKI1-bTiBvM5dQwagt-Xn9qOVJ5QeO54kLaXMcbYNro9JiT3TWGm4TrFooOKluKUv5IsbiWzi_ZX5yW6YQhLgMvI9RP5S61kjn4Z0UvT-LbnYKvbyw76gXFMZ_XkkVX9WPU81szO9HHRL4wiP0djgFiLxoJslL5m0Ivjo5PdhgNwcewuLqbE7Q8hhsoAYzW0nusqyu2HrT3OlQBhTRBEYKD35q-A')"></div>
+</div>
+<!-- Mediterranean -->
+<div class="col-span-12 md:col-span-8 glass-card rounded-2xl p-stack-md flex items-center relative overflow-hidden">
+
+<div class="relative z-10 md:w-1/2">
+<span class="text-emerald-glow font-bold uppercase tracking-widest text-label-sm mb-2 block">Emerging Centers</span>
+<h3 class="font-headline-md text-headline-md text-white mb-2">Mediterranean Tech</h3>
+<p class="text-on-surface-variant font-body-md mb-4">Leveraging Lisbon and Barcelona's growing influence in Web3 and Creative Engineering.</p>
+<button class="text-emerald-glow font-bold flex items-center gap-2 hover:translate-x-2 transition-transform">
+                            View Available Roles
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Specialized Expertise -->
+<section class="py-stack-lg bg-surface-container-low px-margin-x relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-emerald-glow/50 to-transparent"></div>
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-white mb-6">Deep Expertise <br/>in Critical Sectors</h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="shrink-0 w-12 h-12 rounded-full border border-emerald-glow flex items-center justify-center text-emerald-glow">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg text-white mb-1">Elite FinTech</h4>
+<p class="text-on-surface-variant">Engineers who understand the complexity of high-frequency trading, core banking migrations, and neobank scaling.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="shrink-0 w-12 h-12 rounded-full border border-emerald-glow flex items-center justify-center text-emerald-glow">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg text-white mb-1">Cybersecurity &amp; Trust</h4>
+<p class="text-on-surface-variant">Protecting global infrastructure with specialized teams focused on zero-trust architecture and threat mitigation.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="shrink-0 w-12 h-12 rounded-full border border-emerald-glow flex items-center justify-center text-emerald-glow">
+<span class="material-symbols-outlined">cloud</span>
+</div>
+<div>
+<h4 class="font-title-lg text-title-lg text-white mb-1">Scalable Cloud Systems</h4>
+<p class="text-on-surface-variant">Architects capable of managing massive multi-cloud deployments with an emphasis on cost-efficiency and performance.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-emerald-glow/10 rounded-3xl blur-3xl group-hover:bg-emerald-glow/20 transition-all"></div>
+<div class="relative glass-card aspect-square rounded-3xl overflow-hidden border-2 border-emerald-glow/20">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A hyper-realistic close-up of a high-tech processor or circuit board illuminated by emerald green and cool white lights. The focus is sharp, capturing the intricate details of modern hardware, representing the technical depth and engineering expertise of the European talent pool. The style is clean, premium, and futuristic, aligning with the obsidian and glass aesthetic of the brand." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQJ8JwkUggzZAstabSDtKFRl3JPKpmujVe4jk0tZHIyI8GtFybRULOnZWEP08a0B6nIob8W4ZoVMq-rNekWZcynadGD5diPszHRr8ZkQH77Rsp--qzbnhyMf_EUKbSEsWhCjk-0r9cORuAAtubK141uh6RltNg7jrkU0g73jD3Wzx_5xFP4db44DCVs1fSwiXk3-AVEb9yjYfhGrq8X0OKkyOY-OEdPkLcYdlRk0Kf394wQ8_9me4')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-stack-md">
+<div class="flex items-center justify-between">
+<div>
+<p class="text-white font-bold font-title-lg">Technical Assessment</p>
+<p class="text-on-surface-variant text-label-sm">Standardized across 48 Hubs</p>
+</div>
+<div class="text-emerald-glow flex -space-x-2">
+<div class="w-10 h-10 rounded-full border-2 border-black bg-surface-container"></div>
+<div class="w-10 h-10 rounded-full border-2 border-black bg-surface-container"></div>
+<div class="w-10 h-10 rounded-full border-2 border-black bg-emerald-glow flex items-center justify-center text-black font-bold text-[10px]">+2k</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-stack-lg px-margin-x">
+<div class="max-w-container-max mx-auto glass-card rounded-3xl p-12 lg:p-24 text-center relative overflow-hidden border-2 border-emerald-glow/30">
+
+<div class="relative z-10 max-w-3xl mx-auto space-y-8">
+<h2 class="font-headline-lg text-headline-lg text-white">Scale with the European Elite</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Don't settle for average. Partner with the recruitment elite to embed European engineering excellence directly into your core team.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-emerald-glow text-black px-12 py-5 font-bold text-title-lg hover:shadow-[0_0_30px_rgba(80,200,120,0.6)] transition-all">Request Talent List</button>
+<button class="border border-prestige-gold text-prestige-gold px-12 py-5 font-bold text-title-lg hover:bg-prestige-gold hover:text-black transition-all">Speak to a Hub Lead</button>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Average placement time: 14 Days | Success Rate: 98.4%</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-lg px-margin-x flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto border-t border-glass mt-stack-lg bg-surface-container-lowest">
+<div class="mb-8 md:mb-0">
+<div class="font-display-lg text-headline-md text-prestige-gold mb-2">Hire Remotely Elite</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 Hire Remotely Elite. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow underline transition-all" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow underline transition-all" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow underline transition-all" href="#">Cookie Policy</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow underline transition-all" href="#">Contact Support</a>
+</div>
+</footer>
+<script>
+        // Micro-interactions for glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>

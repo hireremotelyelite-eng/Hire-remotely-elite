@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport"/>
+<title>LuxeTalent | New Project Request</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0) 100%);
+        }
+        body {
+            background-color: #0e0e0e;
+            color: #e2e2e2;
+            -webkit-font-smoothing: antialiased;
+        }
+        .step-progress {
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+        }
+        .step-progress-fill {
+            height: 100%;
+            background: #50C878;
+            border-radius: 2px;
+            box-shadow: 0 0 10px rgba(80, 200, 120, 0.5);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                "prestige-gold": "#D4AF37",
+                "surface-glass": "rgba(255, 255, 255, 0.05)",
+                "emerald-glow": "#50C878",
+                "border-glass": "rgba(255, 255, 255, 0.12)",
+                "surface-container": "#1f1f1f"
+              },
+              "spacing": {
+                "gutter": "32px",
+                "stack-md": "24px",
+                "stack-lg": "48px"
+              },
+              "fontFamily": {
+                "title-lg": ["Inter"],
+                "body-md": ["Inter"],
+                "label-sm": ["Inter"],
+                "headline-md": ["Playfair Display"],
+                "display-lg": ["Playfair Display"]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="min-h-screen flex flex-col font-body-md bg-background">
+<!-- Top Navigation Bar -->
+<header class="bg-surface-glass backdrop-blur-xl sticky top-0 w-full z-50 border-b border-glass shadow-sm flex justify-between items-center px-4 py-4">
+<div class="flex items-center gap-3">
+<button class="active:scale-95 transition-transform text-on-surface">
+<span class="material-symbols-outlined">arrow_back_ios</span>
+</button>
+<h1 class="font-title-lg text-title-lg text-emerald-glow">New Project Request</h1>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Step 3 of 3</span>
+<div class="w-16 step-progress mt-1">
+<div class="step-progress-fill" style="width: 100%;"></div>
+</div>
+</div>
+</header>
+<main class="flex-grow px-6 py-8 pb-32">
+
+<!-- Header Section -->
+<section class="mb-stack-lg relative z-10">
+<h2 class="font-headline-md text-headline-md mb-2">Cultural Alignment</h2>
+<p class="text-on-surface-variant font-body-md">Tell us about your team dynamics to ensure a perfect talent match.</p>
+</section>
+<!-- Form Section -->
+<div class="space-y-stack-md relative z-10">
+<!-- Team Size Choice Chips -->
+<div class="space-y-3">
+<label class="font-label-sm text-label-sm text-emerald-glow uppercase tracking-wider">Team Size</label>
+<div class="flex gap-3">
+<button class="flex-1 py-3 px-2 rounded-xl glass-card border-emerald-glow text-emerald-glow active:scale-95 transition-all text-center">
+<span class="font-body-md">1-10</span>
+</button>
+<button class="flex-1 py-3 px-2 rounded-xl glass-card text-on-surface-variant active:scale-95 transition-all text-center">
+<span class="font-body-md">11-50</span>
+</button>
+<button class="flex-1 py-3 px-2 rounded-xl glass-card text-on-surface-variant active:scale-95 transition-all text-center">
+<span class="font-body-md">50+</span>
+</button>
+</div>
+</div>
+<!-- Management Style Dropdown -->
+<div class="space-y-3">
+<label class="font-label-sm text-label-sm text-emerald-glow uppercase tracking-wider">Management Style</label>
+<div class="relative">
+<select class="w-full bg-[#111125] border border-glass rounded-xl py-4 px-4 appearance-none focus:outline-none focus:border-emerald-glow focus:ring-4 focus:ring-emerald-glow/20 transition-all text-on-surface">
+<option value="autonomous">Autonomous</option>
+<option value="hands-on">Hands-on</option>
+<option selected="" value="hybrid">Hybrid</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<!-- Additional Notes -->
+<div class="space-y-3">
+<label class="font-label-sm text-label-sm text-emerald-glow uppercase tracking-wider">Additional Notes</label>
+<textarea class="w-full bg-[#111125] border border-glass rounded-xl py-4 px-4 min-h-[140px] focus:outline-none focus:border-emerald-glow focus:ring-4 focus:ring-emerald-glow/20 transition-all text-on-surface placeholder:text-on-surface-variant/40" placeholder="Unique requirements or team culture details..."></textarea>
+</div>
+<!-- Elite Guarantee Badge -->
+<div class="glass-card rounded-2xl p-6 border-prestige-gold/30 bg-prestige-gold/5 mt-8">
+<div class="flex items-start gap-4">
+<div class="p-2 bg-prestige-gold/10 rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<h4 class="text-prestige-gold font-title-lg text-sm uppercase tracking-widest mb-1">Elite Guarantee</h4>
+<p class="text-on-surface-variant text-sm">100% Refundable if no match is made within 14 days. We stand by our elite network.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Button Wrapper -->
+<div class="fixed bottom-0 left-0 w-full p-6 bg-gradient-to-t from-background via-background/95 to-transparent z-40">
+<button class="w-full bg-emerald-glow text-[#000000] font-title-lg py-5 rounded-2xl shadow-[0_0_20px_rgba(80,200,120,0.3)] hover:opacity-90 active:scale-[0.98] transition-all flex justify-center items-center gap-2">
+<span>Submit Request</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+<!-- Hidden Bottom Nav for top-level context (suppressed based on flow, but defined for system completeness) -->
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<script>
+        // Simple micro-interaction for choice chips
+        const buttons = document.querySelectorAll('.flex-1.py-3.px-2');
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                buttons.forEach(b => {
+                    b.classList.remove('border-emerald-glow', 'text-emerald-glow');
+                    b.classList.add('text-on-surface-variant');
+                });
+                btn.classList.add('border-emerald-glow', 'text-emerald-glow');
+                btn.classList.remove('text-on-surface-variant');
+            });
+        });
+
+        // Atmospheric parallax effect on scroll
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const bg = document.querySelector('webgl-shader');
+            if(bg) bg.style.transform = `translateY(${scrolled * 0.1}px)`;
+        });
+    </script>
+</body></html>

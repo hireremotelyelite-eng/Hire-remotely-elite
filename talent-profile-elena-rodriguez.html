@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Elena Rodriguez | Lead UX Strategist | Hire Remotely Elite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@100..900&display=swap" rel="stylesheet"/>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+        }
+        .elite-border {
+            border: 1.5px solid #D4AF37;
+        }
+        .emerald-glow-text {
+            text-shadow: 0 0 15px rgba(80, 200, 120, 0.4);
+        }
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#353535",
+                        "surface-container-low": "#1b1b1b",
+                        "primary": "#6ee591",
+                        "tertiary-fixed": "#ffdad5",
+                        "inverse-on-surface": "#303030",
+                        "on-primary-fixed-variant": "#005227",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#66dd8b",
+                        "surface-glass": "rgba(255, 255, 255, 0.05)",
+                        "on-primary-container": "#005025",
+                        "inverse-primary": "#006d36",
+                        "prestige-gold": "#D4AF37",
+                        "outline": "#879487",
+                        "secondary-fixed": "#ffe088",
+                        "on-tertiary-container": "#782b23",
+                        "secondary-fixed-dim": "#e9c349",
+                        "surface-dim": "#131313",
+                        "on-error": "#690005",
+                        "secondary": "#e9c349",
+                        "inverse-surface": "#e2e2e2",
+                        "primary-container": "#50c878",
+                        "on-secondary": "#3c2f00",
+                        "primary-fixed": "#83fba5",
+                        "surface": "#131313",
+                        "on-tertiary-fixed": "#3f0302",
+                        "on-secondary-container": "#342800",
+                        "outline-variant": "#3e4a3f",
+                        "emerald-glow": "#50C878",
+                        "surface-variant": "#353535",
+                        "on-tertiary-fixed-variant": "#7b2e25",
+                        "error": "#ffb4ab",
+                        "text-muted": "#617798",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "on-tertiary": "#5d1811",
+                        "on-secondary-fixed-variant": "#574500",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-fixed": "#241a00",
+                        "border-glass": "rgba(255, 255, 255, 0.12)",
+                        "on-primary": "#003919",
+                        "on-primary-fixed": "#00210c",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary-container": "#af8d11",
+                        "on-background": "#e2e2e2",
+                        "tertiary-container": "#ff9587",
+                        "on-surface-variant": "#bdcabc",
+                        "on-surface": "#e2e2e2",
+                        "error-container": "#93000a",
+                        "background": "#131313",
+                        "surface-bright": "#393939",
+                        "tertiary": "#ffbeb5",
+                        "surface-container": "#1f1f1f",
+                        "primary-fixed-dim": "#66dd8b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "48px",
+                        "gutter": "32px",
+                        "margin-x": "64px",
+                        "base": "8px",
+                        "stack-md": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "title-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-emerald-glow selection:text-black">
+<!-- Global Navigation Anchor -->
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<!-- Top App Bar -->
+<header class="fixed top-0 right-0 w-full md:w-[calc(100%-16rem)] h-16 backdrop-blur-lg bg-surface-glass border-b border-glass z-40 flex justify-between items-center px-gutter">
+<div class="flex items-center gap-4">
+<div class="md:hidden">
+<span class="material-symbols-outlined text-prestige-gold">menu</span>
+</div>
+<div class="hidden md:flex items-center bg-surface-container-low px-4 py-1.5 rounded-full border border-glass min-w-[300px]">
+<span class="material-symbols-outlined text-label-sm mr-2 opacity-50">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-sm w-full" placeholder="Search elite talent..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<button class="hidden lg:block font-label-sm text-label-sm text-prestige-gold border border-prestige-gold px-4 py-1.5 rounded-full hover:bg-prestige-gold/10 transition-colors">
+                Upgrade to Elite
+            </button>
+<div class="flex items-center gap-4">
+<div class="relative">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-emerald-glow transition-colors">notifications</span>
+<span class="absolute top-0 right-0 w-2 h-2 bg-emerald-glow rounded-full"></span>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer hover:text-emerald-glow transition-colors">chat_bubble</span>
+<div class="w-8 h-8 rounded-full border border-glass overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Executive avatar of a high-level recruitment manager with a professional, sharp appearance in a sophisticated office environment with low ambient lighting and warm golden accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD77tCTa7d1sbm8AWx1quOCh3C2vPzMZp46fYLUv6tfqTQ5_Kh99gfaaGxzi-L-YFBYitBxE1MYPdovA9GMakCjmmQKInj4DWCChY1PHsJndj1j1DwLH39njBo_z-E14EmLRfdIjQL2x6zjCDPioeIEVfPWC5SKkfku3KrWy5oMe3M-tMb2rXfGZLjR1gvzhfAMKOwRoVkjdVVsYg4Elx5o0vqtpqz9AALjZVwLy_uzcDbWQnoYZiw"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="md:ml-64 pt-16 min-h-screen">
+<div class="max-w-container-max mx-auto px-margin-x py-stack-lg">
+<!-- Breadcrumbs -->
+<div class="flex items-center gap-2 mb-stack-md text-on-surface-variant font-label-sm">
+<span>Talent Directory</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span>Creative & Design</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-emerald-glow">Elena Rodriguez</span>
+</div>
+<!-- Bento Profile Layout -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Hero Column -->
+<div class="col-span-12 lg:col-span-8 flex flex-col gap-gutter">
+<!-- Main Profile Card -->
+<section class="glass-card elite-border rounded-xl p-gutter relative">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<div class="relative group">
+<div class="w-48 h-48 rounded-lg overflow-hidden border-2 border-emerald-glow/30">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB55QZfy6WKZRSnH14UxEWH1PjjFXqjgbI577PaoXdm4U237CNU2gsMnsYfKA62Xso5dm3-hfxtsTPTjxgFmBHNEc1GiMCECWepe_UXhHW_ArX8WrKzR7aJg90q8yF7J7WWF7aVAwVdARekGfQj4aTiYIB6cluUNwiOeSXLFt3A79D4uD_iNHiKdn668T3XLUUrgNeXLGqOXguBDcNnXTrDFzG6nwkGJxfYyqj0TB8kTQBuojW2SA"/>
+</div>
+<div class="absolute -bottom-3 -right-3 bg-emerald-glow text-black font-bold text-[10px] px-3 py-1 rounded-full shadow-lg">
+                                    AVAILABLE
+                                </div>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-white emerald-glow-text">Elena Rodriguez</h2>
+<p class="text-prestige-gold font-title-lg tracking-wide">Lead UX Strategist</p>
+</div>
+<div class="flex gap-2">
+<button class="p-2 glass-card rounded-full hover:bg-emerald-glow/20 transition-colors">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button class="p-2 glass-card rounded-full hover:bg-emerald-glow/20 transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bookmark</span>
+</button>
+</div>
+</div>
+<div class="flex flex-wrap gap-3 mb-8">
+<span class="px-4 py-1 rounded-full bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 font-label-sm">Design Systems</span>
+<span class="px-4 py-1 rounded-full bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 font-label-sm">User Research</span>
+<span class="px-4 py-1 rounded-full bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 font-label-sm">Product Strategy</span>
+<span class="px-4 py-1 rounded-full bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 font-label-sm">Figma</span>
+<span class="px-4 py-1 rounded-full bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 font-label-sm">Workshop Facilitation</span>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 border-t border-glass pt-8">
+<div>
+<p class="font-label-sm text-on-surface-variant mb-1">Availability</p>
+<p class="font-title-lg text-emerald-glow">Immediate</p>
+</div>
+<div>
+<p class="font-label-sm text-on-surface-variant mb-1">Experience</p>
+<p class="font-title-lg text-white">12+ Years</p>
+</div>
+<div>
+<p class="font-label-sm text-on-surface-variant mb-1">Location</p>
+<p class="font-title-lg text-white">Remote (GMT-5)</p>
+</div>
+<div>
+<p class="font-label-sm text-on-surface-variant mb-1">Preferred Status</p>
+<p class="font-title-lg text-white">Retainer</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<section class="glass-card rounded-xl p-gutter">
+<h3 class="font-title-lg text-white mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-prestige-gold">history</span>
+                                Career Pedigree
+                            </h3>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high border border-glass flex items-center justify-center font-bold text-white text-xs">ARB</div>
+<div>
+<h4 class="font-title-lg text-white">Lead Experience Designer</h4>
+<p class="text-on-surface-variant">ex-Airbnb</p>
+<p class="text-xs text-on-surface-variant mt-1">2019 — 2023</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high border border-glass flex items-center justify-center font-bold text-white text-xs">FGM</div>
+<div>
+<h4 class="font-title-lg text-white">Senior Product Strategist</h4>
+<p class="text-on-surface-variant">ex-Figma</p>
+<p class="text-xs text-on-surface-variant mt-1">2016 — 2019</p>
+</div>
+</div>
+</div>
+</section>
+<section class="glass-card rounded-xl p-gutter">
+<h3 class="font-title-lg text-white mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-prestige-gold">monitoring</span>
+                                Elite Metrics
+                            </h3>
+<div class="space-y-8">
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest">Creative Strategy</span>
+<span class="text-emerald-glow font-bold">100/100</span>
+</div>
+<div class="h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow shadow-[0_0_10px_rgba(80,200,120,0.8)]" style="width: 100%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="font-label-sm text-on-surface-variant uppercase tracking-widest">Leadership</span>
+<span class="text-emerald-glow font-bold">98/100</span>
+</div>
+<div class="h-1 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow shadow-[0_0_10px_rgba(80,200,120,0.8)]" style="width: 98%"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Narrative Section -->
+<section class="glass-card rounded-xl p-gutter">
+<h3 class="font-title-lg text-white mb-4">Strategic Vision</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                            Elena is a powerhouse of strategic thinking, specializing in bridging the gap between high-level business objectives and granular user needs. With a decade of experience scaling products at Airbnb and Figma, she brings a unique perspective on design systems and organizational efficiency. She doesn't just design interfaces; she designs the frameworks that allow elite teams to innovate at scale.
+                        </p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="p-4 bg-surface-container-low border border-glass rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold mb-2">auto_awesome</span>
+<p class="text-xs font-bold text-white uppercase">Product North Stars</p>
+</div>
+<div class="p-4 bg-surface-container-low border border-glass rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold mb-2">groups</span>
+<p class="text-xs font-bold text-white uppercase">Team Optimization</p>
+</div>
+<div class="p-4 bg-surface-container-low border border-glass rounded-lg">
+<span class="material-symbols-outlined text-prestige-gold mb-2">hub</span>
+<p class="text-xs font-bold text-white uppercase">Systemic Research</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Action Sidebar -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-gutter">
+<section class="glass-card rounded-xl p-gutter border-t-2 border-emerald-glow">
+<h3 class="font-title-lg text-white mb-6">Executive Action</h3>
+<div class="space-y-4 mb-8">
+<button class="w-full py-4 bg-emerald-glow text-black font-bold rounded-lg flex items-center justify-center gap-2 hover:shadow-[0_0_20px_rgba(80,200,120,0.4)] transition-shadow">
+<span class="material-symbols-outlined">calendar_today</span>
+                                Request Interview
+                            </button>
+<button class="w-full py-4 border-2 border-prestige-gold text-prestige-gold font-bold rounded-lg flex items-center justify-center gap-2 hover:bg-prestige-gold/5 transition-colors">
+<span class="material-symbols-outlined">mail</span>
+                                Send Brief
+                            </button>
+</div>
+<div class="p-4 bg-emerald-glow/5 rounded-lg border border-emerald-glow/10 mb-6">
+<p class="text-xs text-on-surface-variant mb-2">Elite Status Badge</p>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-glow">verified</span>
+<span class="text-sm font-bold text-white">Elite Verified Professional</span>
+</div>
+</div>
+<ul class="space-y-3">
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-emerald-glow text-[18px]">check_circle</span>
+                                Fully Vetted Background
+                            </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-emerald-glow text-[18px]">check_circle</span>
+                                High-Priority Availability
+                            </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-emerald-glow text-[18px]">check_circle</span>
+                                Global IP Protection Guaranteed
+                            </li>
+</ul>
+</section>
+<section class="glass-card rounded-xl p-gutter">
+<h3 class="font-title-lg text-white mb-6">Recent Deliverables</h3>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-lg border border-glass hover:bg-surface-glass transition-colors cursor-pointer">
+<div class="w-12 h-12 rounded bg-emerald-glow/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-glow">picture_as_pdf</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<p class="text-sm font-bold text-white truncate">Global Design System v2.pdf</p>
+<p class="text-[10px] text-on-surface-variant uppercase">Case Study • Airbnb</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 bg-surface-container-low rounded-lg border border-glass hover:bg-surface-glass transition-colors cursor-pointer">
+<div class="w-12 h-12 rounded bg-emerald-glow/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-glow">movie</span>
+</div>
+<div class="flex-1 overflow-hidden">
+<p class="text-sm font-bold text-white truncate">Strategy Workshop Recap.mp4</p>
+<p class="text-[10px] text-on-surface-variant uppercase">Video • Figma</p>
+</div>
+</div>
+</div>
+</section>
+<section class="glass-card rounded-xl p-gutter overflow-hidden relative min-h-[240px]">
+<h3 class="font-title-lg text-white mb-2 relative z-10">Base Location</h3>
+<p class="text-on-surface-variant text-sm mb-4 relative z-10">New York City, USA</p>
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center opacity-40" data-alt="A sophisticated dark-themed map of New York City, featuring neon emerald lines for streets and gold points of interest. The aesthetic is clean, modern, and high-tech, fitting for a premium recruitment dashboard." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCqGJjpjaFkqo3KHKZU0yQXafI8rHXqJLPaeo4PAJx0NxLMGodH3rYLqOksaPZa-bMKdfShGmaQF1k63acaakB8wtzbQllbVQkMnQSSkbq2cEhXX3KrAiYGzq2lCH11lVvbPBLjnMj6n6qmunclPrXt_A2DXvvZqzO5fx9qqDmNmVdi3C9M3tbT5SJz6r7zRV9P4J6miOiBTJ-3oj_PfwYHmajqJJ3bFmm_kngVbEAnbPo7BduK53A')"></div>
+<div class="hidden" data-location="New York City" style=""></div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Navigation -->
+<footer class="md:ml-64 bg-surface-container-lowest border-t border-glass py-stack-md">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center px-margin-x">
+<div class="mb-4 md:mb-0">
+<span class="font-title-lg text-title-lg text-emerald-glow">Hire Remotely Elite</span>
+</div>
+<div class="flex flex-wrap justify-center gap-6 mb-4 md:mb-0">
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Elite Standards</a>
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Contact</a>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-60">
+                © 2024 Hire Remotely Elite. All rights reserved.
+            </p>
+</div>
+</footer>
+<!-- Micro-interactions Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Hover effect for elite cards
+            const cards = document.querySelectorAll('.glass-card');
+            cards.forEach(card => {
+                card.addEventListener('mousemove', e => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    card.style.setProperty('--mouse-x', `${x}px`);
+                    card.style.setProperty('--mouse-y', `${y}px`);
+                });
+            });
+        });
+    </script>
+</body></html>

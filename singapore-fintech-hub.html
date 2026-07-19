@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hire Remotely Elite | Singapore Talent Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+        }
+        .elite-border {
+            border: 1px solid #D4AF37;
+        }
+        .glow-emerald {
+            text-shadow: 0 0 15px rgba(80, 200, 120, 0.6);
+        }
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0e0e0e;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #353535;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #50C878;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline": "#879487",
+                      "background": "#131313",
+                      "surface-container-low": "#1b1b1b",
+                      "on-primary-container": "#005025",
+                      "emerald-glow": "#50C878",
+                      "inverse-surface": "#e2e2e2",
+                      "surface": "#131313",
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-primary": "#003919",
+                      "on-tertiary-container": "#782b23",
+                      "border-glass": "rgba(255, 255, 255, 0.12)",
+                      "surface-tint": "#66dd8b",
+                      "primary-fixed": "#83fba5",
+                      "inverse-primary": "#006d36",
+                      "tertiary": "#ffbeb5",
+                      "primary-container": "#50c878",
+                      "on-secondary": "#3c2f00",
+                      "on-secondary-container": "#342800",
+                      "outline-variant": "#3e4a3f",
+                      "error": "#ffb4ab",
+                      "secondary-fixed-dim": "#e9c349",
+                      "tertiary-fixed-dim": "#ffb4a9",
+                      "on-tertiary-fixed": "#3f0302",
+                      "on-tertiary": "#5d1811",
+                      "surface-container-highest": "#353535",
+                      "on-tertiary-fixed-variant": "#7b2e25",
+                      "on-primary-fixed": "#00210c",
+                      "on-secondary-fixed": "#241a00",
+                      "inverse-on-surface": "#303030",
+                      "on-secondary-fixed-variant": "#574500",
+                      "on-primary-fixed-variant": "#005227",
+                      "error-container": "#93000a",
+                      "surface-variant": "#353535",
+                      "surface-container-high": "#2a2a2a",
+                      "secondary-container": "#af8d11",
+                      "on-background": "#e2e2e2",
+                      "text-muted": "#617798",
+                      "surface-glass": "rgba(255, 255, 255, 0.05)",
+                      "surface-container": "#1f1f1f",
+                      "tertiary-container": "#ff9587",
+                      "secondary": "#e9c349",
+                      "surface-bright": "#393939",
+                      "primary-fixed-dim": "#66dd8b",
+                      "on-error-container": "#ffdad6",
+                      "on-surface-variant": "#bdcabc",
+                      "on-error": "#690005",
+                      "on-surface": "#e2e2e2",
+                      "tertiary-fixed": "#ffdad5",
+                      "primary": "#6ee591",
+                      "secondary-fixed": "#ffe088",
+                      "prestige-gold": "#D4AF37",
+                      "surface-dim": "#131313"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "stack-lg": "48px",
+                      "margin-x": "64px",
+                      "stack-md": "24px",
+                      "gutter": "32px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "title-lg": ["Inter"],
+                      "headline-md": ["Playfair Display"],
+                      "headline-lg": ["Playfair Display"],
+                      "body-lg": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "display-lg": ["Playfair Display"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Top Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<!-- Side Navigation Shell -->
+<aside class="fixed left-0 top-0 h-full w-64 bg-surface-glass backdrop-blur-xl border-r border-glass z-[60] hidden md:flex flex-col py-base shadow-2xl">
+<div class="px-6 py-4 mb-8">
+<h1 class="font-headline-md text-prestige-gold font-bold leading-tight">Hire Remotely Elite</h1>
+<p class="font-body-md text-on-surface-variant opacity-70">Executive Portal</p>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:text-emerald-glow hover:bg-surface-bright/10 transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-emerald-glow bg-primary-container/10 border-r-2 border-emerald-glow font-bold transition-all" href="#">
+<span class="material-symbols-outlined">star_rate</span>
+<span class="font-body-md">Elite Talent</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:text-emerald-glow hover:bg-surface-bright/10 transition-colors" href="#">
+<span class="material-symbols-outlined">work</span>
+<span class="font-body-md">Job Openings</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:text-emerald-glow hover:bg-surface-bright/10 transition-colors" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-body-md">Analytics</span>
+</a>
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:text-emerald-glow hover:bg-surface-bright/10 transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-4 pb-8">
+<button class="w-full bg-emerald-glow text-background font-bold py-3 rounded-lg shadow-[0_0_15px_rgba(80,200,120,0.4)] hover:shadow-[0_0_25px_rgba(80,200,120,0.6)] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                Post a Role
+            </button>
+<div class="mt-8 space-y-1">
+<a class="flex items-center gap-3 px-2 py-2 text-on-surface-variant hover:text-emerald-glow transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="text-label-sm">Support</span>
+</a>
+<a class="flex items-center gap-3 px-2 py-2 text-on-surface-variant hover:text-error transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="text-label-sm">Sign Out</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:ml-64 pt-16 min-h-screen">
+<!-- Hero Section -->
+<section class="relative h-[819px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center" data-alt="A cinematic, high-resolution aerial view of Singapore's Marina Bay Sands and CBD skyline at twilight. The city is bathed in deep blues and purples, with glowing emerald green data stream overlays and holographic financial charts projecting from the skyscrapers, symbolizing a hyper-connected global FinTech hub. The lighting is sophisticated and futuristic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCLAVRbWsLubWjwgnCQ9QxYy1QfM1W8Jywzdya2kroYVpheDt70H5AKd8D5NjaKUZi0qwl9oUUf_u8Hdof_Ox9SRzz-G-aVX2ubPpeygADoNsm3UeoLJ7eECEeDv67lK6JanHXXY8EcAnmM9ICknj7eRV0cuZUiw3TyJejZc3BhbLKo09ausJ-JN832eP7QMon2qd1nprQ8ZjRiKlJxGid0Ab-pIxlzsdF7PLQ933X-kggJy3Ru9o8')"></div>
+
+</div>
+<div class="relative z-20 max-w-container-max mx-auto px-margin-x w-full">
+<div class="max-w-2xl">
+<span class="inline-block py-1 px-3 glass-card rounded-full text-prestige-gold text-label-sm mb-6 border-prestige-gold/30">
+                        GLOBAL GATEWAY | APAC HEADQUARTERS
+                    </span>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-6 leading-none">
+                        The Future of <span class="text-emerald-glow glow-emerald">FinTech</span> <br/>Starts in Singapore
+                    </h1>
+<p class="text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                        Bridging the world's most rigorous financial markets with the vanguard of Blockchain engineering. Access 2.5k+ Elite Tier developers in Asia's premier digital economy.
+                    </p>
+<div class="flex gap-4">
+<button class="bg-emerald-glow text-background font-bold px-8 py-4 rounded-lg shadow-lg hover:scale-105 transition-transform">
+                            Explore Talent Pool
+                        </button>
+<button class="border-2 border-prestige-gold text-prestige-gold font-bold px-8 py-4 rounded-lg hover:bg-prestige-gold/10 transition-colors">
+                            Regional Insights
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Metrics Bar -->
+<section class="relative z-30 -mt-16 px-margin-x max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="glass-card p-8 rounded-xl text-center">
+<h3 class="font-headline-md text-emerald-glow mb-2">2.5k+</h3>
+<p class="text-label-sm text-on-surface-variant uppercase tracking-widest">Elite Engineers</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center">
+<h3 class="font-headline-md text-emerald-glow mb-2">99.9%</h3>
+<p class="text-label-sm text-on-surface-variant uppercase tracking-widest">Uptime Compliance</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center">
+<h3 class="font-headline-md text-emerald-glow mb-2">450+</h3>
+<p class="text-label-sm text-on-surface-variant uppercase tracking-widest">DeFi Protocols</p>
+</div>
+<div class="glass-card p-8 rounded-xl text-center">
+<h3 class="font-headline-md text-emerald-glow mb-2">Tier 1</h3>
+<p class="text-label-sm text-on-surface-variant uppercase tracking-widest">Regulatory Security</p>
+</div>
+</section>
+<!-- Strategic Regional Dominance (Bento Grid) -->
+<section class="py-stack-lg px-margin-x max-w-container-max mx-auto">
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg mb-4">Strategic Regional Dominance</h2>
+<div class="w-24 h-1 bg-emerald-glow"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[250px]">
+<div class="md:col-span-8 glass-card rounded-xl overflow-hidden group flex">
+<div class="w-1/2 p-8 flex flex-col justify-center">
+<h3 class="font-headline-md text-on-surface mb-4">Global Financial Hub</h3>
+<p class="text-body-md text-on-surface-variant">Singapore serves as the primary bridge between Western liquidity and Eastern technological innovation, governed by the MAS framework.</p>
+<div class="mt-6 flex items-center gap-2 text-emerald-glow font-bold cursor-pointer">
+                            Learn more <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<div class="w-1/2 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A stylized 3D map of Singapore rendered in glowing emerald glass, with neon light paths connecting it to other major financial centers like London, New York, and Hong Kong. The background is a deep obsidian dark mode aesthetic with micro-particle effects suggesting high-speed data transmission." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9porknX8ku0TnHA2g_ZVCmuiooQVogrpvP7kA5TUynCvX_fBpXsTv7qT8--UU4GWNRHV5Ajffb9xAazXP8UJG3XD9egYe1XAoNVQMKBaYTDqi0QpwXOVJ0v87NxNvXEhXam7rd8c5NFIDox-70K6obPod4FXD-kp1LimfmJ61YQhK1XoJb4eX-FfaGXjgKRiLF8MiFm4eq7R7NcQ-IdC2uQQlMCLELxIdpJO_Obfns5FHQRZWm-k"/>
+</div>
+</div>
+<div class="md:col-span-4 glass-card rounded-xl p-8 border-prestige-gold/20 hover:border-prestige-gold transition-colors">
+<span class="material-symbols-outlined text-prestige-gold text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">security</span>
+<h3 class="font-title-lg text-on-surface mb-2">Regulatory Security</h3>
+<p class="text-body-md text-on-surface-variant">Unmatched IP protection and crypto-friendly legal frameworks for institutional deployment.</p>
+</div>
+<div class="md:col-span-4 glass-card rounded-xl p-8 bg-gradient-to-br from-emerald-glow/5 to-transparent">
+<span class="material-symbols-outlined text-emerald-glow text-4xl mb-4">hub</span>
+<h3 class="font-title-lg text-on-surface mb-2">Global Connectivity</h3>
+<p class="text-body-md text-on-surface-variant">Ultra-low latency infrastructure optimized for HFT and real-time ledger synchronization.</p>
+</div>
+<div class="md:col-span-8 glass-card rounded-xl p-8 relative overflow-hidden">
+<div class="relative z-10 grid grid-cols-2 gap-8 h-full items-center">
+<div>
+<h3 class="font-headline-md text-on-surface mb-2">FinTech &amp; DeFi Excellence</h3>
+<p class="text-body-md text-on-surface-variant">Specialized talent clusters for L1/L2 scaling, digital banking, and ZK-proof implementations.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-highest/50 p-4 rounded-lg text-center">
+<span class="font-bold text-emerald-glow">L1/L2</span>
+</div>
+<div class="bg-surface-container-highest/50 p-4 rounded-lg text-center">
+<span class="font-bold text-emerald-glow">DeFi</span>
+</div>
+<div class="bg-surface-container-highest/50 p-4 rounded-lg text-center">
+<span class="font-bold text-emerald-glow">CBDC</span>
+</div>
+<div class="bg-surface-container-highest/50 p-4 rounded-lg text-center">
+<span class="font-bold text-emerald-glow">Web3</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Talent Spotlight -->
+<section class="py-stack-lg bg-surface-container-lowest relative">
+<div class="max-w-container-max mx-auto px-margin-x">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Elite Talent Spotlight</h2>
+<p class="text-body-lg text-on-surface-variant">The architects of tomorrow's financial infrastructure.</p>
+</div>
+<button class="text-emerald-glow flex items-center gap-2 font-bold mb-2">
+                        View All Experts <span class="material-symbols-outlined">open_in_new</span>
+</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<!-- Featured Profile -->
+<div class="lg:col-span-2 elite-border glass-card rounded-2xl overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-2/5 relative">
+<img class="w-full h-full object-cover" data-alt="A professional portrait of Soren Nielsen, a middle-aged man with sharp, intelligent eyes and a refined presence. He is dressed in an expensive minimalist navy turtleneck. The background is a blurred high-tech lab with glowing server racks. The lighting highlights his features with a soft, cool glow, conveying the image of a world-class blockchain architect." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS5BEATW8m7-D6Z0RtslORaLcfcEhYZD3JeVRxhxwUZ8SYQ_5WqBGYZkNTLnvRERpzgEs6i7MHpztD-oWHo8zfblHpdsU-p_QxVrzldAnC5ZRgsssATJCtduQ9bUHU3RqgNQWX4o6yidhoiFNnOdZm_z34zqRBfY7dHoFJfPhd6tXJehJL1CTbNk3RWfWP7cgeIxLX1gFBoARksiTDeGoc3dZvGXOjYPQeePFe4B36BW8L7pPMcYw"/>
+<div class="absolute top-4 left-4">
+<span class="bg-prestige-gold text-background text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-tighter">Verified Elite</span>
+</div>
+</div>
+<div class="md:w-3/5 p-10 flex flex-col justify-center">
+<h3 class="font-display-lg text-headline-md text-prestige-gold mb-1">Soren Nielsen</h3>
+<p class="text-body-lg text-emerald-glow mb-6">Principal Blockchain Architect</p>
+<div class="space-y-4 mb-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">check_circle</span>
+<span class="text-body-md">Ex-Lead at Top 3 Global Digital Bank</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">check_circle</span>
+<span class="text-body-md">Author of 4 Patented L2 Scaling Protocols</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">check_circle</span>
+<span class="text-body-md">Specialist in Rust, Solidity, and Go</span>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="bg-emerald-glow text-background font-bold px-6 py-3 rounded-lg flex-1">View Full Dossier</button>
+<button class="glass-card p-3 rounded-lg">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Secondary Profile Card -->
+<div class="glass-card rounded-2xl p-8 flex flex-col">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-16 h-16 rounded-full overflow-hidden border-2 border-emerald-glow">
+<img class="w-full h-full object-cover" data-alt="Close up face of a young Asian female technologist with a confident expression, wearing smart glasses that reflect a hint of digital code. The lighting is bright and modern with a subtle green tint. Background is a clean, white-themed laboratory. Style is premium corporate tech." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEizkPHdpV-fymTROnozOGu6-ukfpZZab2PWAH8MczTGgXpbf5v1NC5cHdhiWkxRFj7IkhZCDn6Awqd_9q8Cb7fUQoIa0USEgBSF-JeZ78yNxHA6ua7Pz7IKo1M-8YocIAS-_B3-sgR1lQobSkbD1aUGuAOw4N0fpR9HMq7oKJQHxn9qo7fvjUybA0Y7RCu5QmNKmFp5KyOJKCyeBy-StBIFepDA0hWJtzXZOa_tIMfuCA4KXIPzc"/>
+</div>
+<div>
+<h4 class="font-title-lg text-on-surface">Meiling Tan</h4>
+<p class="text-label-sm text-emerald-glow">DeFi Systems Lead</p>
+</div>
+</div>
+<p class="text-body-md text-on-surface-variant mb-6 italic">"Scaling liquidity pools in high-volatility environments requires not just code, but a deep understanding of game theory and regional market dynamics."</p>
+<div class="flex flex-wrap gap-2 mt-auto">
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[12px] rounded-full">Solidity</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[12px] rounded-full">ZK-Sync</span>
+<span class="px-3 py-1 bg-surface-container-highest text-on-surface-variant text-[12px] rounded-full">Algo-Trading</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-stack-lg px-margin-x max-w-container-max mx-auto text-center relative overflow-hidden">
+
+<div class="relative z-10 py-16">
+<h2 class="font-display-lg text-headline-lg mb-6">Secure Your Hub in the <br/><span class="text-prestige-gold">Global Gateway</span></h2>
+<p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">
+                    Join the ranks of elite institutions leveraging Singapore's talent advantage. Start your recruitment process with a dedicated regional consultant.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-emerald-glow text-background font-bold px-10 py-5 rounded-lg text-title-lg shadow-xl hover:shadow-emerald-glow/40 transition-all">
+                        Consult an Expert
+                    </button>
+<button class="glass-card text-on-surface font-bold px-10 py-5 rounded-lg text-title-lg hover:bg-white/5 transition-all">
+                        Regional Report (PDF)
+                    </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-glass py-stack-md">
+<div class="max-w-container-max mx-auto px-margin-x flex flex-col md:flex-row justify-between items-center">
+<div class="mb-6 md:mb-0">
+<span class="font-title-lg text-emerald-glow">Hire Remotely Elite</span>
+<p class="text-label-sm text-on-surface-variant mt-2">© 2024 Hire Remotely Elite. All rights reserved.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Privacy Policy</a>
+<a class="text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Terms of Service</a>
+<a class="text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Elite Standards</a>
+<a class="text-label-sm text-on-surface-variant hover:text-prestige-gold transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- Mobile Navigation Shell -->
+<div class="md:hidden fixed bottom-0 left-0 w-full bg-surface-glass backdrop-blur-lg border-t border-glass z-[70] flex justify-around items-center py-4 px-6">
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold">DASH</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-emerald-glow" href="#">
+<span class="material-symbols-outlined">star_rate</span>
+<span class="text-[10px] font-bold">TALENT</span>
+</a>
+<div class="bg-emerald-glow text-background rounded-full p-3 -mt-10 shadow-lg border-4 border-background">
+<span class="material-symbols-outlined">add</span>
+</div>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="text-[10px] font-bold">DATA</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-on-surface-variant" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold">ADMIN</span>
+</a>
+</div>
+<script>
+        // Micro-interaction for cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Marcus Chen | Elite Talent Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#353535",
+                        "surface-container-low": "#1b1b1b",
+                        "primary": "#6ee591",
+                        "tertiary-fixed": "#ffdad5",
+                        "inverse-on-surface": "#303030",
+                        "on-primary-fixed-variant": "#005227",
+                        "on-error-container": "#ffdad6",
+                        "surface-tint": "#66dd8b",
+                        "surface-glass": "rgba(255, 255, 255, 0.05)",
+                        "on-primary-container": "#005025",
+                        "inverse-primary": "#006d36",
+                        "prestige-gold": "#D4AF37",
+                        "outline": "#879487",
+                        "secondary-fixed": "#ffe088",
+                        "on-tertiary-container": "#782b23",
+                        "secondary-fixed-dim": "#e9c349",
+                        "surface-dim": "#131313",
+                        "on-error": "#690005",
+                        "secondary": "#e9c349",
+                        "inverse-surface": "#e2e2e2",
+                        "primary-container": "#50c878",
+                        "on-secondary": "#3c2f00",
+                        "primary-fixed": "#83fba5",
+                        "surface": "#131313",
+                        "on-tertiary-fixed": "#3f0302",
+                        "on-secondary-container": "#342800",
+                        "outline-variant": "#3e4a3f",
+                        "emerald-glow": "#50C878",
+                        "surface-variant": "#353535",
+                        "on-tertiary-fixed-variant": "#7b2e25",
+                        "error": "#ffb4ab",
+                        "text-muted": "#617798",
+                        "tertiary-fixed-dim": "#ffb4a9",
+                        "on-tertiary": "#5d1811",
+                        "on-secondary-fixed-variant": "#574500",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-fixed": "#241a00",
+                        "border-glass": "rgba(255, 255, 255, 0.12)",
+                        "on-primary": "#003919",
+                        "on-primary-fixed": "#00210c",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary-container": "#af8d11",
+                        "on-background": "#e2e2e2",
+                        "tertiary-container": "#ff9587",
+                        "on-surface-variant": "#bdcabc",
+                        "on-surface": "#e2e2e2",
+                        "error-container": "#93000a",
+                        "background": "#131313",
+                        "surface-bright": "#393939",
+                        "tertiary": "#ffbeb5",
+                        "surface-container": "#1f1f1f",
+                        "primary-fixed-dim": "#66dd8b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "48px",
+                        "gutter": "32px",
+                        "margin-x": "64px",
+                        "base": "8px",
+                        "stack-md": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "title-lg": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.05);
+        }
+        .elite-border {
+            border: 1px solid #D4AF37;
+        }
+        .text-glow-emerald {
+            text-shadow: 0 0 15px rgba(80, 200, 120, 0.4);
+        }
+        .shimmer {
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 3s infinite linear;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.01);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(80, 200, 120, 0.2);
+            border-radius: 10px;
+        }
+    </style>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="font-body-md text-body-md selection:bg-emerald-glow/30 selection:text-white">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 right-0 w-full md:w-[calc(100%-16rem)] h-16 bg-surface-glass backdrop-blur-lg border-b border-glass z-40 flex justify-between items-center px-gutter shadow-sm">
+<div class="flex items-center gap-base">
+<span class="material-symbols-outlined text-emerald-glow">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-label-sm font-label-sm w-64 placeholder:text-on-surface-variant/50" placeholder="Search talent..." type="text"/>
+</div>
+<div class="flex items-center gap-gutter">
+<button class="bg-emerald-glow text-on-primary font-bold px-4 py-2 rounded-lg text-label-sm hover:brightness-110 active:scale-95 transition-all">
+                Upgrade to Elite
+            </button>
+<div class="flex items-center gap-4 text-on-surface-variant">
+<span class="material-symbols-outlined cursor-pointer hover:text-emerald-glow transition-colors">notifications</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-emerald-glow transition-colors">chat_bubble</span>
+<div class="w-8 h-8 rounded-full border border-glass overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up headshot of a sophisticated recruitment manager in professional attire, high-end studio lighting, soft depth of field, minimalist grey background, representing the Executive Portal user." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7JMnSJqLzaovDbE3bd7xhih9Z8sz3fJPQlHcz3aLAPAJY0S7cLu3B7rAGpqNZzh2q25zA3y2Mzawp-42Z_OwZNV7P72J-CmypjNYYHRt050gMsIo5W0WLoejzEHJY7uo85ISNbOQ8Ov18WDaisCp_C_FhFdIZ2TcPA3eGn-mUUxwz7fcClUXqB5pvWjS8d-cAnA8IOEnr_-RXpfZT74Ekz7df01SzwVAQ6jjT_RIIFYpqHxypx-I"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Side Navigation Drawer -->
+<aside class="fixed left-0 top-0 h-full w-64 bg-surface-glass backdrop-blur-xl border-r border-glass z-50 flex flex-col py-base shadow-2xl hidden md:flex">
+<div class="px-gutter mb-stack-lg">
+<h1 class="font-headline-md text-headline-md font-bold text-prestige-gold">Hire Remotely Elite</h1>
+<p class="font-body-md text-sm text-emerald-glow/70">Executive Portal</p>
+</div>
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<div class="mt-auto px-gutter space-y-4">
+<button class="w-full bg-transparent border border-emerald-glow text-emerald-glow font-bold py-3 rounded-lg hover:bg-emerald-glow/10 transition-all active:scale-95">
+                Post a Role
+            </button>
+<div class="pt-base border-t border-glass">
+<a class="flex items-center gap-3 py-2 text-on-surface-variant hover:text-emerald-glow transition-colors" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-label-sm">Support</span>
+</a>
+<a class="flex items-center gap-3 py-2 text-on-surface-variant hover:text-emerald-glow transition-colors" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-sm">Sign Out</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:ml-64 mt-16 p-gutter min-h-screen">
+<!-- Breadcrumbs -->
+<div class="flex items-center gap-2 mb-stack-md text-label-sm text-on-surface-variant">
+<span>Talent Network</span>
+<span class="material-symbols-outlined text-[12px]">chevron_right</span>
+<span>Cloud Infrastructure</span>
+<span class="material-symbols-outlined text-[12px]">chevron_right</span>
+<span class="text-emerald-glow">Marcus Chen</span>
+</div>
+<!-- Talent Header Section (Bento Layout) -->
+<div class="grid grid-cols-12 gap-gutter max-w-container-max mx-auto">
+<!-- Profile Info Card -->
+<div class="col-span-12 lg:col-span-8 glass-card rounded-xl p-8 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-emerald-glow/10 blur-[80px] group-hover:bg-emerald-glow/20 transition-all duration-700"></div>
+<div class="flex flex-col md:flex-row gap-8 relative z-10">
+<div class="w-48 h-48 rounded-2xl overflow-hidden elite-border shadow-2xl flex-shrink-0">
+<img alt="Marcus Chen Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcCaFvmJXSXCskXnl5LcBG2Qmh9MtjxO3JwLwEH10cCk-y1VgoN_t8JuAvJjpTe6wW1iIAwNkEK3yAbPkLxPPWGgukqzj7Z1LnoFj_0vkXNYgzqKjBTBc-ATx794VYHDO8bzL1i6cplRtZ92rpHRqoWXCNvTEW9C69SMbnVreovXanfTcLsZ_Sy9VKMe7kgJ-f1rWVbNUN1zUX16k8DAfn5m5iSLrjBBNF5cAHlN4qxBQ4DI3B_7Q"/>
+</div>
+<div class="flex flex-col justify-center">
+<div class="flex items-center gap-4 mb-2">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Marcus Chen</h2>
+<span class="bg-prestige-gold/20 text-prestige-gold text-label-sm px-3 py-1 rounded-full elite-border flex items-center gap-1">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+                                Verified Elite
+                            </span>
+</div>
+<p class="font-title-lg text-title-lg text-emerald-glow mb-4">Senior Cloud Architect</p>
+<div class="flex flex-wrap gap-4 text-on-surface-variant text-body-md">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-emerald-glow">location_on</span>
+                                Seattle, WA (Open to Remote)
+                            </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-emerald-glow">schedule</span>
+                                Starts in 2 weeks
+                            </div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-emerald-glow">language</span>
+                                English, Mandarin
+                            </div>
+</div>
+</div>
+</div>
+</div>
+<!-- Hiring Action Card -->
+<div class="col-span-12 lg:col-span-4 glass-card rounded-xl p-8 border-l-4 border-l-emerald-glow flex flex-col justify-between">
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface mb-2">Engage Talent</h3>
+<p class="text-on-surface-variant text-label-sm mb-6 uppercase tracking-widest">Premium Placement Access</p>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between items-center py-2 border-b border-glass">
+<span class="text-on-surface-variant">Daily Rate</span>
+<span class="text-emerald-glow font-bold">$1,800 - $2,200</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-glass">
+<span class="text-on-surface-variant">Availability</span>
+<span class="text-prestige-gold font-bold">Starts in 2 weeks</span>
+</div>
+</div>
+</div>
+<div class="space-y-3">
+<button class="w-full bg-emerald-glow text-on-primary font-bold py-4 rounded-lg shadow-lg hover:brightness-110 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">send</span>
+                        Request Interview
+                    </button>
+<button class="w-full border border-prestige-gold text-prestige-gold font-bold py-4 rounded-lg hover:bg-prestige-gold/10 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">bookmark</span>
+                        Shortlist Profile
+                    </button>
+</div>
+</div>
+<!-- Technical Proficiency Bento -->
+<div class="col-span-12 lg:col-span-4 glass-card rounded-xl p-8 flex flex-col gap-6">
+<h3 class="font-title-lg text-title-lg text-prestige-gold flex items-center gap-2">
+<span class="material-symbols-outlined">analytics</span>
+                    Core Metrics
+                </h3>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-on-surface">Technical Proficiency</span>
+<span class="text-emerald-glow font-bold">99/100</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow" style="width: 99%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-on-surface">Strategic Leadership</span>
+<span class="text-prestige-gold font-bold">95/100</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-prestige-gold" style="width: 95%"></div>
+</div>
+</div>
+<div class="p-4 bg-surface-container-low rounded-lg border border-glass">
+<p class="text-label-sm text-on-surface-variant leading-relaxed">
+                            "Marcus demonstrates an exceptional grasp of distributed systems at hyperscale. His background at AWS and Microsoft provides a rare dual-perspective on cloud infrastructure."
+                        </p>
+<div class="mt-2 flex items-center gap-2">
+<div class="w-4 h-4 bg-emerald-glow rounded-full"></div>
+<span class="text-xs font-bold text-emerald-glow">Top 1% Global Talent</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Professional Experience -->
+<div class="col-span-12 lg:col-span-5 glass-card rounded-xl p-8">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">history</span>
+                    Executive Experience
+                </h3>
+<div class="space-y-8 relative before:absolute before:left-3 before:top-4 before:bottom-0 before:w-px before:bg-glass">
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 bg-emerald-glow rounded-full flex items-center justify-center border-4 border-background">
+<span class="material-symbols-outlined text-[12px] text-on-primary font-bold">check</span>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-on-surface font-bold text-lg">Principal Solutions Architect</h4>
+<p class="text-emerald-glow font-label-sm uppercase">Amazon Web Services (AWS)</p>
+</div>
+<span class="text-on-surface-variant text-sm">2018 - Present</span>
+</div>
+<p class="text-on-surface-variant mt-2 text-sm">Led the architectural design for Tier-1 financial service clients, migrating legacy mainframes to a serverless, multi-region AWS footprint. Scaled infrastructure supporting 10M+ daily transactions.</p>
+</div>
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 bg-surface-container-highest rounded-full border-4 border-background"></div>
+<div class="flex justify-between items-start">
+<div>
+<h4 class="text-on-surface font-bold text-lg">Senior Systems Engineer</h4>
+<p class="text-on-surface-variant font-label-sm uppercase">Microsoft</p>
+</div>
+<span class="text-on-surface-variant text-sm">2014 - 2018</span>
+</div>
+<p class="text-on-surface-variant mt-2 text-sm">Core contributor to Azure Kubernetes Service (AKS) networking stack. Optimized VPC peering performance by 30% for high-throughput enterprise workloads.</p>
+</div>
+</div>
+</div>
+<!-- Technical Stack -->
+<div class="col-span-12 lg:col-span-3 glass-card rounded-xl p-8">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">terminal</span>
+                    Tech Stack
+                </h3>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 rounded-lg text-sm font-bold">AWS</span>
+<span class="px-4 py-2 bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 rounded-lg text-sm font-bold">Kubernetes</span>
+<span class="px-4 py-2 bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 rounded-lg text-sm font-bold">Terraform</span>
+<span class="px-4 py-2 bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 rounded-lg text-sm font-bold">Go</span>
+<span class="px-4 py-2 bg-emerald-glow/10 text-emerald-glow border border-emerald-glow/20 rounded-lg text-sm font-bold">Cloud Security</span>
+<span class="px-4 py-2 bg-white/5 text-on-surface-variant border border-glass rounded-lg text-sm">Docker</span>
+<span class="px-4 py-2 bg-white/5 text-on-surface-variant border border-glass rounded-lg text-sm">CI/CD</span>
+<span class="px-4 py-2 bg-white/5 text-on-surface-variant border border-glass rounded-lg text-sm">Python</span>
+<span class="px-4 py-2 bg-white/5 text-on-surface-variant border border-glass rounded-lg text-sm">Prometheus</span>
+<span class="px-4 py-2 bg-white/5 text-on-surface-variant border border-glass rounded-lg text-sm">gRPC</span>
+</div>
+<div class="mt-8 pt-8 border-t border-glass">
+<h4 class="text-on-surface-variant text-label-sm uppercase tracking-widest mb-4">Certifications</h4>
+<div class="space-y-3">
+<div class="flex items-center gap-3 text-sm text-on-surface">
+<span class="material-symbols-outlined text-prestige-gold">workspace_premium</span>
+                            AWS Certified Solutions Architect – Professional
+                        </div>
+<div class="flex items-center gap-3 text-sm text-on-surface">
+<span class="material-symbols-outlined text-prestige-gold">workspace_premium</span>
+                            Certified Kubernetes Administrator (CKA)
+                        </div>
+</div>
+</div>
+</div>
+<!-- Deep Dive / Publications -->
+<div class="col-span-12 glass-card rounded-xl overflow-hidden grid md:grid-cols-3">
+<div class="p-8 border-r border-glass flex flex-col justify-between">
+<div>
+<span class="text-emerald-glow font-label-sm uppercase block mb-2">Executive Summary</span>
+<h4 class="text-xl font-bold mb-4">Infrastructure as a Competitive Advantage</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Marcus focuses on transforming cloud costs into revenue-generating opportunities by implementing high-efficiency, automated infrastructures that scale with business logic rather than just traffic.
+                        </p>
+</div>
+<a class="text-emerald-glow text-sm font-bold mt-6 inline-flex items-center gap-2 group" href="#">
+                        Download Full Case Study
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="p-8 border-r border-glass bg-white/2">
+<h5 class="text-on-surface-variant text-label-sm uppercase mb-6">Recent Contributions</h5>
+<ul class="space-y-4">
+<li class="flex gap-4">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">article</span>
+</div>
+<div>
+<h6 class="text-sm font-bold text-on-surface">Scaling K8s Beyond 10k Nodes</h6>
+<p class="text-xs text-on-surface-variant">Whitepaper published on IEEE Cloud Computing</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="w-12 h-12 rounded bg-surface-container-highest flex-shrink-0 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant">podcasts</span>
+</div>
+<div>
+<h6 class="text-sm font-bold text-on-surface">The Future of Multi-Cloud Strategy</h6>
+<p class="text-xs text-on-surface-variant">Guest Speaker, Cloud Native Podcast</p>
+</div>
+</li>
+</ul>
+</div>
+<div class="p-8 relative overflow-hidden flex flex-col items-center justify-center text-center">
+<div class="absolute inset-0 shimmer opacity-20"></div>
+<span class="material-symbols-outlined text-5xl text-prestige-gold mb-4" style="font-variation-settings: 'FILL' 1;">award_star</span>
+<h4 class="text-lg font-bold text-on-surface mb-2">Elite Status Active</h4>
+<p class="text-xs text-on-surface-variant">Marcus has been vetted through our 5-stage technical and leadership evaluation program.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-glass py-stack-md mt-stack-lg">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center px-margin-x gap-4">
+<div class="flex items-center gap-4">
+<span class="font-title-lg text-title-lg text-emerald-glow">Hire Remotely Elite</span>
+<span class="text-on-surface-variant text-label-sm">© 2024. All rights reserved.</span>
+</div>
+<div class="flex gap-gutter">
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Elite Standards</a>
+<a class="text-on-surface-variant font-label-sm hover:text-prestige-gold transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+<!-- Interaction Script -->
+<script>
+        // Simple scale effect for cards on hover
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+                card.style.transition = 'transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0px)';
+            });
+        });
+    </script>
+</body></html>

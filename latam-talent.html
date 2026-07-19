@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Elite LATAM Talent | Hire Remotely Elite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#e9c349",
+                    "surface-container": "#1f1f1f",
+                    "tertiary-container": "#ff9587",
+                    "text-muted": "#617798",
+                    "surface-glass": "rgba(255, 255, 255, 0.05)",
+                    "on-background": "#e2e2e2",
+                    "secondary-container": "#af8d11",
+                    "surface-variant": "#353535",
+                    "surface-container-high": "#2a2a2a",
+                    "prestige-gold": "#D4AF37",
+                    "surface-dim": "#131313",
+                    "tertiary-fixed": "#ffdad5",
+                    "primary": "#6ee591",
+                    "secondary-fixed": "#ffe088",
+                    "on-surface": "#e2e2e2",
+                    "on-error": "#690005",
+                    "on-surface-variant": "#bdcabc",
+                    "primary-fixed-dim": "#66dd8b",
+                    "on-error-container": "#ffdad6",
+                    "surface-bright": "#393939",
+                    "inverse-primary": "#006d36",
+                    "surface-tint": "#66dd8b",
+                    "primary-fixed": "#83fba5",
+                    "border-glass": "rgba(255, 255, 255, 0.12)",
+                    "on-tertiary-container": "#782b23",
+                    "inverse-surface": "#e2e2e2",
+                    "surface-container-lowest": "#0e0e0e",
+                    "on-primary": "#003919",
+                    "surface": "#131313",
+                    "emerald-glow": "#50C878",
+                    "surface-container-low": "#1b1b1b",
+                    "on-primary-container": "#005025",
+                    "outline": "#879487",
+                    "background": "#131313",
+                    "error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#574500",
+                    "on-primary-fixed-variant": "#005227",
+                    "on-tertiary-fixed-variant": "#7b2e25",
+                    "on-primary-fixed": "#00210c",
+                    "on-secondary-fixed": "#241a00",
+                    "inverse-on-surface": "#303030",
+                    "on-tertiary": "#5d1811",
+                    "surface-container-highest": "#353535",
+                    "tertiary-fixed-dim": "#ffb4a9",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-tertiary-fixed": "#3f0302",
+                    "outline-variant": "#3e4a3f",
+                    "error": "#ffb4ab",
+                    "on-secondary-container": "#342800",
+                    "tertiary": "#ffbeb5",
+                    "on-secondary": "#3c2f00",
+                    "primary-container": "#50c878"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "stack-lg": "48px",
+                    "margin-x": "64px",
+                    "stack-md": "24px",
+                    "gutter": "32px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "label-sm": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "title-lg": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.1);
+        }
+        .emerald-glow-text {
+            color: #50C878;
+            text-shadow: 0 0 15px rgba(80, 200, 120, 0.4);
+        }
+        .prestige-border {
+            border: 1px solid #D4AF37;
+        }
+        .mesh-bg {
+            background-color: #0e0e0e;
+            background-image: 
+                radial-gradient(at 0% 0%, hsla(145, 54%, 25%, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, hsla(47, 60%, 25%, 0.1) 0px, transparent 50%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-emerald-glow/30">
+<!-- TopNavBar -->
+<header class="bg-surface-glass backdrop-blur-xl border-b border-glass shadow-2xl fixed top-0 w-full z-50">
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+</header>
+<main class="mesh-bg pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden px-margin-x py-stack-lg max-w-container-max mx-auto">
+<div class="absolute inset-0 z-0">
+</div>
+<div class="relative z-10 grid lg:grid-cols-2 gap-gutter items-center">
+<div class="max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card border-emerald-glow/30 mb-stack-md">
+<span class="w-2 h-2 rounded-full bg-emerald-glow animate-pulse"></span>
+<span class="text-emerald-glow font-label-sm text-label-sm tracking-widest uppercase">Latin American Hubs</span>
+</div>
+<h1 class="font-display-lg text-display-lg mb-6 leading-[1.1]">
+                        Elite LATAM Talent: <span class="emerald-glow-text">High-Impact, Same Timezone.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md leading-relaxed">
+                        Access the top 1% of software engineers, data scientists, and product leaders across Latin America. Seamless collaboration with North American teams without the 12-hour offset.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-emerald-glow text-[#000000] px-8 py-4 rounded-lg font-bold text-lg hover:shadow-[0_0_30px_rgba(80,200,120,0.5)] transition-all">Start Hiring</button>
+<button class="border-2 border-prestige-gold text-prestige-gold px-8 py-4 rounded-lg font-bold text-lg hover:bg-prestige-gold/10 transition-all">View Talent Pool</button>
+</div>
+</div>
+<div class="hidden lg:block">
+<div class="glass-card p-6 rounded-2xl prestige-border relative overflow-hidden group">
+<img class="w-full h-[500px] object-cover rounded-xl transition-transform duration-700 group-hover:scale-105" data-alt="A professional portrait of a senior software engineer from Brazil working in a sleek, high-tech home office with floor-to-ceiling windows overlooking a modern city skyline. The room is styled with deep obsidian surfaces, emerald green accent lighting, and premium hardware. The mood is sophisticated, elite, and focused, reflecting a luxury dark-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdt0l8Te6tWn6gzoobqfUXGlGZAFNU-wxX1HzvXM84qfQZUCJ18urHFsiCmslKFUqSpuVpbuM2KjO07iA4hyVoZ_x_PZJdxR2p8V9pf3cX5yzwsyJLdInL5txYhKjAEJIdKaDeU3lKDiKX7jfi3SJWcv42ZOH6lda4HGOYiz5kmbXC8zqYMDmhJy1u7AXb1YE3klXTP4RzQZhmKRHj-qUG5Iw0Iy-pcyEltRsPVO16c9Eg5w3Xp_o"/>
+<div class="absolute bottom-10 left-10 glass-card p-4 rounded-lg">
+<p class="text-prestige-gold font-bold">Verified Elite</p>
+<p class="text-on-surface text-sm">Sr. Distributed Systems Engineer</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Timezone Advantage -->
+<section class="py-stack-lg px-margin-x max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-stack-lg gap-8">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg mb-4">The Timezone Advantage</h2>
+<p class="text-on-surface-variant text-body-lg">Collaboration shouldn't happen at 3 AM. Our LATAM network shares your business hours, ensuring real-time synergy.</p>
+</div>
+<div class="glass-card px-6 py-4 rounded-xl flex items-center gap-6">
+<div class="text-center">
+<span class="block text-emerald-glow font-bold text-3xl">0-3h</span>
+<span class="text-xs uppercase tracking-tighter opacity-70">Difference</span>
+</div>
+<div class="w-px h-10 bg-glass"></div>
+<div class="text-center">
+<span class="block text-on-surface font-bold text-3xl">100%</span>
+<span class="text-xs uppercase tracking-tighter opacity-70">Overlap</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Location Cards -->
+<div class="glass-card p-8 rounded-2xl group hover:border-emerald-glow/50 transition-all cursor-default">
+<span class="material-symbols-outlined text-emerald-glow text-4xl mb-4">schedule</span>
+<h3 class="text-title-lg font-bold mb-2">Brazil</h3>
+<p class="text-on-surface-variant text-sm mb-4">UTC-3 (Brasília)</p>
+<div class="h-1 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow w-full"></div>
+</div>
+<p class="mt-4 text-xs font-bold text-emerald-glow">DIRECT OVERLAP WITH EST</p>
+</div>
+<div class="glass-card p-8 rounded-2xl group hover:border-emerald-glow/50 transition-all cursor-default">
+<span class="material-symbols-outlined text-emerald-glow text-4xl mb-4">schedule</span>
+<h3 class="text-title-lg font-bold mb-2">Mexico</h3>
+<p class="text-on-surface-variant text-sm mb-4">UTC-6 (Mexico City)</p>
+<div class="h-1 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow w-[90%]"></div>
+</div>
+<p class="mt-4 text-xs font-bold text-emerald-glow">MATCHES CST / MST</p>
+</div>
+<div class="glass-card p-8 rounded-2xl group hover:border-emerald-glow/50 transition-all cursor-default">
+<span class="material-symbols-outlined text-emerald-glow text-4xl mb-4">schedule</span>
+<h3 class="text-title-lg font-bold mb-2">Colombia</h3>
+<p class="text-on-surface-variant text-sm mb-4">UTC-5 (Bogotá)</p>
+<div class="h-1 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow w-full"></div>
+</div>
+<p class="mt-4 text-xs font-bold text-emerald-glow">IDENTICAL TO EST</p>
+</div>
+<div class="glass-card p-8 rounded-2xl group hover:border-emerald-glow/50 transition-all cursor-default">
+<span class="material-symbols-outlined text-emerald-glow text-4xl mb-4">schedule</span>
+<h3 class="text-title-lg font-bold mb-2">Argentina</h3>
+<p class="text-on-surface-variant text-sm mb-4">UTC-3 (Buenos Aires)</p>
+<div class="h-1 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-emerald-glow w-[95%]"></div>
+</div>
+<p class="mt-4 text-xs font-bold text-emerald-glow">MINIMAL EST OFFSET</p>
+</div>
+</div>
+</section>
+<!-- Regional Excellence Spotlight (Bento Grid) -->
+<section class="py-stack-lg px-margin-x max-w-container-max mx-auto">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg text-center">Regional Excellence Hubs</h2>
+<div class="grid grid-cols-1 md:grid-cols-12 md:grid-rows-2 gap-gutter h-auto md:h-[800px]">
+<!-- Guadalajara -->
+<div class="md:col-span-7 md:row-span-1 glass-card rounded-2xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="A panoramic view of Guadalajara's tech district at dusk. The image showcases modern architectural buildings made of glass and steel, with glowing green and gold lights reflecting on sleek surfaces. The lighting is low-key and professional, embodying a high-end dark-mode tech atmosphere. High contrast and premium clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFLtcPeHyv--TZVFbQC2D4nP-WYZZXV72JvLz94QWQ1g_a_b55EkTwR4jHljOgQeiuPLWhwAdhbyiTjdWMYeyCg17jrG53hMBlaceTQ6NwhdU1u8DyXAt2U3KbmewkdwRrEWYQgYhudpm3qdvj8MIet-O_KdxCR7MY7vW3fEkGqpgJeTmds2dLDCQO9S6mejRT6zXUGq1cjeD2GXzn6rJ0iKLqT0kvoBCy66oW1V2wy7SIUio8JH0"/>
+<div class="relative z-20 p-8 flex flex-col h-full justify-end">
+<h3 class="font-headline-md text-headline-md text-white mb-2">Guadalajara</h3>
+<p class="text-emerald-glow font-bold uppercase tracking-widest text-sm mb-2">Engineering Powerhouse</p>
+<p class="text-on-surface-variant max-w-md">A Silicon Valley peer for high-concurrency architecture, home to the region's most sophisticated backend and cloud infrastructure experts.</p>
+</div>
+</div>
+<!-- Medellín -->
+<div class="md:col-span-5 md:row-span-2 glass-card rounded-2xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="A futuristic office interior in Medellín, Colombia, featuring lush indoor greenery integrated with high-tech workstations. The design uses dark obsidian materials, warm gold lighting accents, and glass walls with blurred reflections of the city. The mood is innovative, vibrant, and high-performance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB20Q8WyYNnjJvMXS4pagOnPfPV7I9ryblaM3IVFndHCm-jMNd9bp7nZ3zoB2XSH7kVcbP0btvuV-Ks5XxrRqyYy2NkdiXnfugutevSLzoK2MgA_nwB3vEWNxtt9X6YTuJn1JDe-bimWTxljqUb-MKcy-hojc3W2odyZfnKYyuHuB0-33r_dlzp8l3_PExNhYJg6sYS9MTttT53x9gKFfUHgH5nlvqLcmdTk9ZYgFaXjZSjzJeyUvM"/>
+<div class="relative z-20 p-8 flex flex-col h-full justify-end">
+<h3 class="font-headline-md text-headline-md text-white mb-2">Medellín</h3>
+<p class="text-emerald-glow font-bold uppercase tracking-widest text-sm mb-2">Innovation Hub</p>
+<p class="text-on-surface-variant">A global epicenter for AI-driven innovation and disruptive software engineering, fueled by a world-class technical ecosystem.</p>
+</div>
+</div>
+<!-- Buenos Aires -->
+<div class="md:col-span-7 md:row-span-1 glass-card rounded-2xl overflow-hidden relative group">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="A sophisticated design studio in Buenos Aires with large industrial windows and minimal luxury decor. Creative professionals are seen in silhouette against a golden sunset, working on high-resolution displays. The color palette is dominated by deep blacks, charcoal greys, and prestige gold highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ3LLzEgToCIBDbBKeuOBk4hPKm1uxczkplrd0zo-OLpxhE8t_eqQcJAdjft2ZaGHsKR9NZGfMBjjtmCnrR8-ftER5nN6ShTwSi5ZZb59aasneOP32Y-B6Iz3gigv9blVyKv5Nc2F6Fd7Fn3Xjd0BhCxG210ykvX3GXi1P5OyPeSGrde8dVhxSR2J7uQHAIbScJpu9trvINv_CnSyGqZsFi6ip0ormuh2xNl_2inq3h2yLNaBLqyM"/>
+<div class="relative z-20 p-8 flex flex-col h-full justify-end">
+<h3 class="font-headline-md text-headline-md text-white mb-2">Buenos Aires</h3>
+<p class="text-emerald-glow font-bold uppercase tracking-widest text-sm mb-2">Product Design Elite</p>
+<p class="text-on-surface-variant max-w-md">Artistic precision and world-class UX leadership, producing product designers for the world's most demanding tech startups.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Expertise Section -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="px-margin-x max-w-container-max mx-auto">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg mb-4">Specialized Regional Expertise</h2>
+<p class="text-on-surface-variant text-body-lg max-w-2xl mx-auto">We don't just find developers. We source specialists in the fields where LATAM talent consistently outperforms global benchmarks.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="glass-card p-10 rounded-3xl prestige-border">
+<div class="w-14 h-14 bg-emerald-glow/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-emerald-glow text-3xl">terminal</span>
+</div>
+<h4 class="text-title-lg font-bold mb-4">Deep-Tech Engineering</h4>
+<p class="text-on-surface-variant">Systems architects and backend specialists proficient in Rust, Go, and high-concurrency Java environments.</p>
+<ul class="mt-6 space-y-3">
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-emerald-glow text-sm">check_circle</span> Scalable Architectures</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-emerald-glow text-sm">check_circle</span> Cloud Infrastructure</li>
+</ul>
+</div>
+<div class="glass-card p-10 rounded-3xl border-glass">
+<div class="w-14 h-14 bg-emerald-glow/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-emerald-glow text-3xl">neurology</span>
+</div>
+<h4 class="text-title-lg font-bold mb-4">AI Specialists</h4>
+<p class="text-on-surface-variant">Machine learning engineers and data scientists trained in the region's elite technical universities.</p>
+<ul class="mt-6 space-y-3">
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-emerald-glow text-sm">check_circle</span> LLM Fine-tuning</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-emerald-glow text-sm">check_circle</span> Predictive Modeling</li>
+</ul>
+</div>
+<div class="glass-card p-10 rounded-3xl border-glass">
+<div class="w-14 h-14 bg-emerald-glow/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-emerald-glow text-3xl">account_balance</span>
+</div>
+<h4 class="text-title-lg font-bold mb-4">FinTech Experts</h4>
+<p class="text-on-surface-variant">Experts in blockchain, digital payments, and secure banking protocols from the world's most active FinTech market.</p>
+<ul class="mt-6 space-y-3">
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-emerald-glow text-sm">check_circle</span> Secure Ledger Systems</li>
+<li class="flex items-center gap-2 text-sm"><span class="material-symbols-outlined text-emerald-glow text-sm">check_circle</span> Payment Gateways</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Elite Vetting Process -->
+<section class="py-stack-lg px-margin-x max-w-container-max mx-auto relative overflow-hidden">
+<div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-emerald-glow/5 rounded-full blur-3xl"></div>
+<div class="grid lg:grid-cols-2 gap-stack-lg items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-6">The 4-Stage Vetting Protocol</h2>
+<p class="text-on-surface-variant text-body-lg mb-stack-md">Every candidate in our LATAM network undergoes a rigorous assessment that filters for technical mastery, communication precision, and cultural synergy.</p>
+<div class="space-y-6">
+<div class="flex gap-6 items-start">
+<div class="flex-shrink-0 w-12 h-12 glass-card rounded-full flex items-center justify-center font-bold text-emerald-glow border-emerald-glow/30">01</div>
+<div>
+<h5 class="font-bold text-title-lg mb-1">Prestige Screening</h5>
+<p class="text-sm text-on-surface-variant">Deep-dive into professional history and elite portfolio review.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="flex-shrink-0 w-12 h-12 glass-card rounded-full flex items-center justify-center font-bold text-emerald-glow border-emerald-glow/30">02</div>
+<div>
+<h5 class="font-bold text-title-lg mb-1">Algorithmic Challenge</h5>
+<p class="text-sm text-on-surface-variant">Live coding and complex problem-solving under pressure.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="flex-shrink-0 w-12 h-12 glass-card rounded-full flex items-center justify-center font-bold text-emerald-glow border-emerald-glow/30">03</div>
+<div>
+<h5 class="font-bold text-title-lg mb-1">Communication Audit</h5>
+<p class="text-sm text-on-surface-variant">Near-native English fluency and collaborative soft-skills assessment.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="flex-shrink-0 w-12 h-12 glass-card rounded-full flex items-center justify-center font-bold text-emerald-glow border-emerald-glow/30">04</div>
+<div>
+<h5 class="font-bold text-title-lg mb-1">Elite Placement</h5>
+<p class="text-sm text-on-surface-variant">Final review by our domain-specific expert committee.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="glass-card p-2 rounded-2xl">
+<img class="rounded-xl w-full" data-alt="A modern, high-contrast digital interface showing candidate assessment data with glowing emerald line charts and gold-rimmed badges. The screen is being reviewed by a professional in a dimly lit, luxury office environment. The style is ultra-modern, glassmorphic, and clean, emphasizing trust and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsT91eRylDME8VhFyILwNa66D2gLfeCwJwasIpac935WCSAJpVJjS4PTxenzi0IvUD36bt94SEc7p9YUmD3W7rQBDv9zorwCldq-ePAAI8U_FWZYup_UZaREPG9VpOnAHZWwyTgqj98KIf9T5SUW5qti0EoLZsCsp3EcVGoFMEzHJVIxDwPkxH_J-Uv5TJSYw4fUcTkebe0BYp3kfUVdpAf6XBNuIx2QSdmsxA4cHc6_3-OeB9pS4"/>
+</div>
+<div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-xl border-emerald-glow/40 shadow-emerald-glow/20 shadow-2xl">
+<p class="text-3xl font-bold text-emerald-glow">1%</p>
+<p class="text-xs uppercase tracking-widest text-on-surface-variant">Acceptance Rate</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-stack-lg px-margin-x max-w-container-max mx-auto text-center">
+<div class="glass-card py-20 px-8 rounded-[40px] relative overflow-hidden prestige-border">
+<div class="absolute inset-0 z-0">
+</div>
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-lg mb-6">Scale Your Team with LATAM Elite</h2>
+<p class="text-on-surface-variant text-body-lg mb-10 max-w-xl mx-auto">Skip the hiring overhead and tap into the premier talent engine of South and Central America today.</p>
+<button class="bg-emerald-glow text-[#000000] px-12 py-5 rounded-xl font-bold text-xl hover:shadow-[0_0_40px_rgba(80,200,120,0.6)] transition-all transform hover:-translate-y-1">Hire Talent</button>
+<p class="mt-8 text-on-surface-variant text-sm flex items-center justify-center gap-4">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-emerald-glow text-base">verified</span> No Hiring Fees</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-emerald-glow text-base">verified</span> 48h Matching</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-emerald-glow text-base">verified</span> 14-Day Trial</span>
+</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-glass mt-stack-lg">
+<div class="w-full py-stack-lg px-margin-x flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto">
+<div class="mb-6 md:mb-0 text-center md:text-left">
+<span class="font-display-lg text-headline-md text-prestige-gold block mb-2">Hire Remotely Elite</span>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">Connecting visionary companies with the world's most elite technical talent.</p>
+</div>
+<div class="flex flex-col items-center md:items-end gap-6">
+<div class="flex gap-8">
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow underline transition-all" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow underline transition-all" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow underline transition-all" href="#">Contact Support</a>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 Hire Remotely Elite. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions and subtle scroll effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(section);
+            });
+        });
+    </script>
+</body></html>

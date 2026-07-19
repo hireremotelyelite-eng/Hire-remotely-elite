@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SE Asia Talent | Hire Remotely Elite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#353535",
+                    "on-secondary-fixed": "#241a00",
+                    "text-muted": "#617798",
+                    "on-surface-variant": "#bdcabc",
+                    "prestige-gold": "#D4AF37",
+                    "surface-glass": "rgba(255, 255, 255, 0.05)",
+                    "background": "#131313",
+                    "secondary-container": "#af8d11",
+                    "surface": "#131313",
+                    "on-secondary-fixed-variant": "#574500",
+                    "secondary": "#e9c349",
+                    "surface-tint": "#66dd8b",
+                    "on-surface": "#e2e2e2",
+                    "border-glass": "rgba(255, 255, 255, 0.12)",
+                    "tertiary-container": "#ff9587",
+                    "on-primary": "#003919",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-low": "#1b1b1b",
+                    "primary-fixed-dim": "#66dd8b",
+                    "on-secondary-container": "#342800",
+                    "tertiary-fixed": "#ffdad5",
+                    "on-primary-fixed": "#00210c",
+                    "on-tertiary-fixed-variant": "#7b2e25",
+                    "surface-container": "#1f1f1f",
+                    "surface-dim": "#131313",
+                    "on-background": "#e2e2e2",
+                    "primary-container": "#50c878",
+                    "on-tertiary": "#5d1811",
+                    "inverse-surface": "#e2e2e2",
+                    "error": "#ffb4ab",
+                    "primary-fixed": "#83fba5",
+                    "on-primary-fixed-variant": "#005227",
+                    "on-tertiary-fixed": "#3f0302",
+                    "tertiary": "#ffbeb5",
+                    "tertiary-fixed-dim": "#ffb4a9",
+                    "inverse-on-surface": "#303030",
+                    "inverse-primary": "#006d36",
+                    "outline": "#879487",
+                    "secondary-fixed": "#ffe088",
+                    "on-tertiary-container": "#782b23",
+                    "on-secondary": "#3c2f00",
+                    "error-container": "#93000a",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-primary-container": "#005025",
+                    "surface-bright": "#393939",
+                    "on-error-container": "#ffdad6",
+                    "primary": "#6ee591",
+                    "on-error": "#690005",
+                    "surface-container-high": "#2a2a2a",
+                    "outline-variant": "#3e4a3f",
+                    "emerald-glow": "#50C878",
+                    "surface-container-highest": "#353535"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "24px",
+                    "margin-x": "64px",
+                    "stack-lg": "48px",
+                    "gutter": "32px",
+                    "container-max": "1280px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "title-lg": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "label-sm": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        .glass-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.1) 50%, rgba(255,255,255,0) 100%);
+        }
+        .emerald-glow-text {
+            color: #50C878;
+            text-shadow: 0 0 15px rgba(80, 200, 120, 0.3);
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+        }
+        .active-nav {
+            color: #50C878;
+            font-weight: 700;
+            border-bottom: 2px solid #50C878;
+            padding-bottom: 4px;
+        }
+    </style>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden">
+
+<div class="max-w-container-max mx-auto px-margin-x w-full relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-stack-md">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-glow/10 border border-emerald-glow/20 text-emerald-glow font-label-sm text-label-sm uppercase tracking-widest">
+                        High-Growth Frontier
+                    </div>
+<h1 class="font-display-lg text-display-lg text-on-surface leading-tight">
+                        Scale at the Speed of <span class="emerald-glow-text">SE Asia Innovation.</span>
+</h1>
+<p class="text-on-surface-variant font-body-lg text-body-lg max-w-xl">
+                        Unlock elite engineering and operational talent across Singapore, Ho Chi Minh City, and Jakarta. Leverage cost-effective scaling without compromising on high-end tech excellence.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="px-8 py-4 bg-emerald-glow text-black font-bold font-title-lg text-title-lg rounded-xl flex items-center gap-3 hover:shadow-[0_0_30px_rgba(80,200,120,0.5)] transition-all">
+                            Scale with SE Asia Elite
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="relative hidden lg:block">
+<div class="glass-card p-4 rounded-3xl border-prestige-gold/30">
+<img class="rounded-2xl w-full aspect-[4/3] object-cover" data-alt="A cinematic, high-end photograph of a futuristic Singapore skyline at dusk, with glowing emerald lights reflecting off glass skyscrapers. The image captures the essence of a modern, elite tech hub with professional, sleek aesthetics. Deep obsidian shadows contrast with vibrant green and gold accents to maintain a luxury dark-mode brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcw69oBUh13yfe-0xBlqKqIsT8A587hks7S0ajC9pku9FMT_7bOETTlQ9P-jBXpPLxCXAkN_93PQ9KMbOa9jimpQEs7OnaznrmGl5wR5VjPnRIhNkyEgBY0_EpP_ENChD66rDhv6n9bx83hZr-j2kqUu3BobgpXOrqSxFAc9Ah2J_eC_TmRzFJmitKuAqOqn--sS6HttbP-HiGM4MfKx6YsJNWfcWi1_XXBjak8Wer61P78h7Qzus"/>
+<div class="absolute -bottom-6 -left-6 glass-card p-6 rounded-2xl max-w-[200px]">
+<p class="text-emerald-glow font-bold text-title-lg font-title-lg">24/7</p>
+<p class="text-on-surface-variant text-label-sm font-label-sm">Operational Global Coverage</p>
+</div>
+<div class="absolute -top-6 -right-6 glass-card p-6 rounded-2xl max-w-[220px]">
+<p class="text-prestige-gold font-bold text-title-lg font-title-lg">Elite Tier</p>
+<p class="text-on-surface-variant text-label-sm font-label-sm">Verified Talent Hubs</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The SE Asia Advantage -->
+<section class="py-stack-lg bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-x">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg mb-4">Strategic Advantage</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto font-body-md text-body-md">
+                        The SE Asia corridor isn't just about cost-efficiency; it's about accessing the world's fastest-growing innovation pipeline.
+                    </p>
+</div>
+<div class="grid md:grid-cols-3 gap-gutter">
+<div class="glass-card p-stack-md rounded-2xl border-glass">
+<span class="material-symbols-outlined text-emerald-glow text-4xl mb-4">rocket_launch</span>
+<h3 class="font-title-lg text-title-lg mb-2">High-Growth Innovation</h3>
+<p class="text-on-surface-variant font-body-md text-body-md">Access talent embedded in hyper-growth markets, bringing a "scale-up" mentality to your global team.</p>
+</div>
+<div class="glass-card p-stack-md rounded-2xl border-glass">
+<span class="material-symbols-outlined text-emerald-glow text-4xl mb-4">account_balance_wallet</span>
+<h3 class="font-title-lg text-title-lg mb-2">Cost-Effective Scaling</h3>
+<p class="text-on-surface-variant font-body-md text-body-md">Optimize your capital expenditure with premium talent at sustainable regional rates, maximizing ROI.</p>
+</div>
+<div class="glass-card p-stack-md rounded-2xl border-glass">
+<span class="material-symbols-outlined text-emerald-glow text-4xl mb-4">schedule</span>
+<h3 class="font-title-lg text-title-lg mb-2">24/7 Operations</h3>
+<p class="text-on-surface-variant font-body-md text-body-md">Utilize regional time zones to establish a "follow-the-sun" development and support cycle.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Regional Excellence Hubs (Bento Grid) -->
+<section class="py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-x">
+<h2 class="font-headline-lg text-headline-lg mb-stack-lg">Regional Excellence Hubs</h2>
+<div class="bento-grid">
+<!-- Singapore -->
+<div class="col-span-12 md:col-span-7 glass-card rounded-3xl p-8 relative min-h-[400px] flex flex-col justify-end group">
+<div class="absolute inset-0 z-0 opacity-40 group-hover:opacity-60 transition-opacity">
+<div class="w-full h-full bg-cover bg-center" data-alt="A sophisticated wide shot of a Singapore corporate office interior, featuring sleek minimalist glass furniture and large windows overlooking the Marina Bay Sands area. The lighting is cold and professional with emerald green accents in the decor. This visual represents a premium global tech headquarters for elite remote talent management." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuASP_GQO8-MdBwsZhKlQ6QshqXt_RfoZfYdSPHv8Kpf27YSi1GAqP-Lm6n2DWx16WDVeYnV90QGY9d-RtRNMFPQXM3gb5R2pqDgQwR5VoJkJTSrYhSSghgS_KlrZEyHqhzoYaOD_Ayq-cumxkLLghXTACKg2qE0VkgVSOXTgFMQYNeCa6KR_Eq3cMnlqM0VfVGgSnghb05rxhMvE7A0b1TIX76JuJNV7xlYEprd8r2pLFsGdT0iq4w')"></div>
+</div>
+<div class="relative z-10 bg-black/40 backdrop-blur-md p-6 rounded-2xl border border-glass">
+<h3 class="font-headline-md text-headline-md text-emerald-glow">Singapore</h3>
+<p class="font-title-lg text-title-lg mb-2">Global Tech HQ &amp; Fintech Excellence</p>
+<p class="text-on-surface-variant font-body-md text-body-md">The strategic bridge for CTOs and Engineering Leaders. Home to top-tier system architects and high-frequency trading experts.</p>
+</div>
+</div>
+<!-- Ho Chi Minh -->
+<div class="col-span-12 md:col-span-5 glass-card rounded-3xl p-8 flex flex-col items-center justify-center text-center border-emerald-glow/20">
+<span class="material-symbols-outlined text-emerald-glow text-6xl mb-6">smartphone</span>
+<h3 class="font-headline-md text-headline-md mb-2">Ho Chi Minh City</h3>
+<p class="font-title-lg text-title-lg text-on-surface mb-4">Mobile &amp; Web Dev Powerhouse</p>
+<div class="flex flex-wrap justify-center gap-2">
+<span class="px-3 py-1 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm">React Native</span>
+<span class="px-3 py-1 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm">Golang</span>
+<span class="px-3 py-1 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm">Swift</span>
+</div>
+</div>
+<!-- Jakarta -->
+<div class="col-span-12 md:col-span-5 glass-card rounded-3xl p-8 border-prestige-gold/20 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-prestige-gold">Jakarta</h3>
+<p class="font-title-lg text-title-lg mt-2">Scale-up Operations &amp; Logistics</p>
+</div>
+<p class="text-on-surface-variant font-body-md text-body-md mt-4">
+                            Operational experts specialized in managing complex marketplace dynamics and logistics platforms for the world's largest archipelagic market.
+                        </p>
+<div class="mt-6 flex items-center gap-2 text-emerald-glow font-bold">
+<span>View Operations Talent</span>
+<span class="material-symbols-outlined">trending_flat</span>
+</div>
+</div>
+<!-- Rapidly Growing Pool -->
+<div class="col-span-12 md:col-span-7 glass-card rounded-3xl p-8 overflow-hidden relative">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-md text-headline-md">Rapidly Growing Talent Pool</h3>
+<p class="text-on-surface-variant mt-2">Accessing 50,000+ vetted professionals quarterly.</p>
+</div>
+<div class="text-emerald-glow text-right">
+<p class="text-4xl font-bold">+18%</p>
+<p class="text-label-sm">YoY Growth</p>
+</div>
+</div>
+<div class="mt-8 h-32 flex items-end gap-2">
+<div class="flex-1 bg-emerald-glow/10 h-1/4 rounded-t-lg"></div>
+<div class="flex-1 bg-emerald-glow/20 h-2/4 rounded-t-lg"></div>
+<div class="flex-1 bg-emerald-glow/40 h-3/4 rounded-t-lg"></div>
+<div class="flex-1 bg-emerald-glow/60 h-2/4 rounded-t-lg"></div>
+<div class="flex-1 bg-emerald-glow/80 h-full rounded-t-lg"></div>
+<div class="flex-1 bg-emerald-glow h-4/5 rounded-t-lg shadow-[0_0_15px_rgba(80,200,120,0.5)]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Specialized Expertise -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-x">
+<div class="flex flex-col md:flex-row justify-between items-end mb-stack-lg gap-6">
+<div>
+<h2 class="font-headline-lg text-headline-lg">Specialized Expertise</h2>
+<p class="text-on-surface-variant mt-2">Domain-specific mastery for complex technological ecosystems.</p>
+</div>
+<div class="flex gap-4">
+<span class="px-4 py-2 border border-glass rounded-full text-label-sm font-label-sm">Curated Elite</span>
+<span class="px-4 py-2 border border-glass rounded-full text-label-sm font-label-sm">Domain Verified</span>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- AI -->
+<div class="group cursor-pointer">
+<div class="glass-card p-8 rounded-2xl h-full border-glass hover:border-emerald-glow transition-all duration-500">
+<div class="w-12 h-12 rounded-xl bg-emerald-glow/10 flex items-center justify-center text-emerald-glow mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<h3 class="font-title-lg text-title-lg mb-3">AI Implementation</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6">NLP specialists and data engineers focused on practical LLM deployment and custom model fine-tuning.</p>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface"><span class="material-symbols-outlined text-emerald-glow text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> Vector Databases</li>
+<li class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface"><span class="material-symbols-outlined text-emerald-glow text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> RAG Architecture</li>
+</ul>
+</div>
+</div>
+<!-- Web3 -->
+<div class="group cursor-pointer">
+<div class="glass-card p-8 rounded-2xl h-full border-glass hover:border-emerald-glow transition-all duration-500">
+<div class="w-12 h-12 rounded-xl bg-emerald-glow/10 flex items-center justify-center text-emerald-glow mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">account_balance</span>
+</div>
+<h3 class="font-title-lg text-title-lg mb-3">Web3 &amp; Blockchain</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6">Elite smart contract developers and DeFi architects operating from Southeast Asia's crypto hubs.</p>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface"><span class="material-symbols-outlined text-emerald-glow text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> Solidity Experts</li>
+<li class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface"><span class="material-symbols-outlined text-emerald-glow text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> Rust / Solana</li>
+</ul>
+</div>
+</div>
+<!-- E-commerce -->
+<div class="group cursor-pointer">
+<div class="glass-card p-8 rounded-2xl h-full border-glass hover:border-emerald-glow transition-all duration-500">
+<div class="w-12 h-12 rounded-xl bg-emerald-glow/10 flex items-center justify-center text-emerald-glow mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">shopping_cart</span>
+</div>
+<h3 class="font-title-lg text-title-lg mb-3">E-commerce Logistics</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6">Engineers specializing in supply chain automation and cross-border commerce infrastructure.</p>
+<ul class="space-y-2">
+<li class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface"><span class="material-symbols-outlined text-emerald-glow text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> Microservices</li>
+<li class="flex items-center gap-2 text-label-sm font-label-sm text-on-surface"><span class="material-symbols-outlined text-emerald-glow text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span> Real-time Tracking</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-32 relative overflow-hidden">
+
+<div class="max-w-container-max mx-auto px-margin-x relative z-10">
+<div class="glass-card rounded-[40px] p-16 border-emerald-glow/30 flex flex-col items-center text-center">
+<h2 class="font-display-lg text-headline-lg md:text-display-lg mb-6 leading-none">Ready to <span class="emerald-glow-text">Accelerate?</span></h2>
+<p class="text-on-surface-variant font-body-lg text-body-lg max-w-2xl mb-10">
+                        Join the elite ranks of global enterprises leveraging Southeast Asia's most sophisticated remote talent network.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-6 w-full justify-center">
+<button class="px-10 py-5 bg-emerald-glow text-black font-bold font-title-lg text-title-lg rounded-full shadow-[0_0_40px_rgba(80,200,120,0.4)] hover:scale-105 transition-all">
+                            Scale with SE Asia Elite
+                        </button>
+<button class="px-10 py-5 border-2 border-prestige-gold text-prestige-gold font-bold font-title-lg text-title-lg rounded-full hover:bg-prestige-gold/10 transition-all">
+                            Talk to a Strategist
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-glass mt-stack-lg py-stack-lg">
+<div class="max-w-container-max mx-auto px-margin-x flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-display-lg text-headline-md text-prestige-gold">Hire Remotely Elite</div>
+<p class="text-on-surface-variant font-label-sm text-label-sm">© 2024 Hire Remotely Elite. All rights reserved.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow transition-all" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow transition-all" href="#">Terms of Service</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow transition-all" href="#">Cookie Policy</a>
+<a class="text-on-surface-variant font-label-sm text-label-sm hover:text-emerald-glow transition-all" href="#">Contact Support</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for glass cards
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>

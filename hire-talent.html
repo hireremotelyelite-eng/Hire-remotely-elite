@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hire Talent | Hire Remotely Elite</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            --glass-border: rgba(255, 255, 255, 0.12);
+            --emerald-glow: #50C878;
+        }
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+            overflow-x: hidden;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+        }
+        .gold-border {
+            border: 1.5px solid #D4AF37;
+        }
+        .emerald-shadow {
+            box-shadow: 0 0 20px rgba(80, 200, 120, 0.2);
+        }
+        .text-glow-emerald {
+            text-shadow: 0 0 15px rgba(80, 200, 120, 0.6);
+        }
+        .transition-standard {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0e0e0e; }
+        ::-webkit-scrollbar-thumb { background: #353535; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #50C878; }
+
+        /* Dropdown Hover Logic */
+        .dropdown:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        .dropdown-menu {
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#0e0e0e",
+                      "on-tertiary-container": "#782b23",
+                      "text-muted": "#617798",
+                      "error-container": "#93000a",
+                      "error": "#ffb4ab",
+                      "on-error": "#690005",
+                      "secondary-fixed-dim": "#e9c349",
+                      "surface-tint": "#66dd8b",
+                      "surface-container-highest": "#353535",
+                      "on-secondary-fixed-variant": "#574500",
+                      "on-background": "#e2e2e2",
+                      "on-surface-variant": "#bdcabc",
+                      "surface-dim": "#131313",
+                      "secondary-container": "#af8d11",
+                      "tertiary-fixed-dim": "#ffb4a9",
+                      "secondary": "#e9c349",
+                      "on-secondary-fixed": "#241a00",
+                      "prestige-gold": "#D4AF37",
+                      "outline": "#879487",
+                      "tertiary": "#ffbeb5",
+                      "secondary-fixed": "#ffe088",
+                      "on-primary-fixed-variant": "#005227",
+                      "tertiary-fixed": "#ffdad5",
+                      "surface": "#131313",
+                      "outline-variant": "#3e4a3f",
+                      "surface-container": "#1f1f1f",
+                      "surface-bright": "#393939",
+                      "surface-container-low": "#1b1b1b",
+                      "on-tertiary-fixed-variant": "#7b2e25",
+                      "on-tertiary": "#5d1811",
+                      "primary-fixed": "#83fba5",
+                      "on-secondary": "#3c2f00",
+                      "primary": "#6ee591",
+                      "on-primary-container": "#005025",
+                      "primary-fixed-dim": "#66dd8b",
+                      "on-primary": "#003919",
+                      "on-tertiary-fixed": "#3f0302",
+                      "background": "#131313",
+                      "inverse-primary": "#006d36",
+                      "border-glass": "rgba(255, 255, 255, 0.12)",
+                      "on-secondary-container": "#342800",
+                      "on-surface": "#e2e2e2",
+                      "tertiary-container": "#ff9587",
+                      "surface-variant": "#353535",
+                      "on-error-container": "#ffdad6",
+                      "inverse-on-surface": "#303030",
+                      "inverse-surface": "#e2e2e2",
+                      "surface-container-high": "#2a2a2a",
+                      "surface-glass": "rgba(255, 255, 255, 0.05)",
+                      "emerald-glow": "#50C878",
+                      "primary-container": "#50c878",
+                      "on-primary-fixed": "#00210c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "stack-md": "24px",
+                      "container-max": "1280px",
+                      "stack-lg": "48px",
+                      "margin-x": "64px",
+                      "gutter": "32px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Playfair Display"],
+                      "display-lg": ["Playfair Display"],
+                      "title-lg": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-sm": ["Inter"],
+                      "headline-lg": ["Playfair Display"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "display-lg": ["72px", {"lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "title-lg": ["20px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+@media (max-width: 640px) {
+  .text-display-lg, .display-lg { font-size: 40px !important; line-height: 46px !important; }
+  .text-headline-lg, .headline-lg { font-size: 28px !important; line-height: 34px !important; }
+  .text-headline-md, .headline-md { font-size: 22px !important; line-height: 28px !important; }
+  .text-title-lg, .title-lg { font-size: 18px !important; line-height: 24px !important; }
+  .text-body-lg, .body-lg { font-size: 16px !important; line-height: 24px !important; }
+  .px-margin-x { padding-left: 20px !important; padding-right: 20px !important; }
+}
+</style>
+</head>
+<body class="font-body-md bg-surface-container-lowest text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20 transition-all duration-300">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<div class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight cursor-pointer">
+            Hire Remotely Elite
+        </div>
+<nav class="fixed top-0 w-full z-50 bg-surface-glass backdrop-blur-md border-b border-glass shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-x h-full">
+<a href="index.html" class="font-headline-md text-headline-md font-bold text-emerald-glow tracking-tight flex items-center gap-2">
+<span class="material-symbols-outlined text-3xl">diamond</span>Hire Remotely Elite
+</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="index.html">Home</a>
+<a class="text-emerald-glow font-bold border-b-2 border-emerald-glow pb-1 font-medium transition-colors" href="hire-talent.html">Hire Talent</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="join-talent-network.html">Join Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="our-network.html">Our Network</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="about-us.html">About Us</a>
+<a class="text-on-surface-variant hover:text-emerald-glow font-medium transition-colors" href="contact-us.html">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<a href="join-talent-network.html" class="hidden lg:block text-on-surface-variant hover:text-emerald-glow font-medium transition-colors">Apply as Freelancer</a>
+<a href="hire-talent.html" class="bg-emerald-glow text-[#000000] font-bold py-2 px-6 rounded-lg hover:shadow-[0_0_20px_rgba(80,200,120,0.5)] transition-all active:scale-95 inline-block">Hire Talent</a>
+</div>
+</div>
+</nav>
+<div class="flex items-center space-x-4">
+<a class="hidden sm:inline-block border border-emerald-glow/40 text-emerald-glow font-bold px-5 py-2 rounded-lg hover:bg-emerald-glow/10 transition-all text-label-sm" href="#">Apply as Freelancer</a>
+<a class="bg-emerald-glow text-surface-container-lowest font-bold px-6 py-2 rounded-lg hover:scale-95 transition-transform emerald-shadow text-label-sm" href="https://tally.so/r/BzgYLQ">Hire Talent</a>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[85vh] flex items-center justify-center overflow-hidden py-24">
+<!-- Abstract Background Glows -->
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-emerald-glow/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-prestige-gold/5 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="relative z-10 max-w-5xl mx-auto px-margin-x text-center">
+<span class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 rounded-full glass-panel border-glass text-prestige-gold font-label-sm tracking-widest uppercase animate-pulse">
+<span class="w-2 h-2 rounded-full bg-prestige-gold"></span>
+                Premium Global Staffing
+            </span>
+<h1 class="font-display-lg text-5xl md:text-display-lg mb-8 leading-[1.1] tracking-tight">
+                Access the World’s <br/>
+<span class="text-emerald-glow text-glow-emerald">Top 1% Remote Talent</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-3xl mx-auto leading-relaxed">
+                Our rigorous multi-stage vetting process ensures you only interview candidates who are ready to drive immediate impact. Transform your operations with elite professionals.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<a class="bg-emerald-glow text-surface-container-lowest font-bold px-10 py-5 rounded-xl hover:scale-105 transition-standard emerald-shadow flex items-center gap-2 group text-lg" href="#request-form">
+                    Submit Hiring Request
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="text-on-surface font-semibold px-10 py-5 rounded-xl border border-glass hover:bg-white/5 transition-standard flex items-center gap-2" href="#">
+                    View Our Verticals
+                </a>
+</div>
+<!-- Trusted By Section -->
+<div class="mt-24">
+<p class="text-label-sm uppercase tracking-[0.3em] text-text-muted mb-8">Trusted by fast-growing startups &amp; enterprises</p>
+<div class="flex flex-wrap justify-center items-center gap-12 opacity-50 grayscale hover:grayscale-0 transition-all duration-700">
+<img alt="Slack" class="h-8 md:h-10 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUpkzeRUHfxr3d4JPLilDVcOR6AvLQ4ja6eC8uAh5vdhr3ciMf-YZRbxn1aum5jmd1xOV5i6rEVn3BU6GMhomyOV7qDsh6aQXFFLLdIpC562zimHSFliBAC1-xclvmvPCSpocLaaFeeZvdUNIixp8yqlpHfSVrRL9926mxOautn4qoyiNkbkk8SyFnDTIjYlse_MXMEHYG59c3edlNIDFK4_1UIkvZQuW1-dPEAnw5hBC8nTPCxH4"/>
+<img alt="Google" class="h-6 md:h-8 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzQDJjnD6jZN1iEN2P7vbgCgV-laKNZH7yRIDDHTAsAJZK050sm9aen19fEZ-lxvt7WrKKR0sTK_PHDEodTDkzrWoI5AgZFJqiIJ6POggBRC67ptyV9JiwAmnW-OQRee6T_6QWiOivEEFh2vtZRBfdse_V63hyJjU-9wPZ1dvJT3rOQMpd-c0HWYPrRLvAHJQSRTmvDKFozb5PPlB79kaW7cQDyriHJEnW5ctCIg1pB9sPku63sps"/>
+<img alt="Airbnb" class="h-8 md:h-10 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiheRc7CP3rGULEWh9vGrrkg8u0tfwg_F_T_wsM6Qf2Fg1n76qPr8O0lAz2PgFb-VuhoCcJ47xI1G2H5sBRdq9MeMnzNS4JP7G-vzpmTM9oO-en15Yf6jGNl6JQhgbaYAfIb8TC54d_BydBKxz1MA1GdF6wIQmg2MJawlkUvI83mMuutTxMNiLqQhhcQBdebwerXAFbwsN5XoVx3ccQ9dlDbCg40Hu6P7Nk2uxsrcyB28uvnmO8v0"/>
+<img alt="OpenAI" class="h-6 md:h-8 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwHJA5dzZkEvIwkZd6o48v4hufrHHbIQ2oUquH9AcaRnvG_PfqLVX44VtA5HIN43IEa7k-lk2BlhnlEccD2K9SKqDAHqiFru6rQme1O9feWXWuxnu-2KOiDwlSDX400FxtxiOqkAV-MZz_S51lon1jb-e83zInofcEopFHxD-d9PtXSec_hKWPBGujFro__teWxzBXqyqCKhDC3sKCwnRWbj2-49Dfehef6mrLWfNM_MmNVPlYqk8"/>
+<img alt="Amazon" class="h-6 md:h-8 invert" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8VQ718yc1gLObTS2_kN9cT3OjUwiIFDfp4ht-H_NuTC1Yx01zSxI-SKYG8DO_7VO-3Mr0WVFXI7Sa6TtNAfszF696USwhBd3qOPvRkiI9MWNtDNu3dE-0RrDqfBbcjByrh00XlGQcvs-ScN3W_zU14iP6HdNVpNKI5uRCVHR5pplIDoMOmWSSJ4lDeMFkPCkyVbKuD_9l4hBH5xgSn4C0mcqP6UlzCVbf8NSGAbjf3KJ4YGia9HE"/>
+</div>
+</div>
+</div>
+</section>
+<!-- The Elite Advantage -->
+<section class="py-stack-lg bg-surface-container-lowest relative">
+<div class="max-w-container-max mx-auto px-margin-x">
+<div class="mb-20 text-center">
+<h2 class="font-headline-lg text-headline-lg mb-4 text-prestige-gold">The Elite Advantage</h2>
+<p class="font-body-md text-lg text-text-muted">Why industry leaders trust us with their critical remote roles.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Vetting Card -->
+<div class="md:col-span-7 lg:col-span-8 glass-panel p-10 lg:p-12 rounded-3xl group hover:border-emerald-glow/50 transition-all duration-500 relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-emerald-glow/5 rounded-full blur-[80px] group-hover:bg-emerald-glow/10 transition-colors"></div>
+<div class="relative z-10">
+<div class="w-14 h-14 rounded-2xl bg-emerald-glow/10 border border-emerald-glow/20 flex items-center justify-center mb-8 text-emerald-glow">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+</div>
+<h3 class="font-headline-md text-3xl lg:text-4xl mb-6">Multi-Stage Rigorous Vetting</h3>
+<p class="font-body-md text-lg text-on-surface-variant leading-relaxed mb-10 max-w-2xl">
+                            Our recruitment process isn't just a screening; it's an assessment of technical prowess, communication mastery, and remote culture fit. Only candidates who pass our AI-assisted testing and human expert interview panel make it to your desk.
+                        </p>
+<div class="flex flex-wrap gap-4">
+<div class="px-5 py-2.5 bg-surface-container-high/50 rounded-xl border border-glass flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-glow text-sm">psychology</span>
+<span class="text-on-surface font-medium">Skill Testing</span>
+</div>
+<div class="px-5 py-2.5 bg-surface-container-high/50 rounded-xl border border-glass flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-glow text-sm">favorite</span>
+<span class="text-on-surface font-medium">Emotional IQ</span>
+</div>
+<div class="px-5 py-2.5 bg-surface-container-high/50 rounded-xl border border-glass flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-glow text-sm">router</span>
+<span class="text-on-surface font-medium">Infrastructure Audit</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Speed Card -->
+<div class="md:col-span-5 lg:col-span-4 glass-panel p-10 lg:p-12 rounded-3xl gold-border relative overflow-hidden flex flex-col justify-between group">
+<div class="absolute top-0 right-0 p-8 opacity-[0.03] group-hover:opacity-[0.07] transition-opacity">
+<span class="material-symbols-outlined text-[180px]">schedule</span>
+</div>
+<div>
+<h3 class="font-title-lg text-2xl mb-6 text-prestige-gold">Rapid Deployment</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                            Shortlist qualified candidates within 48-72 hours. We maintain a pre-vetted bench of elite talent ready for immediate engagement.
+                        </p>
+</div>
+<div class="mt-12">
+<div class="text-6xl lg:text-7xl font-display-lg text-emerald-glow font-bold mb-2 tracking-tighter">48h</div>
+<div class="text-label-sm uppercase tracking-widest text-prestige-gold font-bold">Avg. Presentation Time</div>
+</div>
+</div>
+</div>
+</div>
+</section><section class="py-stack-lg bg-surface-dim relative overflow-hidden">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-emerald-glow/5 rounded-full blur-[150px] pointer-events-none"></div>
+<div class="max-w-container-max mx-auto px-margin-x relative z-10">
+<div class="text-center mb-20">
+<h2 class="font-headline-lg text-headline-lg mb-4">Our Vetting Process</h2>
+<p class="font-body-md text-lg text-text-muted max-w-2xl mx-auto">A rigorous multi-stage journey to ensure only the absolute best reach your team.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Step 01 -->
+<div class="glass-panel p-8 rounded-3xl border-emerald-glow/10 hover:border-emerald-glow/30 transition-standard group">
+<div class="flex justify-between items-start mb-8">
+<div class="w-12 h-12 rounded-xl bg-emerald-glow/10 flex items-center justify-center text-emerald-glow">
+<span class="material-symbols-outlined">filter_alt</span>
+</div>
+<span class="font-display-lg text-4xl text-white/10 group-hover:text-emerald-glow/20 transition-colors">01</span>
+</div>
+<h3 class="font-title-lg text-xl mb-4 text-prestige-gold">Initial Curation</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Our AI-driven engine filters thousands of applicants, selecting only the top 3% based on experience, portfolio, and technical skills.</p>
+</div>
+<!-- Step 02 -->
+<div class="glass-panel p-8 rounded-3xl border-emerald-glow/10 hover:border-emerald-glow/30 transition-standard group">
+<div class="flex justify-between items-start mb-8">
+<div class="w-12 h-12 rounded-xl bg-emerald-glow/10 flex items-center justify-center text-emerald-glow">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<span class="font-display-lg text-4xl text-white/10 group-hover:text-emerald-glow/20 transition-colors">02</span>
+</div>
+<h3 class="font-title-lg text-xl mb-4 text-prestige-gold">Technical Assessment</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Candidates undergo specialized live coding, architecture reviews, or case study defenses led by our industry veterans.</p>
+</div>
+<!-- Step 03 -->
+<div class="glass-panel p-8 rounded-3xl border-emerald-glow/10 hover:border-emerald-glow/30 transition-standard group">
+<div class="flex justify-between items-start mb-8">
+<div class="w-12 h-12 rounded-xl bg-emerald-glow/10 flex items-center justify-center text-emerald-glow">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<span class="font-display-lg text-4xl text-white/10 group-hover:text-emerald-glow/20 transition-colors">03</span>
+</div>
+<h3 class="font-title-lg text-xl mb-4 text-prestige-gold">Soft Skills &amp; Culture Fit</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">We evaluate communication clarity, remote-work discipline, and leadership potential through structured behavioral interviews.</p>
+</div>
+<!-- Step 04 -->
+<div class="glass-panel p-8 rounded-3xl border-emerald-glow/10 hover:border-emerald-glow/30 transition-standard group">
+<div class="flex justify-between items-start mb-8">
+<div class="w-12 h-12 rounded-xl bg-emerald-glow/10 flex items-center justify-center text-emerald-glow">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<span class="font-display-lg text-4xl text-white/10 group-hover:text-emerald-glow/20 transition-colors">04</span>
+</div>
+<h3 class="font-title-lg text-xl mb-4 text-prestige-gold">The Elite Certification</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Only the final 1% are invited to join our network, ensuring they are ready to deliver immediate value to your enterprise.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Expertise Verticals -->
+<section class="py-stack-lg bg-surface-dim overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-x">
+<div class="mb-16 text-center">
+<h2 class="font-headline-lg text-headline-lg mb-4">World-Class Specializations</h2>
+<p class="font-body-md text-lg text-text-muted">We source specialized talent across key high-impact functions.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Software Engineering -->
+<div class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-standard group cursor-pointer border-transparent hover:border-emerald-glow/30">
+<div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 text-emerald-glow group-hover:bg-emerald-glow group-hover:text-black transition-colors">
+<span class="material-symbols-outlined">code</span>
+</div>
+<h4 class="font-title-lg text-xl mb-3">Software Engineering</h4>
+<p class="text-sm text-text-muted leading-relaxed">Full-stack, Backend, and Mobile engineers proficient in modern stacks.</p>
+</div>
+<!-- AI & Data Science -->
+<div class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-standard group cursor-pointer border-transparent hover:border-emerald-glow/30">
+<div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 text-emerald-glow group-hover:bg-emerald-glow group-hover:text-black transition-colors">
+<span class="material-symbols-outlined">smart_toy</span>
+</div>
+<h4 class="font-title-lg text-xl mb-3">AI &amp; Data Science</h4>
+<p class="text-sm text-text-muted leading-relaxed">Machine Learning experts and Data Architects for the AI-first era.</p>
+</div>
+<!-- Product Leadership -->
+<div class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-standard group cursor-pointer border-transparent hover:border-emerald-glow/30">
+<div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 text-emerald-glow group-hover:bg-emerald-glow group-hover:text-black transition-colors">
+<span class="material-symbols-outlined">strategy</span>
+</div>
+<h4 class="font-title-lg text-xl mb-3">Product Leadership</h4>
+<p class="text-sm text-text-muted leading-relaxed">Seasoned PMs and UX Architects who translate vision into reality.</p>
+</div>
+<!-- Growth Marketing -->
+<div class="glass-panel p-8 rounded-2xl hover:-translate-y-2 transition-standard group cursor-pointer border-transparent hover:border-emerald-glow/30">
+<div class="w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 text-emerald-glow group-hover:bg-emerald-glow group-hover:text-black transition-colors">
+<span class="material-symbols-outlined">trending_up</span>
+</div>
+<h4 class="font-title-lg text-xl mb-3">Growth Marketing</h4>
+<p class="text-sm text-text-muted leading-relaxed">Performance marketers and sales reps focused on scaling revenue.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Concierge Banner -->
+<section class="max-w-container-max mx-auto px-margin-x my-20">
+<div class="relative rounded-[40px] overflow-hidden min-h-[400px] flex items-center">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center brightness-50 scale-105" data-alt="A sophisticated dark-themed office background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZHCaiRg31RJG4gttOTGZFo05NMmP2gHHZM5ohcBbBak6WLbLpLYIk-CTTciIVLHgTeS7n_4btiq8-lD2_qr9R803kUwdOjSQona0cLZ9xnRQQf4LE5Q8hW1VD-DbzdmEzcvrgH40jkP_p6xCiQE49fjf6eh4pGzH5xsEj2KjomYwZDfBtpEWflzMGj8gAvoxqND-ynGF5ypQ60YlHtfFBa_bcSsEjIZFRo5FFCADU0ZHWXjBcKr4')"></div>
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-black via-black/60 to-transparent z-1"></div>
+<div class="relative z-10 p-12 lg:p-20 max-w-2xl">
+<h3 class="font-headline-lg text-4xl lg:text-5xl text-on-surface mb-6">Concierge Onboarding</h3>
+<p class="font-body-md text-lg text-on-surface-variant mb-8 leading-relaxed">
+                    We don't just find talent; we integrate it. From compliance and payroll to culture onboarding, we handle the logistics so you can focus on building your legacy.
+                </p>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-2 text-emerald-glow">
+<span class="material-symbols-outlined">check_circle</span>
+<span class="font-semibold">Global Compliance</span>
+</div>
+<div class="flex items-center gap-2 text-emerald-glow">
+<span class="material-symbols-outlined">check_circle</span>
+<span class="font-semibold">Local Payroll</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Hiring Form Integration -->
+<section class="py-stack-lg relative" id="request-form">
+<div class="max-w-container-max mx-auto px-margin-x">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Start Your Hiring Journey</h2>
+<p class="font-body-lg text-lg text-text-muted max-w-2xl mx-auto">Complete your request below. Our staffing specialists will reach out within 4 business hours to discuss your needs.</p>
+</div>
+<div class="glass-panel p-4 md:p-10 rounded-[40px] max-w-4xl mx-auto border-emerald-glow/20 relative">
+<!-- Glass accents -->
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-emerald-glow/10 rounded-full blur-3xl pointer-events-none"></div>
+<div class="flex items-center justify-between mb-8 px-6">
+<div class="flex items-center gap-3">
+<span class="w-3.5 h-3.5 rounded-full bg-red-500/40"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-yellow-500/40"></span>
+<span class="w-3.5 h-3.5 rounded-full bg-emerald-500/40"></span>
+</div>
+<div class="flex items-center gap-2 text-label-sm text-text-muted bg-white/5 border border-glass px-4 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-sm">lock</span>
+                        secure.hiring-portal.io
+                    </div>
+</div>
+<div class="w-full h-[850px] bg-black/40 rounded-2xl overflow-hidden relative border border-glass">
+<iframe class="rounded-2xl" data-tally-src="https://tally.so/r/BzgYLQ" frameborder="0" height="100%" marginheight="0" marginwidth="0" src="https://tally.so/r/BzgYLQ" title="Client Hiring Request" width="100%"></iframe>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-20 border-t border-glass mt-stack-lg relative overflow-hidden">
+<div class="absolute bottom-0 right-0 w-96 h-96 bg-emerald-glow/5 rounded-full blur-[150px] pointer-events-none"></div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 max-w-container-max mx-auto px-margin-x">
+<div class="col-span-1 md:col-span-4">
+<div class="font-headline-md text-3xl font-bold text-emerald-glow mb-8">
+                Hire Remotely Elite
+            </div>
+<p class="font-body-md text-text-muted leading-relaxed max-w-sm">
+                The bridge between extraordinary businesses and world-class remote talent. We specialize in the top 1% across engineering, marketing, and operations.
+            </p>
+<div class="flex gap-4 mt-8">
+<a class="w-10 h-10 rounded-full border border-glass flex items-center justify-center hover:bg-emerald-glow hover:text-black transition-all" href="#">
+<span class="material-symbols-outlined text-sm">language</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-glass flex items-center justify-center hover:bg-emerald-glow hover:text-black transition-all" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+</div>
+</div>
+<div class="col-span-1 md:col-span-2 flex flex-col space-y-5">
+<span class="font-label-sm text-prestige-gold uppercase tracking-[0.2em] font-bold">Solutions</span>
+<a class="text-text-muted hover:text-emerald-glow transition-all font-body-md" href="#">Hire Engineers</a>
+<a class="text-text-muted hover:text-emerald-glow transition-all font-body-md" href="#">Hire Designers</a>
+<a class="text-text-muted hover:text-emerald-glow transition-all font-body-md" href="#">Hire Sales Reps</a>
+<a class="text-text-muted hover:text-emerald-glow transition-all font-body-md" href="#">Enterprise</a>
+</div>
+<div class="col-span-1 md:col-span-2 flex flex-col space-y-5">
+<span class="font-label-sm text-prestige-gold uppercase tracking-[0.2em] font-bold">Company</span>
+<a class="text-text-muted hover:text-emerald-glow transition-all font-body-md" href="#">About Us</a>
+<a class="text-text-muted hover:text-emerald-glow transition-all font-body-md" href="#">Success Stories</a>
+<a class="text-text-muted hover:text-emerald-glow transition-all font-body-md" href="#">Careers</a>
+<a class="text-text-muted hover:text-emerald-glow transition-all font-body-md" href="#">Contact</a>
+</div>
+<div class="col-span-1 md:col-span-4 flex flex-col space-y-5">
+<span class="font-label-sm text-prestige-gold uppercase tracking-[0.2em] font-bold">Contact &amp; Support</span>
+<div class="flex items-center gap-3 text-text-muted">
+<span class="material-symbols-outlined text-emerald-glow">mail</span>
+<a class="hover:text-emerald-glow transition-all" href="mailto:hireremotelyelite@gmail.com">hireremotelyelite@gmail.com</a>
+</div>
+<div class="flex items-center gap-3 text-text-muted">
+<span class="material-symbols-outlined text-emerald-glow">call</span>
+<a class="hover:text-emerald-glow transition-all" href="tel:8583336479">858-333-6479</a>
+</div>
+<div class="pt-4 border-t border-glass">
+<div class="flex gap-6 mt-2">
+<a class="text-label-sm text-text-muted hover:text-white" href="#">Privacy Policy</a>
+<a class="text-label-sm text-text-muted hover:text-white" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-x mt-20 pt-10 border-t border-glass flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="font-label-sm text-text-muted">© 2024 Hire Remotely Elite. Excellence in Remote Talent Acquisition.</p>
+<div class="flex items-center gap-8 text-text-muted">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">public</span> Worldwide</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">verified</span> Secure Portal</span>
+</div>
+</div>
+</footer>
+<script>
+    // Header Scroll behavior
+    const header = document.querySelector('header');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 20) {
+            header.classList.add('bg-black/90', 'h-16', 'border-emerald-glow/10');
+            header.classList.remove('h-20', 'bg-surface-glass');
+        } else {
+            header.classList.remove('bg-black/90', 'h-16', 'border-emerald-glow/10');
+            header.classList.add('h-20', 'bg-surface-glass');
+        }
+    });
+
+    // Glass panel subtle micro-interaction
+    document.querySelectorAll('.glass-panel').forEach(panel => {
+        panel.addEventListener('mousemove', (e) => {
+            const { left, top, width, height } = panel.getBoundingClientRect();
+            const x = (e.clientX - left) / width * 100;
+            const y = (e.clientY - top) / height * 100;
+            panel.style.setProperty('--mouse-x', `${x}%`);
+            panel.style.setProperty('--mouse-y', `${y}%`);
+        });
+    });
+</script>
+</body></html>
